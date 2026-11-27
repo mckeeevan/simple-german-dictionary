@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "include_only": [
+        "core-testing",
+        "quality-checks",
+        "stack-base-coding-practices",
+        "stack-base-commenting",
+        "stack-base-commits",
+        "stack-base-markdown",
+        "stack-base-testing",
+        "stack-python-fastapi-api-authorization",
+        "stack-python-fastapi-fastapi-transactions",
+        "stack-python-fastapi-python",
+        "state-hygiene"
+      ],
+      "path": ".agents/rules"
+    }
+  ],
+  "inherits": [
+    {
+      "path": "~/.config/bootstrap-kit/rules.json"
+    }
+  ]
+}
