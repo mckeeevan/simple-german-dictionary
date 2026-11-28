@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" role="img" aria-label="Sonne">
+  <circle cx="60" cy="45" r="18" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <g stroke="#eab308" stroke-width="3" stroke-linecap="round">
+    <line x1="60" y1="12" x2="60" y2="21"/>
+    <line x1="60" y1="69" x2="60" y2="78"/>
+    <line x1="27" y1="45" x2="36" y2="45"/>
+    <line x1="84" y1="45" x2="93" y2="45"/>
+    <line x1="36" y1="21" x2="43" y2="28"/>
+    <line x1="77" y1="62" x2="84" y2="69"/>
+    <line x1="84" y1="21" x2="77" y2="28"/>
+    <line x1="43" y1="62" x2="36" y2="69"/>
+  </g>
+</svg>

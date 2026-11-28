@@ -64,6 +64,7 @@
     },
     "__aggregate__": {
       "outputs": {
+        ".agents/hooks.json": "929d29c20782a406baafe3075752f35677addfb204c1061e38fb8e912847e9b8",
         ".claude/commands/stack-base-commits.md": "e25fdd7c51140c809b067adefed4b9ed9481d1febf3ebbd0934cf41eddde84bc",
         ".claude/rules/stack-base-markdown.md": "b0b5ccc486ad341d88054650441919c76fc35cb328aef40a6b863e2c779802ad",
         ".claude/rules/stack-python-fastapi-api-authorization.md": "4e896c574445c07c65b85dd98749238b25c8900047db5572d64d7737dd7e76af",
@@ -120,6 +121,7 @@
     }
   },
   "generated": [
+    ".agents/hooks.json",
     ".claude/agents/reviewer.md",
     ".claude/agents/task-planner.md",
     ".claude/agents/task-researcher.md",

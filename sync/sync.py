@@ -74,7 +74,39 @@ def tier_preamble(tier: str) -> str:
 # the viewer read-only and must say so (§4.8: degradation is visible, never
 # silent).
 EMITTER_TOOLS = {"claude": "hooks/claude_gui_hook.py",
-                 "copilot": "hooks/copilot_gui_hook.py"}
+                 "copilot": "hooks/copilot_gui_hook.py",
+                 "antigravity": "hooks/antigravity_gui_hook.py"}
+
+ANTIGRAVITY_HOOKS = {
+    "antigravity-gui": {
+        "PostToolUse": [
+            {
+                "matcher": "*",
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "python3 ../hooks/antigravity_gui_hook.py",
+                        "timeout": 10,
+                    }
+                ],
+            }
+        ],
+        "PreInvocation": [
+            {
+                "type": "command",
+                "command": "python3 ../hooks/antigravity_gui_hook.py",
+                "timeout": 10,
+            }
+        ],
+        "Stop": [
+            {
+                "type": "command",
+                "command": "python3 ../hooks/antigravity_gui_hook.py",
+                "timeout": 10,
+            }
+        ],
+    }
+}
 
 MANIFEST_VERSION = 1
 
@@ -404,6 +436,8 @@ def emit_antigravity(root: Path, rules: list[Rule], skills: list[Skill], agents:
     # (AGENTS.md is written once by sync() for the union of AGENTS.md tools.)
     write(root, "GEMINI.md", _agents_md_content(rules, agents, tier))
     written.add("GEMINI.md")
+    write(root, ".agents/hooks.json", json.dumps(ANTIGRAVITY_HOOKS, indent=2) + "\n")
+    written.add(".agents/hooks.json")
     # Skills: Antigravity reads .agents/skills/ in place — nothing to copy.
     # Subagents: no supported mechanism — visible degradation note (§4.8).
     if agents:

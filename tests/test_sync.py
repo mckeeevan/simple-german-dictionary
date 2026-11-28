@@ -354,16 +354,17 @@ def test_read_only_notice_for_tools_without_emitter(tmp_path, capsys):
     root = make_repo(tmp_path)  # all five tools
     sync.sync(root)
     out = capsys.readouterr().out
-    for tool in ("antigravity", "qwen", "codex"):
+    for tool in ("qwen", "codex"):
         assert f"degrade: {tool} has no events.jsonl emitter" in out, tool
         assert "viewer is read-only in this tool" in out
     # Tools with an emitter are not flagged.
-    assert "degrade: claude has no events.jsonl emitter" not in out
-    assert "degrade: copilot has no events.jsonl emitter" not in out
+    for tool in ("claude", "copilot", "antigravity"):
+        assert f"degrade: {tool} has no events.jsonl emitter" not in out
+    assert (root / ".agents" / "hooks.json").is_file()
 
 
 def test_no_read_only_notice_when_only_emitter_tools(tmp_path, capsys):
-    root = make_repo(tmp_path, profile="tools: [claude, copilot]\n")
+    root = make_repo(tmp_path, profile="tools: [claude, copilot, antigravity]\n")
     sync.sync(root)
     out = capsys.readouterr().out
     assert "read-only" not in out

@@ -1,8 +1,10 @@
 __pycache__/
 *.pyc
+*.egg-info/
 .coverage
 coverage.json
 .pytest_cache/
+.venv/
 
 # vendored claude-gui clone (setup/bootstrap.py, has its own .git)
 vendor/

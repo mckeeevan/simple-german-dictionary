@@ -1,0 +1,458 @@
+entries:
+  # Determiners, articles & quantifiers (22)
+  - { id: der_art, lemma: der, pos: det, freq_rank: 1, forms: [der, die, das, den, dem, des] }
+  - { id: ein, lemma: ein, pos: det, freq_rank: 14, forms: [ein, eine, einen, einem, einer, eines] }
+  - { id: kein, lemma: kein, pos: det, freq_rank: 79, forms: [kein, keine, keinen, keinem, keiner, keines] }
+  - { id: dieser, lemma: dieser, pos: det, freq_rank: 75, forms: [dieser, diese, dieses, diesen, diesem, dies] }
+  - { id: mein, lemma: mein, pos: det, freq_rank: 106, forms: [mein, meine, meinen, meinem, meiner, meines] }
+  - { id: dein, lemma: dein, pos: det, freq_rank: 255, forms: [dein, deine, deinen, deinem, deiner, deines] }
+  - { id: sein_det, lemma: sein, pos: det, freq_rank: 96, forms: [sein, seine, seinen, seinem, seiner, seines] }
+  - { id: ihr_det, lemma: ihr, pos: det, freq_rank: 92, forms: [ihr, ihre, ihren, ihrem, ihrer, ihres] }
+  - { id: unser, lemma: unser, pos: det, freq_rank: 218, forms: [unser, unsere, unseren, unserem, unserer, unseres] }
+  - { id: alle, lemma: alle, pos: det, freq_rank: 80, forms: [alle, aller, allen, allem, alles] }
+  - { id: jeder, lemma: jeder, pos: det, freq_rank: 221, forms: [jeder, jede, jedes, jeden, jedem] }
+  - { id: welcher, lemma: welcher, pos: det, freq_rank: 262, forms: [welcher, welche, welches, welchen, welchem] }
+  - { id: solcher, lemma: solcher, pos: det, freq_rank: 398, forms: [solcher, solche, solches, solchen, solchem] }
+  - { id: einige, lemma: einige, pos: det, freq_rank: 265, forms: [einige, einigen, einiger, einiges] }
+  - { id: manche, lemma: manche, pos: det, freq_rank: null, forms: [manche, mancher, manchen, manches] }
+  - { id: mehrere, lemma: mehrere, pos: det, freq_rank: 492, forms: [mehrere, mehreren, mehrerer] }
+  - { id: beide, lemma: beide, pos: det, freq_rank: 240, forms: [beide, beiden, beider, beides] }
+  - { id: viel, lemma: viel, pos: det, freq_rank: 100, forms: [viel, viele, vielen, vielem, vieler, vieles] }
+  - { id: wenig, lemma: wenig, pos: det, freq_rank: 305, forms: [wenig, wenige, wenigen, weniger, wenigem] }
+  - { id: mehr, lemma: mehr, pos: det, freq_rank: 61, forms: [mehr] }
+  - { id: meist, lemma: meist, pos: det, freq_rank: 479, forms: [meist, meiste, meisten] }
+  - { id: andere, lemma: andere, pos: det, freq_rank: 135, forms: [andere, anderen, anderer, anderes, anderem] }
+
+  # Pronouns (16)
+  - { id: ich, lemma: ich, pos: pron, freq_rank: 6, forms: [ich, mich, mir] }
+  - { id: du, lemma: du, pos: pron, freq_rank: 38, forms: [du, dich, dir] }
+  - { id: er, lemma: er, pos: pron, freq_rank: 25, forms: [er, ihn, ihm] }
+  - { id: sie_sg, lemma: sie, pos: pron, freq_rank: 18, forms: [sie, ihr] }
+  - { id: es, lemma: es, pos: pron, freq_rank: 13, forms: [es] }
+  - { id: wir, lemma: wir, pos: pron, freq_rank: 37, forms: [wir, uns] }
+  - { id: ihr_pron, lemma: ihr, pos: pron, freq_rank: 72, forms: [ihr, euch] }
+  - { id: sich, lemma: sich, pos: pron, freq_rank: 20, forms: [sich] }
+  - { id: man, lemma: man, pos: pron, freq_rank: 48, forms: [man] }
+  - { id: was, lemma: was, pos: pron, freq_rank: 44, forms: [was] }
+  - { id: wer, lemma: wer, pos: pron, freq_rank: 133, forms: [wer, wen, wem, wessen] }
+  - { id: etwas, lemma: etwas, pos: pron, freq_rank: 114, forms: [etwas] }
+  - { id: nichts, lemma: nichts, pos: pron, freq_rank: 129, forms: [nichts] }
+  - { id: jemand, lemma: jemand, pos: pron, freq_rank: 295, forms: [jemand, jemanden, jemandem] }
+  - { id: niemand, lemma: niemand, pos: pron, freq_rank: 493, forms: [niemand, niemanden, niemandem] }
+  - { id: selbst, lemma: selbst, pos: pron, freq_rank: 122, forms: [selbst, selber] }
+
+  # Prepositions (26)
+  - { id: in, lemma: in, pos: prep, freq_rank: 4, forms: [in, im, ins] }
+  - { id: auf, lemma: auf, pos: prep, freq_rank: 15, forms: [auf] }
+  - { id: an, lemma: an, pos: prep, freq_rank: 26, forms: [an, am, ans] }
+  - { id: zu, lemma: zu, pos: prep, freq_rank: 9, forms: [zu, zum, zur] }
+  - { id: von, lemma: von, pos: prep, freq_rank: 11, forms: [von, vom] }
+  - { id: mit, lemma: mit, pos: prep, freq_rank: 12, forms: [mit] }
+  - { id: fuer, lemma: für, pos: prep, freq_rank: 16, forms: [für] }
+  - { id: bei, lemma: bei, pos: prep, freq_rank: 29, forms: [bei, beim] }
+  - { id: aus, lemma: aus, pos: prep, freq_rank: 32, forms: [aus] }
+  - { id: nach, lemma: nach, pos: prep, freq_rank: 35, forms: [nach] }
+  - { id: um, lemma: um, pos: prep, freq_rank: 49, forms: [um] }
+  - { id: ueber, lemma: über, pos: prep, freq_rank: 54, forms: [über] }
+  - { id: vor, lemma: vor, pos: prep, freq_rank: 64, forms: [vor] }
+  - { id: durch, lemma: durch, pos: prep, freq_rank: 67, forms: [durch] }
+  - { id: bis, lemma: bis, pos: prep, freq_rank: 70, forms: [bis] }
+  - { id: unter, lemma: unter, pos: prep, freq_rank: 87, forms: [unter] }
+  - { id: gegen, lemma: gegen, pos: prep, freq_rank: 95, forms: [gegen] }
+  - { id: ab, lemma: ab, pos: prep, freq_rank: 102, forms: [ab] }
+  - { id: ohne, lemma: ohne, pos: prep, freq_rank: 111, forms: [ohne] }
+  - { id: seit, lemma: seit, pos: prep, freq_rank: 120, forms: [seit] }
+  - { id: zwischen, lemma: zwischen, pos: prep, freq_rank: 144, forms: [zwischen] }
+  - { id: wegen, lemma: wegen, pos: prep, freq_rank: 202, forms: [wegen] }
+  - { id: neben, lemma: neben, pos: prep, freq_rank: 314, forms: [neben] }
+  - { id: statt, lemma: statt, pos: prep, freq_rank: 315, forms: [statt] }
+  - { id: hinter, lemma: hinter, pos: prep, freq_rank: 410, forms: [hinter] }
+  - { id: gegenueber, lemma: gegenüber, pos: prep, freq_rank: 457, forms: [gegenüber] }
+
+  # Conjunctions (15)
+  - { id: und, lemma: und, pos: conj, freq_rank: 3, forms: [und] }
+  - { id: als, lemma: als, pos: conj, freq_rank: 24, forms: [als] }
+  - { id: dass, lemma: dass, pos: conj, freq_rank: 27, forms: [dass] }
+  - { id: wie, lemma: wie, pos: conj, freq_rank: 30, forms: [wie] }
+  - { id: aber, lemma: aber, pos: conj, freq_rank: 31, forms: [aber] }
+  - { id: wenn, lemma: wenn, pos: conj, freq_rank: 41, forms: [wenn] }
+  - { id: oder, lemma: oder, pos: conj, freq_rank: 42, forms: [oder] }
+  - { id: denn, lemma: denn, pos: conj, freq_rank: 105, forms: [denn] }
+  - { id: weil, lemma: weil, pos: conj, freq_rank: 112, forms: [weil] }
+  - { id: ob, lemma: ob, pos: conj, freq_rank: 139, forms: [ob] }
+  - { id: sondern, lemma: sondern, pos: conj, freq_rank: 157, forms: [sondern] }
+  - { id: waehrend, lemma: während, pos: conj, freq_rank: 195, forms: [während] }
+  - { id: nachdem, lemma: nachdem, pos: conj, freq_rank: 421, forms: [nachdem] }
+  - { id: bevor, lemma: bevor, pos: conj, freq_rank: null, forms: [bevor] }
+  - { id: obwohl, lemma: obwohl, pos: conj, freq_rank: null, forms: [obwohl] }
+
+  # Particles & interjections (7)
+  - { id: nicht, lemma: nicht, pos: part, freq_rank: 8, forms: [nicht] }
+  - { id: ja, lemma: ja, pos: part, freq_rank: 60, forms: [ja] }
+  - { id: nein, lemma: nein, pos: part, freq_rank: 281, forms: [nein] }
+  - { id: doch, lemma: doch, pos: part, freq_rank: 71, forms: [doch] }
+  - { id: mal, lemma: mal, pos: part, freq_rank: 65, forms: [mal] }
+  - { id: bitte, lemma: bitte, pos: part, freq_rank: 183, forms: [bitte] }
+  - { id: danke, lemma: danke, pos: part, freq_rank: 212, forms: [danke] }
+
+  # Numbers (6)
+  - { id: eins, lemma: eins, pos: num, freq_rank: null, forms: [eins] }
+  - { id: zwei, lemma: zwei, pos: num, freq_rank: 116, forms: [zwei, zweite, zweiten, zweiter, zweites] }
+  - { id: drei, lemma: drei, pos: num, freq_rank: 175, forms: [drei, dritte, dritten] }
+  - { id: vier, lemma: vier, pos: num, freq_rank: 328, forms: [vier, vierte] }
+  - { id: fuenf, lemma: fünf, pos: num, freq_rank: 442, forms: [fünf, fünfte] }
+  - { id: zehn, lemma: zehn, pos: num, freq_rank: null, forms: [zehn, zehnte] }
+
+  # Adverbs (72)
+  - { id: auch, lemma: auch, pos: adv, freq_rank: 21, forms: [auch] }
+  - { id: so, lemma: so, pos: adv, freq_rank: 28, forms: [so] }
+  - { id: noch, lemma: noch, pos: adv, freq_rank: 36, forms: [noch] }
+  - { id: nur, lemma: nur, pos: adv, freq_rank: 40, forms: [nur] }
+  - { id: da, lemma: da, pos: adv, freq_rank: 55, forms: [da] }
+  - { id: dann, lemma: dann, pos: adv, freq_rank: 56, forms: [dann] }
+  - { id: schon, lemma: schon, pos: adv, freq_rank: 58, forms: [schon] }
+  - { id: hier, lemma: hier, pos: adv, freq_rank: 68, forms: [hier] }
+  - { id: immer, lemma: immer, pos: adv, freq_rank: 73, forms: [immer] }
+  - { id: jetzt, lemma: jetzt, pos: adv, freq_rank: 74, forms: [jetzt] }
+  - { id: wieder, lemma: wieder, pos: adv, freq_rank: 78, forms: [wieder] }
+  - { id: sehr, lemma: sehr, pos: adv, freq_rank: 81, forms: [sehr] }
+  - { id: also, lemma: also, pos: adv, freq_rank: 98, forms: [also] }
+  - { id: ganz, lemma: ganz, pos: adv, freq_rank: 103, forms: [ganz, ganze, ganzen, ganzer, ganzes] }
+  - { id: damit, lemma: damit, pos: adv, freq_rank: 107, forms: [damit] }
+  - { id: einfach, lemma: einfach, pos: adv, freq_rank: 110, forms: [einfach, einfache, einfachen, einfacher, einfaches] }
+  - { id: wo, lemma: wo, pos: adv, freq_rank: 123, forms: [wo] }
+  - { id: heute, lemma: heute, pos: adv, freq_rank: 127, forms: [heute] }
+  - { id: nun, lemma: nun, pos: adv, freq_rank: 130, forms: [nun] }
+  - { id: dabei, lemma: dabei, pos: adv, freq_rank: 151, forms: [dabei] }
+  - { id: dort, lemma: dort, pos: adv, freq_rank: 153, forms: [dort] }
+  - { id: gerade, lemma: gerade, pos: adv, freq_rank: 155, forms: [gerade] }
+  - { id: erst, lemma: erst, pos: adv, freq_rank: 159, forms: [erst] }
+  - { id: warum, lemma: warum, pos: adv, freq_rank: 166, forms: [warum] }
+  - { id: weiter, lemma: weiter, pos: adv, freq_rank: 168, forms: [weiter, weitere, weiteren, weiterer, weiteres] }
+  - { id: wirklich, lemma: wirklich, pos: adv, freq_rank: 169, forms: [wirklich, wirkliche] }
+  - { id: wohl, lemma: wohl, pos: adv, freq_rank: 174, forms: [wohl] }
+  - { id: vielleicht, lemma: vielleicht, pos: adv, freq_rank: 177, forms: [vielleicht] }
+  - { id: dazu, lemma: dazu, pos: adv, freq_rank: 178, forms: [dazu] }
+  - { id: dafuer, lemma: dafür, pos: adv, freq_rank: 191, forms: [dafür] }
+  - { id: nie, lemma: nie, pos: adv, freq_rank: 199, forms: [nie] }
+  - { id: weg_adv, lemma: weg, pos: adv, freq_rank: 201, forms: [weg] }
+  - { id: einmal, lemma: einmal, pos: adv, freq_rank: 204, forms: [einmal] }
+  - { id: genau, lemma: genau, pos: adv, freq_rank: 211, forms: [genau, genaue, genaues] }
+  - { id: natuerlich, lemma: natürlich, pos: adv, freq_rank: 222, forms: [natürlich, natürliche] }
+  - { id: davon, lemma: davon, pos: adv, freq_rank: 241, forms: [davon] }
+  - { id: eigentlich, lemma: eigentlich, pos: adv, freq_rank: 242, forms: [eigentlich, eigentliche] }
+  - { id: fast, lemma: fast, pos: adv, freq_rank: 243, forms: [fast] }
+  - { id: zurueck, lemma: zurück, pos: adv, freq_rank: 254, forms: [zurück] }
+  - { id: zusammen, lemma: zusammen, pos: adv, freq_rank: 264, forms: [zusammen] }
+  - { id: darauf, lemma: darauf, pos: adv, freq_rank: 277, forms: [darauf] }
+  - { id: spaeter, lemma: später, pos: adv, freq_rank: 296, forms: [später, spät] }
+  - { id: gerne, lemma: gerne, pos: adv, freq_rank: 300, forms: [gerne, gern] }
+  - { id: oft, lemma: oft, pos: adv, freq_rank: 310, forms: [oft] }
+  - { id: besonders, lemma: besonders, pos: adv, freq_rank: 320, forms: [besonders, besondere] }
+  - { id: darueber, lemma: darüber, pos: adv, freq_rank: 325, forms: [darüber] }
+  - { id: morgen_adv, lemma: morgen, pos: adv, freq_rank: 333, forms: [morgen] }
+  - { id: sonst, lemma: sonst, pos: adv, freq_rank: 334, forms: [sonst] }
+  - { id: deshalb, lemma: deshalb, pos: adv, freq_rank: 356, forms: [deshalb] }
+  - { id: leider, lemma: leider, pos: adv, freq_rank: 367, forms: [leider] }
+  - { id: kaum, lemma: kaum, pos: adv, freq_rank: 379, forms: [kaum] }
+  - { id: daran, lemma: daran, pos: adv, freq_rank: 382, forms: [daran] }
+  - { id: genug, lemma: genug, pos: adv, freq_rank: 390, forms: [genug] }
+  - { id: allein, lemma: allein, pos: adv, freq_rank: 391, forms: [allein, alleine] }
+  - { id: direkt, lemma: direkt, pos: adv, freq_rank: 393, forms: [direkt, direkte] }
+  - { id: anders, lemma: anders, pos: adv, freq_rank: 401, forms: [anders] }
+  - { id: bald, lemma: bald, pos: adv, freq_rank: 417, forms: [bald] }
+  - { id: lieber, lemma: lieber, pos: adv, freq_rank: 420, forms: [lieber] }
+  - { id: sofort, lemma: sofort, pos: adv, freq_rank: 423, forms: [sofort] }
+  - { id: danach, lemma: danach, pos: adv, freq_rank: 428, forms: [danach] }
+  - { id: endlich, lemma: endlich, pos: adv, freq_rank: 440, forms: [endlich] }
+  - { id: oben, lemma: oben, pos: adv, freq_rank: 459, forms: [oben] }
+  - { id: unten, lemma: unten, pos: adv, freq_rank: null, forms: [unten] }
+  - { id: links, lemma: links, pos: adv, freq_rank: null, forms: [links] }
+  - { id: rechts, lemma: rechts, pos: adv, freq_rank: null, forms: [rechts] }
+  - { id: trotzdem, lemma: trotzdem, pos: adv, freq_rank: 483, forms: [trotzdem] }
+  - { id: bisschen, lemma: bisschen, pos: adv, freq_rank: 500, forms: [bisschen] }
+  - { id: manchmal, lemma: manchmal, pos: adv, freq_rank: null, forms: [manchmal] }
+  - { id: selten, lemma: selten, pos: adv, freq_rank: null, forms: [selten] }
+  - { id: gestern, lemma: gestern, pos: adv, freq_rank: null, forms: [gestern] }
+  - { id: frueher, lemma: früher, pos: adv, freq_rank: null, forms: [früher, früh] }
+  - { id: ueberall, lemma: überall, pos: adv, freq_rank: null, forms: [überall] }
+
+  # Verbs (85)
+  - { id: sein_verb, lemma: sein, pos: verb, freq_rank: 7, forms: [sein, bin, bist, ist, sind, seid, war, warst, waren, sei, seien, wäre, wären, gewesen] }
+  - { id: haben, lemma: haben, pos: verb, freq_rank: 33, forms: [haben, habe, hab, hast, hat, habt, hatte, hattest, hatten, hätte, hätten, gehabt] }
+  - { id: werden, lemma: werden, pos: verb, freq_rank: 43, forms: [werden, werde, wirst, wird, wurde, wurden, würde, würden, worden, geworden] }
+  - { id: koennen, lemma: können, pos: verb, freq_rank: 53, forms: [können, kann, kannst, könnt, konnte, konnten, könnte, könnten, gekonnt] }
+  - { id: muessen, lemma: müssen, pos: verb, freq_rank: 83, forms: [müssen, muss, musst, müsst, musste, mussten, müsste, gemusst] }
+  - { id: geben, lemma: geben, pos: verb, freq_rank: 90, forms: [geben, gebe, gibst, gibt, gab, gaben, gegeben, gib] }
+  - { id: gehen, lemma: gehen, pos: verb, freq_rank: 99, forms: [gehen, gehe, gehst, geht, ging, gingen, gegangen, geh] }
+  - { id: machen, lemma: machen, pos: verb, freq_rank: 104, forms: [machen, mache, machst, macht, machte, machten, gemacht, mach] }
+  - { id: wollen, lemma: wollen, pos: verb, freq_rank: 109, forms: [wollen, will, willst, wollt, wollte, wollten, gewollt] }
+  - { id: sollen, lemma: sollen, pos: verb, freq_rank: 121, forms: [sollen, soll, sollst, sollt, sollte, sollten, gesollt] }
+  - { id: kommen, lemma: kommen, pos: verb, freq_rank: 128, forms: [kommen, komme, kommst, kommt, kam, kamen, gekommen, komm] }
+  - { id: leben_verb, lemma: leben, pos: verb, freq_rank: 132, forms: [leben, lebe, lebst, lebt, lebte, gelebt] }
+  - { id: lassen, lemma: lassen, pos: verb, freq_rank: 162, forms: [lassen, lasse, lässt, ließ, liess, gelassen, lass] }
+  - { id: wissen, lemma: wissen, pos: verb, freq_rank: 167, forms: [wissen, weiß, weiss, weißt, wisst, wusste, gewusst] }
+  - { id: sehen, lemma: sehen, pos: verb, freq_rank: 187, forms: [sehen, sehe, siehst, sieht, sah, sahen, gesehen, siehe, sieh] }
+  - { id: sagen, lemma: sagen, pos: verb, freq_rank: 193, forms: [sagen, sage, sagst, sagt, sagte, sagten, gesagt, sag] }
+  - { id: stehen, lemma: stehen, pos: verb, freq_rank: 194, forms: [stehen, stehe, stehst, steht, stand, standen, gestanden] }
+  - { id: finden, lemma: finden, pos: verb, freq_rank: 228, forms: [finden, finde, findest, findet, fand, fanden, gefunden] }
+  - { id: tun, lemma: tun, pos: verb, freq_rank: 245, forms: [tun, tue, tust, tut, tat, taten, getan] }
+  - { id: liegen, lemma: liegen, pos: verb, freq_rank: 261, forms: [liegen, liege, liegst, liegt, lag, lagen, gelegen] }
+  - { id: duerfen, lemma: dürfen, pos: verb, freq_rank: 293, forms: [dürfen, darf, darfst, dürft, durfte, gedurft] }
+  - { id: moegen, lemma: mögen, pos: verb, freq_rank: 301, forms: [mögen, mag, magst, möchte, möchten, mochte, gemocht] }
+  - { id: heissen, lemma: heißen, pos: verb, freq_rank: 308, forms: [heißen, heisst, heißt, heiße, hieß, geheißen] }
+  - { id: fragen_verb, lemma: fragen, pos: verb, freq_rank: 312, forms: [fragen, frage, fragst, fragt, fragte, gefragt] }
+  - { id: gehoeren, lemma: gehören, pos: verb, freq_rank: 317, forms: [gehören, gehöre, gehörst, gehört, gehörte] }
+  - { id: nehmen, lemma: nehmen, pos: verb, freq_rank: 323, forms: [nehmen, nehme, nimmst, nimmt, nahm, nahmen, genommen, nimm] }
+  - { id: bekommen, lemma: bekommen, pos: verb, freq_rank: 336, forms: [bekommen, bekomme, bekommst, bekommt, bekam, bekamen] }
+  - { id: spielen, lemma: spielen, pos: verb, freq_rank: 341, forms: [spielen, spiele, spielst, spielt, spielte, gespielt] }
+  - { id: arbeiten, lemma: arbeiten, pos: verb, freq_rank: 348, forms: [arbeiten, arbeite, arbeitest, arbeitet, arbeitete, gearbeitet] }
+  - { id: bleiben, lemma: bleiben, pos: verb, freq_rank: 350, forms: [bleiben, bleibe, bleibst, bleibt, blieb, blieben, geblieben] }
+  - { id: glauben, lemma: glauben, pos: verb, freq_rank: 359, forms: [glauben, glaube, glaubst, glaubt, glaubte, geglaubt] }
+  - { id: stellen, lemma: stellen, pos: verb, freq_rank: 370, forms: [stellen, stelle, stellst, stellt, stellte, gestellt] }
+  - { id: halten, lemma: halten, pos: verb, freq_rank: 395, forms: [halten, halte, hältst, hält, hielt, gehalten] }
+  - { id: zeigen, lemma: zeigen, pos: verb, freq_rank: 399, forms: [zeigen, zeige, zeigst, zeigt, zeigte, gezeigt] }
+  - { id: essen_verb, lemma: essen, pos: verb, freq_rank: 402, forms: [essen, esse, isst, aß, gegessen] }
+  - { id: bringen, lemma: bringen, pos: verb, freq_rank: 427, forms: [bringen, bringe, bringst, bringt, brachte, gebracht] }
+  - { id: brauchen, lemma: brauchen, pos: verb, freq_rank: 474, forms: [brauchen, brauche, brauchst, braucht, brauchte, gebraucht] }
+  - { id: denken, lemma: denken, pos: verb, freq_rank: 475, forms: [denken, denke, denkst, denkt, dachte, gedacht] }
+  - { id: schreiben, lemma: schreiben, pos: verb, freq_rank: 481, forms: [schreiben, schreibe, schreibst, schreibt, schrieb, geschrieben] }
+  - { id: treffen, lemma: treffen, pos: verb, freq_rank: 482, forms: [treffen, treffe, triffst, trifft, traf, getroffen] }
+  - { id: lesen, lemma: lesen, pos: verb, freq_rank: null, forms: [lesen, lese, liest, las, gelesen] }
+  - { id: fahren, lemma: fahren, pos: verb, freq_rank: null, forms: [fahren, fahre, fährst, fährt, fuhr, gefahren] }
+  - { id: passieren, lemma: passieren, pos: verb, freq_rank: null, forms: [passieren, passiert, passierte] }
+  - { id: helfen, lemma: helfen, pos: verb, freq_rank: null, forms: [helfen, helfe, hilfst, hilft, half, geholfen] }
+  - { id: suchen, lemma: suchen, pos: verb, freq_rank: null, forms: [suchen, suche, suchst, sucht, suchte, gesucht] }
+  - { id: verstehen, lemma: verstehen, pos: verb, freq_rank: null, forms: [verstehen, verstehe, verstehst, versteht, verstand, verstanden] }
+  - { id: laufen, lemma: laufen, pos: verb, freq_rank: null, forms: [laufen, laufe, läufst, läuft, lief, gelaufen] }
+  - { id: kaufen, lemma: kaufen, pos: verb, freq_rank: null, forms: [kaufen, kaufe, kaufst, kauft, kaufte, gekauft] }
+  - { id: lernen, lemma: lernen, pos: verb, freq_rank: null, forms: [lernen, lerne, lernst, lernt, lernte, gelernt] }
+  - { id: reden, lemma: reden, pos: verb, freq_rank: null, forms: [reden, rede, redest, redet, redete, geredet] }
+  - { id: sprechen, lemma: sprechen, pos: verb, freq_rank: null, forms: [sprechen, spreche, sprichst, spricht, sprach, gesprochen] }
+  - { id: setzen, lemma: setzen, pos: verb, freq_rank: null, forms: [setzen, setze, setzt, setzte, gesetzt] }
+  - { id: versuchen, lemma: versuchen, pos: verb, freq_rank: null, forms: [versuchen, versuche, versuchst, versucht, versuchte] }
+  - { id: bedeuten, lemma: bedeuten, pos: verb, freq_rank: null, forms: [bedeuten, bedeute, bedeutet, bedeutete] }
+  - { id: hoeren, lemma: hören, pos: verb, freq_rank: null, forms: [hören, höre, hörst, hört, hörte, gehört] }
+  - { id: fallen, lemma: fallen, pos: verb, freq_rank: null, forms: [fallen, falle, fällst, fällt, fiel, gefallen] }
+  - { id: hoffen, lemma: hoffen, pos: verb, freq_rank: null, forms: [hoffen, hoffe, hoffst, hofft, hoffte, gehofft] }
+  - { id: kennen, lemma: kennen, pos: verb, freq_rank: null, forms: [kennen, kenne, kennst, kennt, kannte, gekannt] }
+  - { id: verlieren, lemma: verlieren, pos: verb, freq_rank: null, forms: [verlieren, verliere, verlierst, verliert, verlor, verloren] }
+  - { id: erklaeren, lemma: erklären, pos: verb, freq_rank: null, forms: [erklären, erkläre, erklärst, erklärt, erklärte] }
+  - { id: ziehen, lemma: ziehen, pos: verb, freq_rank: null, forms: [ziehen, ziehe, ziehst, zieht, zog, gezogen] }
+  - { id: tragen, lemma: tragen, pos: verb, freq_rank: null, forms: [tragen, trage, trägst, trägt, trug, getragen] }
+  - { id: nutzen, lemma: nutzen, pos: verb, freq_rank: null, forms: [nutzen, nutze, nutzt, nutzte, genutzt] }
+  - { id: warten, lemma: warten, pos: verb, freq_rank: null, forms: [warten, warte, wartest, wartet, wartete, gewartet] }
+  - { id: gewinnen, lemma: gewinnen, pos: verb, freq_rank: null, forms: [gewinnen, gewinne, gewinnst, gewinnt, gewann, gewonnen] }
+  - { id: fehlen, lemma: fehlen, pos: verb, freq_rank: null, forms: [fehlen, fehle, fehlst, fehlt, fehlte, gefehlt] }
+  - { id: lieben, lemma: lieben, pos: verb, freq_rank: null, forms: [lieben, liebe, liebst, liebt, liebte, geliebt] }
+  - { id: fuehlen, lemma: fühlen, pos: verb, freq_rank: null, forms: [fühlen, fühle, fühlst, fühlt, fühlte, gefühlt] }
+  - { id: lachen, lemma: lachen, pos: verb, freq_rank: null, forms: [lachen, lache, lachst, lacht, lachte, gelacht] }
+  - { id: weinen, lemma: weinen, pos: verb, freq_rank: null, forms: [weinen, weine, weinst, weint, weinte, geweint] }
+  - { id: schlafen, lemma: schlafen, pos: verb, freq_rank: null, forms: [schlafen, schlafe, schläfst, schläft, schlief, geschlafen] }
+  - { id: oeffnen, lemma: öffnen, pos: verb, freq_rank: null, forms: [öffnen, öffne, öffnest, öffnet, öffnete, geöffnet] }
+  - { id: schliessen, lemma: schließen, pos: verb, freq_rank: null, forms: [schließen, schließe, schließt, schloss, geschlossen] }
+  - { id: trinken, lemma: trinken, pos: verb, freq_rank: null, forms: [trinken, trinke, trinkst, trinkt, trank, getrunken] }
+  - { id: beginnen, lemma: beginnen, pos: verb, freq_rank: null, forms: [beginnen, beginne, beginnst, beginnt, begann, begonnen] }
+  - { id: enden, lemma: enden, pos: verb, freq_rank: null, forms: [enden, ende, endest, endet, endete, geendet] }
+  - { id: aendern, lemma: ändern, pos: verb, freq_rank: null, forms: [ändern, ändere, änderst, ändert, änderte, geändert] }
+  - { id: bauen, lemma: bauen, pos: verb, freq_rank: null, forms: [bauen, baue, baust, baut, baute, gebaut] }
+  - { id: wachsen, lemma: wachsen, pos: verb, freq_rank: null, forms: [wachsen, wachse, wächst, wuchs, gewachsen] }
+  - { id: bewegen, lemma: bewegen, pos: verb, freq_rank: null, forms: [bewegen, bewege, bewegst, bewegt, bewegte] }
+  - { id: bezahlen, lemma: bezahlen, pos: verb, freq_rank: null, forms: [bezahlen, bezahle, bezahlst, bezahlt, bezahlte] }
+  - { id: zahlen, lemma: zahlen, pos: verb, freq_rank: null, forms: [zahlen, zahle, zahlst, zahlt, zahlte, gezahlt] }
+  - { id: kosten_verb, lemma: kosten, pos: verb, freq_rank: null, forms: [kosten, kostet, kostete, gekostet] }
+  - { id: folgen_verb, lemma: folgen, pos: verb, freq_rank: null, forms: [folgen, folge, folgst, folgt, folgte, gefolgt] }
+  - { id: erzaehlen, lemma: erzählen, pos: verb, freq_rank: null, forms: [erzählen, erzähle, erzählst, erzählt, erzählte] }
+
+  # Adjectives (64)
+  - { id: gut, lemma: gut, pos: adj, freq_rank: 89, forms: [gut, gute, guten, guter, gutes, gutem, besser, beste, besten] }
+  - { id: neu, lemma: neu, pos: adj, freq_rank: 156, forms: [neu, neue, neuen, neuer, neues, neuem] }
+  - { id: erst_adj, lemma: erste, pos: adj, freq_rank: 160, forms: [erste, ersten, erster, erstes, erstem] }
+  - { id: deutsch, lemma: deutsch, pos: adj, freq_rank: 197, forms: [deutsch, deutsche, deutschen, deutscher, deutsches] }
+  - { id: gleich, lemma: gleich, pos: adj, freq_rank: 234, forms: [gleich, gleiche, gleichen, gleicher, gleiches] }
+  - { id: lang, lemma: lang, pos: adj, freq_rank: 236, forms: [lang, lange, langen, langer, langes, länger] }
+  - { id: richtig, lemma: richtig, pos: adj, freq_rank: 244, forms: [richtig, richtige, richtigen, richtiger, richtiges] }
+  - { id: klar, lemma: klar, pos: adj, freq_rank: 257, forms: [klar, klare, klaren, klarer, klares] }
+  - { id: gross, lemma: groß, pos: adj, freq_rank: 259, forms: [groß, große, großen, großer, großes, großem, grosse, grossen, grösste, größte] }
+  - { id: sicher, lemma: sicher, pos: adj, freq_rank: 270, forms: [sicher, sichere, sicheren, sicherer, sicheres] }
+  - { id: letzt, lemma: letzte, pos: adj, freq_rank: 279, forms: [letzte, letzten, letzter, letztes, letztem] }
+  - { id: schoen, lemma: schön, pos: adj, freq_rank: 282, forms: [schön, schöne, schönen, schöner, schönes, schönem] }
+  - { id: schnell, lemma: schnell, pos: adj, freq_rank: 290, forms: [schnell, schnelle, schnellen, schneller, schnelles] }
+  - { id: kurz, lemma: kurz, pos: adj, freq_rank: 331, forms: [kurz, kurze, kurzen, kurzer, kurzes] }
+  - { id: klein, lemma: klein, pos: adj, freq_rank: 340, forms: [klein, kleine, kleinen, kleiner, kleines, kleinem] }
+  - { id: moeglich, lemma: möglich, pos: adj, freq_rank: 353, forms: [möglich, mögliche, möglichen, möglicher, mögliches] }
+  - { id: weit, lemma: weit, pos: adj, freq_rank: 355, forms: [weit, weite, weiten, weiter] }
+  - { id: echt, lemma: echt, pos: adj, freq_rank: 394, forms: [echt, echte, echten, echter, echtes] }
+  - { id: alt, lemma: alt, pos: adj, freq_rank: 416, forms: [alt, alte, alten, alter, altes, altem, älter] }
+  - { id: jung, lemma: jung, pos: adj, freq_rank: 419, forms: [jung, junge, jungen, junger, junges] }
+  - { id: deutlich, lemma: deutlich, pos: adj, freq_rank: 429, forms: [deutlich, deutliche, deutlichen, deutlicher] }
+  - { id: naechst, lemma: nächste, pos: adj, freq_rank: 436, forms: [nächste, nächsten, nächster, nächstes] }
+  - { id: schwer, lemma: schwer, pos: adj, freq_rank: 446, forms: [schwer, schwere, schweren, schwerer, schweres] }
+  - { id: wichtig, lemma: wichtig, pos: adj, freq_rank: 447, forms: [wichtig, wichtige, wichtigen, wichtiger, wichtiges] }
+  - { id: hoch, lemma: hoch, pos: adj, freq_rank: 451, forms: [hoch, hohe, hohen, hoher, hohes] }
+  - { id: stark, lemma: stark, pos: adj, freq_rank: 454, forms: [stark, starke, starken, starker, starkes] }
+  - { id: rund, lemma: rund, pos: adj, freq_rank: 460, forms: [rund, runde, runden, runder, rundes] }
+  - { id: bekannt, lemma: bekannt, pos: adj, freq_rank: 463, forms: [bekannt, bekannte, bekannten, bekannter] }
+  - { id: bestimmt, lemma: bestimmt, pos: adj, freq_rank: 485, forms: [bestimmt, bestimmte, bestimmten] }
+  - { id: leicht, lemma: leicht, pos: adj, freq_rank: 491, forms: [leicht, leichte, leichten, leichter, leichtes] }
+  - { id: laut_adj, lemma: laut, pos: adj, freq_rank: null, forms: [laut, laute, lauten, lauter] }
+  - { id: fest, lemma: fest, pos: adj, freq_rank: null, forms: [fest, feste, festen, fester, festes] }
+  - { id: frei, lemma: frei, pos: adj, freq_rank: null, forms: [frei, freie, freien, freier, freies] }
+  - { id: voll, lemma: voll, pos: adj, freq_rank: null, forms: [voll, volle, vollen, voller, volles] }
+  - { id: schlecht, lemma: schlecht, pos: adj, freq_rank: null, forms: [schlecht, schlechte, schlechten, schlechter, schlechtes] }
+  - { id: verschieden, lemma: verschieden, pos: adj, freq_rank: null, forms: [verschieden, verschiedene, verschiedenen, verschiedener] }
+  - { id: langsam, lemma: langsam, pos: adj, freq_rank: null, forms: [langsam, langsame, langsamen, langsamer] }
+  - { id: falsch, lemma: falsch, pos: adj, freq_rank: null, forms: [falsch, falsche, falschen, falscher, falsches] }
+  - { id: fertig, lemma: fertig, pos: adj, freq_rank: null, forms: [fertig, fertige, fertigen] }
+  - { id: gruen, lemma: grün, pos: adj, freq_rank: null, forms: [grün, grüne, grünen, grüner, grünes] }
+  - { id: schwarz, lemma: schwarz, pos: adj, freq_rank: null, forms: [schwarz, schwarze, schwarzen, schwarzer, schwarzes] }
+  - { id: offen, lemma: offen, pos: adj, freq_rank: null, forms: [offen, offene, offenen, offener, offenes] }
+  - { id: geschlossen, lemma: geschlossen, pos: adj, freq_rank: null, forms: [geschlossen, geschlossene, geschlossenen] }
+  - { id: warm, lemma: warm, pos: adj, freq_rank: null, forms: [warm, warme, warmen, warmer, warmes] }
+  - { id: kalt, lemma: kalt, pos: adj, freq_rank: null, forms: [kalt, kalte, kalten, kalter, kaltes] }
+  - { id: hell, lemma: hell, pos: adj, freq_rank: null, forms: [hell, helle, hellen, heller, helles] }
+  - { id: dunkel, lemma: dunkel, pos: adj, freq_rank: null, forms: [dunkel, dunkle, dunklen, dunkler, dunkles] }
+  - { id: rot, lemma: rot, pos: adj, freq_rank: null, forms: [rot, rote, roten, roter, rotes] }
+  - { id: blau, lemma: blau, pos: adj, freq_rank: null, forms: [blau, blaue, blauen, blauer, blaues] }
+  - { id: weiss_adj, lemma: weiß, pos: adj, freq_rank: null, forms: [weiß, weiße, weißen, weißer, weißes] }
+  - { id: gelb, lemma: gelb, pos: adj, freq_rank: null, forms: [gelb, gelbe, gelben, gelber, gelbes] }
+  - { id: leise, lemma: leise, pos: adj, freq_rank: null, forms: [leise, leisen, leiser] }
+  - { id: leer, lemma: leer, pos: adj, freq_rank: null, forms: [leer, leere, leeren, leerer, leeres] }
+  - { id: hart, lemma: hart, pos: adj, freq_rank: null, forms: [hart, harte, harten, harter, hartes] }
+  - { id: weich, lemma: weich, pos: adj, freq_rank: null, forms: [weich, weiche, weichen, weicher, weiches] }
+  - { id: gesund, lemma: gesund, pos: adj, freq_rank: null, forms: [gesund, gesunde, gesunden, gesunder] }
+  - { id: krank, lemma: krank, pos: adj, freq_rank: null, forms: [krank, kranke, kranken, kranker] }
+  - { id: gluecklich, lemma: glücklich, pos: adj, freq_rank: null, forms: [glücklich, glückliche, glücklichen] }
+  - { id: traurig, lemma: traurig, pos: adj, freq_rank: null, forms: [traurig, traurige, traurigen] }
+  - { id: ruhig, lemma: ruhig, pos: adj, freq_rank: null, forms: [ruhig, ruhige, ruhigen] }
+  - { id: muede, lemma: müde, pos: adj, freq_rank: null, forms: [müde, müden] }
+  - { id: wach, lemma: wach, pos: adj, freq_rank: null, forms: [wach, wache] }
+  - { id: wahr, lemma: wahr, pos: adj, freq_rank: null, forms: [wahr, wahre, wahren, wahres] }
+  - { id: tief, lemma: tief, pos: adj, freq_rank: null, forms: [tief, tiefe, tiefen, tiefer, tiefes] }
+
+  # Nouns (124)
+  - { id: zeit, lemma: Zeit, pos: noun, freq_rank: 101, forms: [Zeit, Zeiten] }
+  - { id: mensch, lemma: Mensch, pos: noun, freq_rank: 125, forms: [Mensch, Menschen] }
+  - { id: jahr, lemma: Jahr, pos: noun, freq_rank: 138, forms: [Jahr, Jahre, Jahren, Jahres] }
+  - { id: mann, lemma: Mann, pos: noun, freq_rank: 173, forms: [Mann, Männer, Männern, Mannes] }
+  - { id: tag, lemma: Tag, pos: noun, freq_rank: 189, forms: [Tag, Tage, Tagen, Tages] }
+  - { id: ende, lemma: Ende, pos: noun, freq_rank: 198, forms: [Ende, Enden, Endes] }
+  - { id: uhr, lemma: Uhr, pos: noun, freq_rank: 200, forms: [Uhr, Uhren] }
+  - { id: weg_noun, lemma: Weg, pos: noun, freq_rank: 201, forms: [Weg, Wege, Wegen, Weges] }
+  - { id: frau, lemma: Frau, pos: noun, freq_rank: 205, forms: [Frau, Frauen] }
+  - { id: stadt, lemma: Stadt, pos: noun, freq_rank: 206, forms: [Stadt, Städte, Städten] }
+  - { id: welt, lemma: Welt, pos: noun, freq_rank: 207, forms: [Welt, Welten] }
+  - { id: leute, lemma: Leute, pos: noun, freq_rank: 215, forms: [Leute, Leuten] }
+  - { id: recht_noun, lemma: Recht, pos: noun, freq_rank: 227, forms: [Recht, Rechte, Rechten] }
+  - { id: kind, lemma: Kind, pos: noun, freq_rank: 230, forms: [Kind, Kinder, Kindern, Kindes] }
+  - { id: geld, lemma: Geld, pos: noun, freq_rank: 233, forms: [Geld, Geldes, Gelder] }
+  - { id: teil, lemma: Teil, pos: noun, freq_rank: 238, forms: [Teil, Teile, Teilen, Teils] }
+  - { id: arbeit, lemma: Arbeit, pos: noun, freq_rank: 246, forms: [Arbeit, Arbeiten] }
+  - { id: frage, lemma: Frage, pos: noun, freq_rank: 251, forms: [Frage, Fragen] }
+  - { id: paar, lemma: Paar, pos: noun, freq_rank: 258, forms: [Paar, Paare] }
+  - { id: fall, lemma: Fall, pos: noun, freq_rank: 266, forms: [Fall, Fälle, Fällen, Falls] }
+  - { id: art, lemma: Art, pos: noun, freq_rank: 289, forms: [Art, Arten] }
+  - { id: seite, lemma: Seite, pos: noun, freq_rank: 302, forms: [Seite, Seiten] }
+  - { id: spiel, lemma: Spiel, pos: noun, freq_rank: 303, forms: [Spiel, Spiele, Spielen, Spiels] }
+  - { id: liebe, lemma: Liebe, pos: noun, freq_rank: 309, forms: [Liebe] }
+  - { id: land, lemma: Land, pos: noun, freq_rank: 313, forms: [Land, Länder, Ländern, Landes] }
+  - { id: platz, lemma: Platz, pos: noun, freq_rank: 319, forms: [Platz, Plätze, Plätzen] }
+  - { id: geschichte, lemma: Geschichte, pos: noun, freq_rank: 321, forms: [Geschichte, Geschichten] }
+  - { id: familie, lemma: Familie, pos: noun, freq_rank: 344, forms: [Familie, Familien] }
+  - { id: haus, lemma: Haus, pos: noun, freq_rank: 346, forms: [Haus, Häuser, Häusern, Hauses, Hause] }
+  - { id: bild, lemma: Bild, pos: noun, freq_rank: 349, forms: [Bild, Bilder, Bildern, Bildes] }
+  - { id: minute, lemma: Minute, pos: noun, freq_rank: 360, forms: [Minute, Minuten] }
+  - { id: woche, lemma: Woche, pos: noun, freq_rank: 373, forms: [Woche, Wochen] }
+  - { id: grund, lemma: Grund, pos: noun, freq_rank: 378, forms: [Grund, Gründe, Gründen, Grundes] }
+  - { id: name, lemma: Name, pos: noun, freq_rank: 380, forms: [Name, Namen, Namens] }
+  - { id: problem, lemma: Problem, pos: noun, freq_rank: 381, forms: [Problem, Probleme, Problemen, Problems] }
+  - { id: nacht, lemma: Nacht, pos: noun, freq_rank: 384, forms: [Nacht, Nächte, Nächten] }
+  - { id: stunde, lemma: Stunde, pos: noun, freq_rank: 387, forms: [Stunde, Stunden] }
+  - { id: beispiel, lemma: Beispiel, pos: noun, freq_rank: 389, forms: [Beispiel, Beispiele, Beispielen] }
+  - { id: schule, lemma: Schule, pos: noun, freq_rank: 397, forms: [Schule, Schulen] }
+  - { id: essen_noun, lemma: Essen, pos: noun, freq_rank: 402, forms: [Essen, Essens] }
+  - { id: abend, lemma: Abend, pos: noun, freq_rank: 405, forms: [Abend, Abende, Abends] }
+  - { id: dank, lemma: Dank, pos: noun, freq_rank: 406, forms: [Dank] }
+  - { id: musik, lemma: Musik, pos: noun, freq_rank: 412, forms: [Musik] }
+  - { id: wasser, lemma: Wasser, pos: noun, freq_rank: 415, forms: [Wasser, Wassers] }
+  - { id: ort, lemma: Ort, pos: noun, freq_rank: 422, forms: [Ort, Orte, Orten, Ortes] }
+  - { id: auto, lemma: Auto, pos: noun, freq_rank: 426, forms: [Auto, Autos] }
+  - { id: hand, lemma: Hand, pos: noun, freq_rank: 432, forms: [Hand, Hände, Händen] }
+  - { id: kopf, lemma: Kopf, pos: noun, freq_rank: 434, forms: [Kopf, Köpfe, Köpfen, Kopfes] }
+  - { id: person, lemma: Person, pos: noun, freq_rank: 445, forms: [Person, Personen] }
+  - { id: alter, lemma: Alter, pos: noun, freq_rank: 455, forms: [Alter, Alters] }
+  - { id: anfang, lemma: Anfang, pos: noun, freq_rank: 456, forms: [Anfang, Anfänge] }
+  - { id: strasse, lemma: Straße, pos: noun, freq_rank: 462, forms: [Straße, Straßen, Strasse] }
+  - { id: eltern, lemma: Eltern, pos: noun, freq_rank: 465, forms: [Eltern] }
+  - { id: mutter, lemma: Mutter, pos: noun, freq_rank: 470, forms: [Mutter, Mütter] }
+  - { id: auge, lemma: Auge, pos: noun, freq_rank: 472, forms: [Auge, Augen] }
+  - { id: gruppe, lemma: Gruppe, pos: noun, freq_rank: 476, forms: [Gruppe, Gruppen] }
+  - { id: glueck, lemma: Glück, pos: noun, freq_rank: 488, forms: [Glück, Glücks] }
+  - { id: hilfe, lemma: Hilfe, pos: noun, freq_rank: 490, forms: [Hilfe, Hilfen] }
+  - { id: sache, lemma: Sache, pos: noun, freq_rank: 495, forms: [Sache, Sachen] }
+  - { id: richtung, lemma: Richtung, pos: noun, freq_rank: null, forms: [Richtung, Richtungen] }
+  - { id: buch, lemma: Buch, pos: noun, freq_rank: null, forms: [Buch, Bücher, Büchern, Buchs] }
+  - { id: ding, lemma: Ding, pos: noun, freq_rank: null, forms: [Ding, Dinge, Dingen] }
+  - { id: sohn, lemma: Sohn, pos: noun, freq_rank: null, forms: [Sohn, Söhne] }
+  - { id: spass, lemma: Spaß, pos: noun, freq_rank: null, forms: [Spaß, Spass] }
+  - { id: stelle, lemma: Stelle, pos: noun, freq_rank: null, forms: [Stelle, Stellen] }
+  - { id: wort, lemma: Wort, pos: noun, freq_rank: null, forms: [Wort, Wörter, Worte, Worten, Wortes] }
+  - { id: maedchen, lemma: Mädchen, pos: noun, freq_rank: null, forms: [Mädchen, Mädchens] }
+  - { id: vater, lemma: Vater, pos: noun, freq_rank: null, forms: [Vater, Väter, Vaters] }
+  - { id: zukunft, lemma: Zukunft, pos: noun, freq_rank: null, forms: [Zukunft] }
+  - { id: form, lemma: Form, pos: noun, freq_rank: null, forms: [Form, Formen] }
+  - { id: idee, lemma: Idee, pos: noun, freq_rank: null, forms: [Idee, Ideen] }
+  - { id: wert, lemma: Wert, pos: noun, freq_rank: null, forms: [Wert, Werte, Werten] }
+  - { id: freund, lemma: Freund, pos: noun, freq_rank: null, forms: [Freund, Freunde, Freunden, Freundin] }
+  - { id: ziel, lemma: Ziel, pos: noun, freq_rank: null, forms: [Ziel, Ziele, Zielen] }
+  - { id: angst, lemma: Angst, pos: noun, freq_rank: null, forms: [Angst, Ängste] }
+  - { id: preis, lemma: Preis, pos: noun, freq_rank: null, forms: [Preis, Preise] }
+  - { id: tod, lemma: Tod, pos: noun, freq_rank: null, forms: [Tod, Todes] }
+  - { id: zahl, lemma: Zahl, pos: noun, freq_rank: null, forms: [Zahl, Zahlen] }
+  - { id: blick, lemma: Blick, pos: noun, freq_rank: null, forms: [Blick, Blicke] }
+  - { id: meinung, lemma: Meinung, pos: noun, freq_rank: null, forms: [Meinung, Meinungen] }
+  - { id: moment, lemma: Moment, pos: noun, freq_rank: null, forms: [Moment, Momente] }
+  - { id: mitte, lemma: Mitte, pos: noun, freq_rank: null, forms: [Mitte] }
+  - { id: raum, lemma: Raum, pos: noun, freq_rank: null, forms: [Raum, Räume, Räumen] }
+  - { id: stueck, lemma: Stück, pos: noun, freq_rank: null, forms: [Stück, Stücke] }
+  - { id: tochter, lemma: Tochter, pos: noun, freq_rank: null, forms: [Tochter, Töchter] }
+  - { id: wohnung, lemma: Wohnung, pos: noun, freq_rank: null, forms: [Wohnung, Wohnungen] }
+  - { id: sorge, lemma: Sorge, pos: noun, freq_rank: null, forms: [Sorge, Sorgen] }
+  - { id: sprache, lemma: Sprache, pos: noun, freq_rank: null, forms: [Sprache, Sprachen] }
+  - { id: fehler, lemma: Fehler, pos: noun, freq_rank: null, forms: [Fehler, Fehlern] }
+  - { id: gefuehl, lemma: Gefühl, pos: noun, freq_rank: null, forms: [Gefühl, Gefühle, Gefühlen, Gefühls] }
+  - { id: antwort, lemma: Antwort, pos: noun, freq_rank: null, forms: [Antwort, Antworten] }
+  - { id: gesicht, lemma: Gesicht, pos: noun, freq_rank: null, forms: [Gesicht, Gesichter, Gesichtern] }
+  - { id: gedanke, lemma: Gedanke, pos: noun, freq_rank: null, forms: [Gedanke, Gedanken] }
+  - { id: herz, lemma: Herz, pos: noun, freq_rank: null, forms: [Herz, Herzen, Herzens] }
+  - { id: naehe, lemma: Nähe, pos: noun, freq_rank: null, forms: [Nähe] }
+  - { id: sinn, lemma: Sinn, pos: noun, freq_rank: null, forms: [Sinn, Sinne, Sinnen, Sinns] }
+  - { id: luft, lemma: Luft, pos: noun, freq_rank: null, forms: [Luft] }
+  - { id: stimme, lemma: Stimme, pos: noun, freq_rank: null, forms: [Stimme, Stimmen] }
+  - { id: boden, lemma: Boden, pos: noun, freq_rank: null, forms: [Boden, Böden] }
+  - { id: bruder, lemma: Bruder, pos: noun, freq_rank: null, forms: [Bruder, Brüder] }
+  - { id: kreis, lemma: Kreis, pos: noun, freq_rank: null, forms: [Kreis, Kreise] }
+  - { id: koerper, lemma: Körper, pos: noun, freq_rank: null, forms: [Körper, Körpers] }
+  - { id: punkt, lemma: Punkt, pos: noun, freq_rank: null, forms: [Punkt, Punkte, Punkten] }
+  - { id: licht, lemma: Licht, pos: noun, freq_rank: null, forms: [Licht, Lichter] }
+  - { id: regel, lemma: Regel, pos: noun, freq_rank: null, forms: [Regel, Regeln] }
+  - { id: kraft, lemma: Kraft, pos: noun, freq_rank: null, forms: [Kraft, Kräfte] }
+  - { id: zimmer, lemma: Zimmer, pos: noun, freq_rank: null, forms: [Zimmer, Zimmern] }
+  - { id: sonne, lemma: Sonne, pos: noun, freq_rank: null, forms: [Sonne, Sonnen] }
+  - { id: baum, lemma: Baum, pos: noun, freq_rank: null, forms: [Baum, Bäume, Bäumen] }
+  - { id: tier, lemma: Tier, pos: noun, freq_rank: null, forms: [Tier, Tiere, Tieren, Tiers] }
+  - { id: freude, lemma: Freude, pos: noun, freq_rank: null, forms: [Freude, Freuden] }
+  - { id: tisch, lemma: Tisch, pos: noun, freq_rank: null, forms: [Tisch, Tische, Tischen] }
+  - { id: stuhl, lemma: Stuhl, pos: noun, freq_rank: null, forms: [Stuhl, Stühle] }
+  - { id: tuer, lemma: Tür, pos: noun, freq_rank: null, forms: [Tür, Türen] }
+  - { id: fenster, lemma: Fenster, pos: noun, freq_rank: null, forms: [Fenster, Fenstern] }
+  - { id: wand, lemma: Wand, pos: noun, freq_rank: null, forms: [Wand, Wände] }
+  - { id: bett, lemma: Bett, pos: noun, freq_rank: null, forms: [Bett, Betten] }
+  - { id: brot, lemma: Brot, pos: noun, freq_rank: null, forms: [Brot, Brote] }
+  - { id: mund, lemma: Mund, pos: noun, freq_rank: null, forms: [Mund, Münder] }
+  - { id: ohr, lemma: Ohr, pos: noun, freq_rank: null, forms: [Ohr, Ohren] }
+  - { id: fuss, lemma: Fuß, pos: noun, freq_rank: null, forms: [Fuß, Füße, Füßen] }
+  - { id: farbe, lemma: Farbe, pos: noun, freq_rank: null, forms: [Farbe, Farben] }
+  - { id: leben_noun, lemma: Leben, pos: noun, freq_rank: 132, forms: [Leben, Lebens] }
+  - { id: ruhe, lemma: Ruhe, pos: noun, freq_rank: null, forms: [Ruhe] }
+  - { id: morgen_noun, lemma: Morgen, pos: noun, freq_rank: 333, forms: [Morgen] }

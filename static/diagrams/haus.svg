@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" role="img" aria-label="Haus">
+  <polygon points="22,42 60,14 98,42" fill="#dc2626"/>
+  <rect x="30" y="42" width="60" height="36" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+  <rect x="52" y="54" width="16" height="24" fill="#92400e"/>
+</svg>

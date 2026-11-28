@@ -1,0 +1,30 @@
+{
+  "antigravity-gui": {
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ../hooks/antigravity_gui_hook.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ../hooks/antigravity_gui_hook.py",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ../hooks/antigravity_gui_hook.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

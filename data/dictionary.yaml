@@ -1,0 +1,5038 @@
+entries:
+- id: der_art
+  lemma: der
+  pos: det
+  layer: 0
+  kind: seed
+  freq_rank: 1
+  forms:
+  - der
+  - die
+  - das
+  - den
+  - dem
+  - des
+  emoji: 👉
+  example: der Mann, die Frau, das Kind
+- id: ein
+  lemma: ein
+  pos: det
+  layer: 0
+  kind: seed
+  freq_rank: 14
+  forms:
+  - ein
+  - eine
+  - einen
+  - einem
+  - einer
+  - eines
+  emoji: 1️⃣
+  example: ein Haus, eine Hand, ein Kind
+- id: ich
+  lemma: ich
+  pos: pron
+  layer: 0
+  kind: seed
+  freq_rank: 6
+  forms:
+  - ich
+  - mich
+  - mir
+  emoji: 🙋
+  gesture: Mit dem Finger auf sich selbst zeigen.
+  example: Ich bin hier.
+- id: du
+  lemma: du
+  pos: pron
+  layer: 0
+  kind: seed
+  freq_rank: 38
+  forms:
+  - du
+  - dich
+  - dir
+  emoji: 🫵
+  gesture: Mit der Hand auf eine andere Person zeigen.
+  example: Du siehst das Haus.
+- id: er
+  lemma: er
+  pos: pron
+  layer: 0
+  kind: seed
+  freq_rank: 25
+  forms:
+  - er
+  - ihn
+  - ihm
+  emoji: 👨
+  example: Er geht mit dem Kind.
+- id: sie_sg
+  lemma: sie
+  pos: pron
+  layer: 0
+  kind: seed
+  freq_rank: 18
+  forms:
+  - sie
+  - ihr
+  emoji: 👩
+  example: Sie hat ein Haus.
+- id: es
+  lemma: es
+  pos: pron
+  layer: 0
+  kind: seed
+  freq_rank: 13
+  forms:
+  - es
+  emoji: 📦
+  example: Es ist klein.
+- id: wir
+  lemma: wir
+  pos: pron
+  layer: 0
+  kind: seed
+  freq_rank: 37
+  forms:
+  - wir
+  - uns
+  emoji: 🧑‍🤝‍🧑
+  example: Wir sind hier.
+- id: und
+  lemma: und
+  pos: conj
+  layer: 0
+  kind: seed
+  freq_rank: 3
+  forms:
+  - und
+  emoji: ➕
+  example: Frau und Mann, Tag und Nacht
+- id: oder
+  lemma: oder
+  pos: conj
+  layer: 0
+  kind: seed
+  freq_rank: 42
+  forms:
+  - oder
+  emoji: 🔀
+  example: groß oder klein, ja oder nein
+- id: nicht
+  lemma: nicht
+  pos: part
+  layer: 0
+  kind: seed
+  freq_rank: 8
+  forms:
+  - nicht
+  emoji: 🚫
+  gesture: Den Kopf nach links und rechts bewegen.
+  example: Das ist nicht gut.
+- id: ja
+  lemma: ja
+  pos: part
+  layer: 0
+  kind: seed
+  freq_rank: 60
+  forms:
+  - ja
+  emoji: ✅
+  gesture: Den Kopf nach unten und oben bewegen.
+  example: Ja, das ist gut.
+- id: nein
+  lemma: nein
+  pos: part
+  layer: 0
+  kind: seed
+  freq_rank: 281
+  forms:
+  - nein
+  emoji: ❌
+  example: Nein, das ist nicht mein Haus.
+- id: in
+  lemma: in
+  pos: prep
+  layer: 0
+  kind: seed
+  freq_rank: 4
+  forms:
+  - in
+  - im
+  - ins
+  emoji: 📥
+  diagram: diagrams/in.svg
+  example: Das Tier ist in dem Haus.
+- id: auf
+  lemma: auf
+  pos: prep
+  layer: 0
+  kind: seed
+  freq_rank: 15
+  forms:
+  - auf
+  emoji: 📖
+  diagram: diagrams/auf.svg
+  example: Etwas liegt auf dem Haus.
+- id: an
+  lemma: an
+  pos: prep
+  layer: 0
+  kind: seed
+  freq_rank: 26
+  forms:
+  - an
+  - am
+  - ans
+  emoji: 📌
+  diagram: diagrams/an.svg
+  example: Die Hand ist an dem Baum.
+- id: mit
+  lemma: mit
+  pos: prep
+  layer: 0
+  kind: seed
+  freq_rank: 12
+  forms:
+  - mit
+  emoji: 🤝
+  diagram: diagrams/mit.svg
+  example: Das Kind geht mit der Frau.
+- id: von
+  lemma: von
+  pos: prep
+  layer: 0
+  kind: seed
+  freq_rank: 11
+  forms:
+  - von
+  - vom
+  emoji: ➡️
+  diagram: diagrams/von.svg
+  example: Ich gehe von dem Haus.
+- id: zu
+  lemma: zu
+  pos: prep
+  layer: 0
+  kind: seed
+  freq_rank: 9
+  forms:
+  - zu
+  - zum
+  - zur
+  emoji: 🎯
+  diagram: diagrams/zu.svg
+  example: Ich gehe zu dem Baum.
+- id: fuer
+  lemma: für
+  pos: prep
+  layer: 0
+  kind: seed
+  freq_rank: 16
+  forms:
+  - für
+  emoji: 🎁
+  example: Das Wasser ist für das Kind.
+- id: hier
+  lemma: hier
+  pos: adv
+  layer: 0
+  kind: seed
+  freq_rank: 68
+  forms:
+  - hier
+  emoji: 📍
+  gesture: Mit dem Finger nach unten auf den eigenen Platz zeigen.
+  example: Ich bin hier.
+- id: da
+  lemma: da
+  pos: adv
+  layer: 0
+  kind: seed
+  freq_rank: 55
+  forms:
+  - da
+  emoji: 👉
+  example: Der Baum ist da.
+- id: etwas
+  lemma: etwas
+  pos: pron
+  layer: 0
+  kind: seed
+  freq_rank: 114
+  forms:
+  - etwas
+  emoji: 🪨
+  example: In der Hand ist etwas.
+- id: was
+  lemma: was
+  pos: pron
+  layer: 0
+  kind: seed
+  freq_rank: 44
+  forms:
+  - was
+  emoji: ❓
+  example: Was ist das?
+- id: wer
+  lemma: wer
+  pos: pron
+  layer: 0
+  kind: seed
+  freq_rank: 133
+  forms:
+  - wer
+  - wen
+  - wem
+  - wessen
+  emoji: 🧑
+  example: Wer ist da?
+- id: wo
+  lemma: wo
+  pos: adv
+  layer: 0
+  kind: seed
+  freq_rank: 123
+  forms:
+  - wo
+  emoji: 🗺️
+  example: Wo ist das Haus?
+- id: sein_verb
+  lemma: sein
+  pos: verb
+  layer: 0
+  kind: seed
+  freq_rank: 7
+  forms:
+  - sein
+  - bin
+  - bist
+  - ist
+  - sind
+  - seid
+  - war
+  - warst
+  - waren
+  - sei
+  - seien
+  - wäre
+  - wären
+  - gewesen
+  emoji: 🟢
+  example: Das Kind ist hier. Wir sind da.
+- id: haben
+  lemma: haben
+  pos: verb
+  layer: 0
+  kind: seed
+  freq_rank: 33
+  forms:
+  - haben
+  - habe
+  - hab
+  - hast
+  - hat
+  - habt
+  - hatte
+  - hattest
+  - hatten
+  - hätte
+  - hätten
+  - gehabt
+  emoji: 🤲
+  example: Ich habe etwas in der Hand.
+- id: gehen
+  lemma: gehen
+  pos: verb
+  layer: 0
+  kind: seed
+  freq_rank: 99
+  forms:
+  - gehen
+  - gehe
+  - gehst
+  - geht
+  - ging
+  - gingen
+  - gegangen
+  - geh
+  emoji: 🚶
+  example: Der Mann geht zu dem Haus.
+- id: sehen
+  lemma: sehen
+  pos: verb
+  layer: 0
+  kind: seed
+  freq_rank: 187
+  forms:
+  - sehen
+  - sehe
+  - siehst
+  - sieht
+  - sah
+  - sahen
+  - gesehen
+  - siehe
+  - sieh
+  emoji: 👀
+  example: Ich sehe die Sonne mit dem Auge.
+- id: geben
+  lemma: geben
+  pos: verb
+  layer: 0
+  kind: seed
+  freq_rank: 90
+  forms:
+  - geben
+  - gebe
+  - gibst
+  - gibt
+  - gab
+  - gaben
+  - gegeben
+  - gib
+  emoji: 🤲
+  gesture: Eine offene Hand mit etwas zu einer anderen Person bewegen.
+  example: Die Frau gibt dem Kind Wasser.
+- id: nehmen
+  lemma: nehmen
+  pos: verb
+  layer: 0
+  kind: seed
+  freq_rank: 323
+  forms:
+  - nehmen
+  - nehme
+  - nimmst
+  - nimmt
+  - nahm
+  - nahmen
+  - genommen
+  - nimm
+  emoji: 🤏
+  gesture: Die Hand schließen und etwas zu sich ziehen.
+  example: Das Kind nimmt das Essen.
+- id: machen
+  lemma: machen
+  pos: verb
+  layer: 0
+  kind: seed
+  freq_rank: 104
+  forms:
+  - machen
+  - mache
+  - machst
+  - macht
+  - machte
+  - machten
+  - gemacht
+  - mach
+  emoji: 🛠️
+  gesture: Zwei Hände formen etwas.
+  example: Du machst etwas mit den Händen.
+- id: mensch
+  lemma: Mensch
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 125
+  forms:
+  - Mensch
+  - Menschen
+  emoji: 🧑
+  example: Ein Mensch hat zwei Augen und zwei Hände.
+- id: frau
+  lemma: Frau
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 205
+  forms:
+  - Frau
+  - Frauen
+  emoji: 👩
+  example: Die Frau ist ein Mensch.
+- id: mann
+  lemma: Mann
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 173
+  forms:
+  - Mann
+  - Männer
+  - Männern
+  - Mannes
+  emoji: 👨
+  example: Der Mann ist ein Mensch.
+- id: kind
+  lemma: Kind
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 230
+  forms:
+  - Kind
+  - Kinder
+  - Kindern
+  - Kindes
+  emoji: 🧒
+  example: Ein kleines Kind.
+- id: haus
+  lemma: Haus
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 346
+  forms:
+  - Haus
+  - Häuser
+  - Häusern
+  - Hauses
+  - Hause
+  emoji: 🏠
+  diagram: diagrams/haus.svg
+  example: Das Haus ist groß.
+- id: wasser
+  lemma: Wasser
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 415
+  forms:
+  - Wasser
+  - Wassers
+  emoji: 💧
+  diagram: diagrams/wasser.svg
+  example: Klares Wasser.
+- id: essen_noun
+  lemma: Essen
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 402
+  forms:
+  - Essen
+  - Essens
+  emoji: 🍞
+  example: Gutes Essen für das Kind.
+- id: hand
+  lemma: Hand
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 432
+  forms:
+  - Hand
+  - Hände
+  - Händen
+  emoji: ✋
+  diagram: diagrams/hand.svg
+  example: Die linke und die rechte Hand.
+- id: auge
+  lemma: Auge
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 472
+  forms:
+  - Auge
+  - Augen
+  emoji: 👁️
+  diagram: diagrams/auge.svg
+  example: Ein Mensch hat zwei Augen.
+- id: tag
+  lemma: Tag
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 189
+  forms:
+  - Tag
+  - Tage
+  - Tagen
+  - Tages
+  emoji: ☀️
+  example: 'Die Sonne ist da: Tag.'
+- id: nacht
+  lemma: Nacht
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 384
+  forms:
+  - Nacht
+  - Nächte
+  - Nächten
+  emoji: 🌙
+  example: 'Die Sonne ist nicht da: Nacht.'
+- id: sonne
+  lemma: Sonne
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: null
+  forms:
+  - Sonne
+  - Sonnen
+  emoji: ☀️
+  diagram: diagrams/sonne.svg
+  example: Die Sonne am Tag.
+- id: baum
+  lemma: Baum
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: null
+  forms:
+  - Baum
+  - Bäume
+  - Bäumen
+  emoji: 🌳
+  diagram: diagrams/baum.svg
+  example: Ein großer Baum.
+- id: tier
+  lemma: Tier
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: null
+  forms:
+  - Tier
+  - Tiere
+  - Tieren
+  - Tiers
+  emoji: 🐾
+  example: Ein kleines Tier.
+- id: geld
+  lemma: Geld
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: 233
+  forms:
+  - Geld
+  - Geldes
+  - Gelder
+  emoji: 💶
+  example: Geld in der Hand.
+- id: gut
+  lemma: gut
+  pos: adj
+  layer: 0
+  kind: seed
+  freq_rank: 89
+  forms:
+  - gut
+  - gute
+  - guten
+  - guter
+  - gutes
+  - gutem
+  - besser
+  - beste
+  - besten
+  emoji: 👍
+  example: Das Essen ist gut.
+- id: schlecht
+  lemma: schlecht
+  pos: adj
+  layer: 0
+  kind: seed
+  freq_rank: null
+  forms:
+  - schlecht
+  - schlechte
+  - schlechten
+  - schlechter
+  - schlechtes
+  emoji: 👎
+  example: Das Essen ist schlecht.
+- id: gross
+  lemma: groß
+  pos: adj
+  layer: 0
+  kind: seed
+  freq_rank: 259
+  forms:
+  - groß
+  - große
+  - großen
+  - großer
+  - großes
+  - großem
+  - grosse
+  - grossen
+  - grösste
+  - größte
+  emoji: 🐘
+  example: Ein großer Baum.
+- id: klein
+  lemma: klein
+  pos: adj
+  layer: 0
+  kind: seed
+  freq_rank: 340
+  forms:
+  - klein
+  - kleine
+  - kleinen
+  - kleiner
+  - kleines
+  - kleinem
+  emoji: 🐁
+  example: Ein kleines Tier.
+- id: kein
+  lemma: kein
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 79
+  forms:
+  - kein
+  - keine
+  - keinen
+  - keinem
+  - keiner
+  - keines
+  definition: nicht ein; etwas ist nicht da.
+- id: nichts
+  lemma: nichts
+  pos: pron
+  layer: 1
+  kind: defined
+  freq_rank: 129
+  forms:
+  - nichts
+  definition: nicht etwas; da ist nicht ein Etwas.
+- id: dieser
+  lemma: dieser
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 75
+  forms:
+  - dieser
+  - diese
+  - dieses
+  - diesen
+  - diesem
+  - dies
+  definition: das hier, das du mit dem Auge siehst.
+- id: mein
+  lemma: mein
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 106
+  forms:
+  - mein
+  - meine
+  - meinen
+  - meinem
+  - meiner
+  - meines
+  definition: von mir; ich habe es.
+- id: dein
+  lemma: dein
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 255
+  forms:
+  - dein
+  - deine
+  - deinen
+  - deinem
+  - deiner
+  - deines
+  definition: von dir; du hast es.
+- id: sein_det
+  lemma: sein
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 96
+  forms:
+  - sein
+  - seine
+  - seinen
+  - seinem
+  - seiner
+  - seines
+  definition: von ihm; ein Mann oder ein Kind hat es.
+- id: ihr_det
+  lemma: ihr
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 92
+  forms:
+  - ihr
+  - ihre
+  - ihren
+  - ihrem
+  - ihrer
+  - ihres
+  definition: von ihr; eine Frau hat es.
+- id: unser
+  lemma: unser
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 218
+  forms:
+  - unser
+  - unsere
+  - unseren
+  - unserem
+  - unserer
+  - unseres
+  definition: von uns; wir haben es.
+- id: alle
+  lemma: alle
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 80
+  forms:
+  - alle
+  - aller
+  - allen
+  - allem
+  - alles
+  definition: du, ich, er, sie, wir, Mann, Frau und Kind; nicht ein kleines.
+- id: viel
+  lemma: viel
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 100
+  forms:
+  - viel
+  - viele
+  - vielen
+  - vielem
+  - vieler
+  - vieles
+  definition: groß; ein großes von etwas, nicht ein kleines.
+- id: wenig
+  lemma: wenig
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 305
+  forms:
+  - wenig
+  - wenige
+  - wenigen
+  - weniger
+  - wenigem
+  definition: klein; nicht groß in der Hand.
+- id: mehr
+  lemma: mehr
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 61
+  forms:
+  - mehr
+  definition: groß und groß; ein Haus und ein Haus.
+- id: andere
+  lemma: andere
+  pos: det
+  layer: 1
+  kind: defined
+  freq_rank: 135
+  forms:
+  - andere
+  - anderen
+  - anderer
+  - anderes
+  - anderem
+  definition: nicht das hier, das da.
+- id: ihr_pron
+  lemma: ihr
+  pos: pron
+  layer: 1
+  kind: defined
+  freq_rank: 72
+  forms:
+  - ihr
+  - euch
+  definition: du und er oder du und sie.
+- id: sich
+  lemma: sich
+  pos: pron
+  layer: 1
+  kind: defined
+  freq_rank: 20
+  forms:
+  - sich
+  definition: ein Mensch macht es für den Menschen.
+- id: man
+  lemma: man
+  pos: pron
+  layer: 1
+  kind: defined
+  freq_rank: 48
+  forms:
+  - man
+  definition: ein Mensch oder Menschen.
+- id: jemand
+  lemma: jemand
+  pos: pron
+  layer: 1
+  kind: defined
+  freq_rank: 295
+  forms:
+  - jemand
+  - jemanden
+  - jemandem
+  definition: ein Mensch, und du siehst nicht wer.
+- id: niemand
+  lemma: niemand
+  pos: pron
+  layer: 1
+  kind: defined
+  freq_rank: 493
+  forms:
+  - niemand
+  - niemanden
+  - niemandem
+  definition: nicht ein Mensch; da ist nicht ein Mensch.
+- id: eins
+  lemma: eins
+  pos: num
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - eins
+  definition: ein Haus, ein Kind, eine Hand.
+- id: aus
+  lemma: aus
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 32
+  forms:
+  - aus
+  definition: von in dem Haus zu nicht in dem Haus.
+- id: nach
+  lemma: nach
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 35
+  forms:
+  - nach
+  definition: zu dem Haus gehen; von hier zu da.
+- id: ohne
+  lemma: ohne
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 111
+  forms:
+  - ohne
+  definition: nicht mit; ein Mensch geht und hat das nicht.
+- id: bei
+  lemma: bei
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 29
+  forms:
+  - bei
+  - beim
+  definition: an oder mit; ein Kind ist an der Frau.
+- id: ueber
+  lemma: über
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 54
+  forms:
+  - über
+  definition: auf dem Haus, nicht an dem Haus.
+- id: unter
+  lemma: unter
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 87
+  forms:
+  - unter
+  definition: das Haus ist auf ihm, und es ist nicht auf dem Haus.
+- id: vor
+  lemma: vor
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 64
+  forms:
+  - vor
+  definition: da, wo das Auge sieht.
+- id: hinter
+  lemma: hinter
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 410
+  forms:
+  - hinter
+  definition: da, wo das Auge nicht sieht.
+- id: zwischen
+  lemma: zwischen
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 144
+  forms:
+  - zwischen
+  definition: ein Haus und ein Haus, und in dem ist ein Baum.
+- id: gegen
+  lemma: gegen
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 95
+  forms:
+  - gegen
+  definition: Hand an Hand, nicht mit.
+- id: aber
+  lemma: aber
+  pos: conj
+  layer: 1
+  kind: defined
+  freq_rank: 31
+  forms:
+  - aber
+  definition: das ist gut, das da ist nicht gut.
+- id: wenn
+  lemma: wenn
+  pos: conj
+  layer: 1
+  kind: defined
+  freq_rank: 41
+  forms:
+  - wenn
+  definition: 'mit dem, was da ist: der Tag ist da und die Sonne ist da.'
+- id: weil
+  lemma: weil
+  pos: conj
+  layer: 1
+  kind: defined
+  freq_rank: 112
+  forms:
+  - weil
+  definition: das macht es; es ist für das.
+- id: denn
+  lemma: denn
+  pos: conj
+  layer: 1
+  kind: defined
+  freq_rank: 105
+  forms:
+  - denn
+  definition: es ist für das, das macht es.
+- id: wie
+  lemma: wie
+  pos: conj
+  layer: 1
+  kind: defined
+  freq_rank: 30
+  forms:
+  - wie
+  definition: ein Baum und ein Baum; ein Baum ist gut und ein Baum ist gut.
+- id: als
+  lemma: als
+  pos: conj
+  layer: 1
+  kind: defined
+  freq_rank: 24
+  forms:
+  - als
+  definition: das ist groß, und das ist klein.
+- id: um
+  lemma: um
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 49
+  forms:
+  - um
+  definition: an dem Haus und an dem Haus.
+- id: durch
+  lemma: durch
+  pos: prep
+  layer: 1
+  kind: defined
+  freq_rank: 67
+  forms:
+  - durch
+  definition: in ein Haus gehen und von ihm gehen.
+- id: auch
+  lemma: auch
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 21
+  forms:
+  - auch
+  definition: und das da mit dem hier.
+- id: so
+  lemma: so
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 28
+  forms:
+  - so
+  definition: in dem hier, das du siehst.
+- id: noch
+  lemma: noch
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 36
+  forms:
+  - noch
+  definition: es war da und es ist da.
+- id: nur
+  lemma: nur
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 40
+  forms:
+  - nur
+  definition: ein Haus und nicht ein Baum.
+- id: dann
+  lemma: dann
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 56
+  forms:
+  - dann
+  definition: das ist da, und das geht.
+- id: schon
+  lemma: schon
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 58
+  forms:
+  - schon
+  definition: es ist da und war da, nicht nein.
+- id: immer
+  lemma: immer
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 73
+  forms:
+  - immer
+  definition: an dem Tag und in der Nacht, nicht nicht da.
+- id: jetzt
+  lemma: jetzt
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 74
+  forms:
+  - jetzt
+  definition: hier und an dem Tag hier.
+- id: wieder
+  lemma: wieder
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 78
+  forms:
+  - wieder
+  definition: es war da, es geht, und es ist da.
+- id: sehr
+  lemma: sehr
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 81
+  forms:
+  - sehr
+  definition: groß und groß; gut und gut.
+- id: ganz
+  lemma: ganz
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 103
+  forms:
+  - ganz
+  - ganze
+  - ganzen
+  - ganzer
+  - ganzes
+  definition: mit dem, was groß ist, und dem, was klein ist.
+- id: oft
+  lemma: oft
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 310
+  forms:
+  - oft
+  definition: Tag und Tag und Tag, nicht ein Tag.
+- id: nie
+  lemma: nie
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 199
+  forms:
+  - nie
+  definition: nicht an dem Tag und nicht in der Nacht.
+- id: heute
+  lemma: heute
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 127
+  forms:
+  - heute
+  definition: der Tag hier.
+- id: dort
+  lemma: dort
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 153
+  forms:
+  - dort
+  definition: da, nicht hier.
+- id: weg_adv
+  lemma: weg
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 201
+  forms:
+  - weg
+  definition: nicht hier und nicht da; von dem Haus gehen.
+- id: einfach
+  lemma: einfach
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 110
+  forms:
+  - einfach
+  - einfache
+  - einfachen
+  - einfacher
+  - einfaches
+  definition: ein kleines Kind macht es mit der Hand.
+- id: manchmal
+  lemma: manchmal
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - manchmal
+  definition: ein Tag ja, ein Tag nein.
+- id: selten
+  lemma: selten
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - selten
+  definition: ein Tag ja, Tag und Tag nein.
+- id: oben
+  lemma: oben
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 459
+  forms:
+  - oben
+  definition: da, wo die Sonne ist.
+- id: unten
+  lemma: unten
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - unten
+  definition: nicht da, wo die Sonne ist; da, wo das Haus ist.
+- id: links
+  lemma: links
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - links
+  definition: an der einen Hand.
+- id: rechts
+  lemma: rechts
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - rechts
+  definition: an der Hand, nicht an der einen Hand.
+- id: warum
+  lemma: warum
+  pos: adv
+  layer: 1
+  kind: defined
+  freq_rank: 166
+  forms:
+  - warum
+  definition: für was? Was macht es?
+- id: kommen
+  lemma: kommen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 128
+  forms:
+  - kommen
+  - komme
+  - kommst
+  - kommt
+  - kam
+  - kamen
+  - gekommen
+  - komm
+  definition: zu mir oder zu dir gehen.
+- id: bleiben
+  lemma: bleiben
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 350
+  forms:
+  - bleiben
+  - bleibe
+  - bleibst
+  - bleibt
+  - blieb
+  - blieben
+  - geblieben
+  definition: hier oder da sein und nicht gehen.
+- id: tun
+  lemma: tun
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 245
+  forms:
+  - tun
+  - tue
+  - tust
+  - tut
+  - tat
+  - taten
+  - getan
+  definition: etwas machen.
+- id: bekommen
+  lemma: bekommen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 336
+  forms:
+  - bekommen
+  - bekomme
+  - bekommst
+  - bekommt
+  - bekam
+  - bekamen
+  definition: du gibst mir etwas, und ich habe es.
+- id: sagen
+  lemma: sagen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 193
+  forms:
+  - sagen
+  - sage
+  - sagst
+  - sagt
+  - sagte
+  - sagten
+  - gesagt
+  - sag
+  definition: 'ein Mensch zu einem Menschen: ja oder nein.'
+- id: finden
+  lemma: finden
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 228
+  forms:
+  - finden
+  - finde
+  - findest
+  - findet
+  - fand
+  - fanden
+  - gefunden
+  definition: du siehst etwas, was nicht da war.
+- id: wissen
+  lemma: wissen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 167
+  forms:
+  - wissen
+  - weiß
+  - weiss
+  - weißt
+  - wisst
+  - wusste
+  - gewusst
+  definition: du siehst es in dir, und es ist ja, nicht nein.
+- id: denken
+  lemma: denken
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 475
+  forms:
+  - denken
+  - denke
+  - denkst
+  - denkt
+  - dachte
+  - gedacht
+  definition: in dir etwas machen, nicht mit den Händen.
+- id: wollen
+  lemma: wollen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 109
+  forms:
+  - wollen
+  - will
+  - willst
+  - wollt
+  - wollte
+  - wollten
+  - gewollt
+  definition: du machst ja in dir zu etwas.
+- id: koennen
+  lemma: können
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 53
+  forms:
+  - können
+  - kann
+  - kannst
+  - könnt
+  - konnte
+  - konnten
+  - könnte
+  - könnten
+  - gekonnt
+  definition: du machst es mit der Hand oder mit dem Auge, es geht.
+- id: helfen
+  lemma: helfen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - helfen
+  - helfe
+  - hilfst
+  - hilft
+  - half
+  - geholfen
+  definition: ein Mensch macht etwas Gutes für einen Menschen.
+- id: suchen
+  lemma: suchen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - suchen
+  - suche
+  - suchst
+  - sucht
+  - suchte
+  - gesucht
+  definition: mit den Augen gehen und etwas nicht sehen, und gehen.
+- id: kaufen
+  lemma: kaufen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - kaufen
+  - kaufe
+  - kaufst
+  - kauft
+  - kaufte
+  - gekauft
+  definition: Geld geben und etwas nehmen.
+- id: arbeiten
+  lemma: arbeiten
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 348
+  forms:
+  - arbeiten
+  - arbeite
+  - arbeitest
+  - arbeitet
+  - arbeitete
+  - gearbeitet
+  definition: mit den Händen oder für Geld etwas machen.
+- id: spielen
+  lemma: spielen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 341
+  forms:
+  - spielen
+  - spiele
+  - spielst
+  - spielt
+  - spielte
+  - gespielt
+  definition: ein Kind macht etwas Gutes mit einem Tier oder mit der Hand.
+- id: stehen
+  lemma: stehen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 194
+  forms:
+  - stehen
+  - stehe
+  - stehst
+  - steht
+  - stand
+  - standen
+  - gestanden
+  definition: ein Baum ist da und geht nicht.
+- id: liegen
+  lemma: liegen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 261
+  forms:
+  - liegen
+  - liege
+  - liegst
+  - liegt
+  - lag
+  - lagen
+  - gelegen
+  definition: auf dem Haus oder auf etwas sein und nicht gehen.
+- id: halten
+  lemma: halten
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 395
+  forms:
+  - halten
+  - halte
+  - hältst
+  - hält
+  - hielt
+  - gehalten
+  definition: etwas in der Hand haben und nicht gehen.
+- id: zeigen
+  lemma: zeigen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 399
+  forms:
+  - zeigen
+  - zeige
+  - zeigst
+  - zeigt
+  - zeigte
+  - gezeigt
+  definition: mit der Hand zu etwas gehen, und du siehst es.
+- id: bringen
+  lemma: bringen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 427
+  forms:
+  - bringen
+  - bringe
+  - bringst
+  - bringt
+  - brachte
+  - gebracht
+  definition: etwas nehmen und zu einem Menschen gehen und es geben.
+- id: leben_verb
+  lemma: leben
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 132
+  forms:
+  - leben
+  - lebe
+  - lebst
+  - lebt
+  - lebte
+  - gelebt
+  definition: da sein, Essen und Wasser haben, sehen und gehen.
+- id: essen_verb
+  lemma: essen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 402
+  forms:
+  - essen
+  - esse
+  - isst
+  - aß
+  - gegessen
+  definition: Essen nehmen und in den Menschen geben.
+- id: trinken
+  lemma: trinken
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - trinken
+  - trinke
+  - trinkst
+  - trinkt
+  - trank
+  - getrunken
+  definition: Wasser nehmen und in den Menschen geben.
+- id: schlafen
+  lemma: schlafen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - schlafen
+  - schlafe
+  - schläfst
+  - schläft
+  - schlief
+  - geschlafen
+  definition: in der Nacht die Augen zu machen und nicht sehen.
+- id: lachen
+  lemma: lachen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - lachen
+  - lache
+  - lachst
+  - lacht
+  - lachte
+  - gelacht
+  definition: ein Mensch hat Gutes in ihm und gibt es.
+- id: weinen
+  lemma: weinen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - weinen
+  - weine
+  - weinst
+  - weint
+  - weinte
+  - geweint
+  definition: Wasser von dem Auge geben; das ist schlecht.
+- id: hoeren
+  lemma: hören
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - hören
+  - höre
+  - hörst
+  - hört
+  - hörte
+  - gehört
+  definition: nicht mit dem Auge sehen; ein Mensch oder ein Tier macht etwas und du
+    hast es in dir.
+- id: sprechen
+  lemma: sprechen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - sprechen
+  - spreche
+  - sprichst
+  - spricht
+  - sprach
+  - gesprochen
+  definition: 'ein Mensch zu einem Menschen: ja, nein, was.'
+- id: fragen_verb
+  lemma: fragen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 312
+  forms:
+  - fragen
+  - frage
+  - fragst
+  - fragt
+  - fragte
+  - gefragt
+  definition: 'ein Mensch zu einem Menschen: was, wer oder wo?'
+- id: passieren
+  lemma: passieren
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - passieren
+  - passiert
+  - passierte
+  definition: etwas geht und ist da.
+- id: lieben
+  lemma: lieben
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - lieben
+  - liebe
+  - liebst
+  - liebt
+  - liebte
+  - geliebt
+  definition: ein Mensch ist für einen Menschen gut in ihm.
+- id: fuehlen
+  lemma: fühlen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - fühlen
+  - fühle
+  - fühlst
+  - fühlt
+  - fühlte
+  - gefühlt
+  definition: etwas in dir haben, gut oder schlecht.
+- id: bauen
+  lemma: bauen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - bauen
+  - baue
+  - baust
+  - baut
+  - baute
+  - gebaut
+  definition: mit den Händen ein Haus machen.
+- id: oeffnen
+  lemma: öffnen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - öffnen
+  - öffne
+  - öffnest
+  - öffnet
+  - öffnete
+  - geöffnet
+  definition: etwas an dem Haus machen, und du gehst in das Haus.
+- id: schliessen
+  lemma: schließen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - schließen
+  - schließe
+  - schließt
+  - schloss
+  - geschlossen
+  definition: etwas an dem Haus machen, und du gehst nicht in das Haus.
+- id: bezahlen
+  lemma: bezahlen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - bezahlen
+  - bezahle
+  - bezahlst
+  - bezahlt
+  - bezahlte
+  definition: Geld geben für etwas.
+- id: zahlen
+  lemma: zahlen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - zahlen
+  - zahle
+  - zahlst
+  - zahlt
+  - zahlte
+  - gezahlt
+  definition: Geld geben.
+- id: lernen
+  lemma: lernen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - lernen
+  - lerne
+  - lernst
+  - lernt
+  - lernte
+  - gelernt
+  definition: sehen und machen und in dir haben.
+- id: lesen
+  lemma: lesen
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - lesen
+  - lese
+  - liest
+  - las
+  - gelesen
+  definition: mit den Augen auf etwas gehen und es in dir sehen.
+- id: schreiben
+  lemma: schreiben
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: 481
+  forms:
+  - schreiben
+  - schreibe
+  - schreibst
+  - schreibt
+  - schrieb
+  - geschrieben
+  definition: mit der Hand etwas auf etwas machen, und ein Mensch sieht es.
+- id: fahren
+  lemma: fahren
+  pos: verb
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - fahren
+  - fahre
+  - fährst
+  - fährt
+  - fuhr
+  - gefahren
+  definition: nicht zu dem Haus gehen, mit einem großen Etwas gehen.
+- id: schoen
+  lemma: schön
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 282
+  forms:
+  - schön
+  - schöne
+  - schönen
+  - schöner
+  - schönes
+  - schönem
+  definition: Das ist etwas, das du siehst und das gut ist in dir.
+- id: neu
+  lemma: neu
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 156
+  forms:
+  - neu
+  - neue
+  - neuen
+  - neuer
+  - neues
+  - neuem
+  definition: es war nicht da, es ist da.
+- id: alt
+  lemma: alt
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 416
+  forms:
+  - alt
+  - alte
+  - alten
+  - alter
+  - altes
+  - altem
+  - älter
+  definition: es war Tag und Nacht und Tag und Nacht da.
+- id: jung
+  lemma: jung
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 419
+  forms:
+  - jung
+  - junge
+  - jungen
+  - junger
+  - junges
+  definition: ein kleines Kind, nicht ein großer Mann oder eine große Frau.
+- id: lang
+  lemma: lang
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 236
+  forms:
+  - lang
+  - lange
+  - langen
+  - langer
+  - langes
+  - länger
+  definition: groß von hier zu da.
+- id: kurz
+  lemma: kurz
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 331
+  forms:
+  - kurz
+  - kurze
+  - kurzen
+  - kurzer
+  - kurzes
+  definition: klein von hier zu da.
+- id: schnell
+  lemma: schnell
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 290
+  forms:
+  - schnell
+  - schnelle
+  - schnellen
+  - schneller
+  - schnelles
+  definition: 'in kleinem Tag? Nein: von hier zu da gehen, nicht klein.'
+- id: langsam
+  lemma: langsam
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - langsam
+  - langsame
+  - langsamen
+  - langsamer
+  definition: gehen und gehen und nicht da sein.
+- id: hell
+  lemma: hell
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - hell
+  - helle
+  - hellen
+  - heller
+  - helles
+  definition: mit der Sonne, am Tag.
+- id: warm
+  lemma: warm
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - warm
+  - warme
+  - warmen
+  - warmer
+  - warmes
+  definition: gut und mit der Sonne auf der Hand.
+- id: kalt
+  lemma: kalt
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - kalt
+  - kalte
+  - kalten
+  - kalter
+  - kaltes
+  definition: nicht mit der Sonne; Wasser in der Nacht.
+- id: offen
+  lemma: offen
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - offen
+  - offene
+  - offenen
+  - offener
+  - offenes
+  definition: du gehst in das Haus, nicht nicht in das Haus.
+- id: richtig
+  lemma: richtig
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 244
+  forms:
+  - richtig
+  - richtige
+  - richtigen
+  - richtiger
+  - richtiges
+  definition: gut und ja.
+- id: falsch
+  lemma: falsch
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - falsch
+  - falsche
+  - falschen
+  - falscher
+  - falsches
+  definition: nicht gut und nein.
+- id: leicht
+  lemma: leicht
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 491
+  forms:
+  - leicht
+  - leichte
+  - leichten
+  - leichter
+  - leichtes
+  definition: ein kleines Kind nimmt es in die Hand.
+- id: schwer
+  lemma: schwer
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 446
+  forms:
+  - schwer
+  - schwere
+  - schweren
+  - schwerer
+  - schweres
+  definition: ein kleines Kind nimmt es nicht in die Hand.
+- id: hoch
+  lemma: hoch
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 451
+  forms:
+  - hoch
+  - hohe
+  - hohen
+  - hoher
+  - hohes
+  definition: groß zu der Sonne, ein Baum oder ein Haus.
+- id: tief
+  lemma: tief
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - tief
+  - tiefe
+  - tiefen
+  - tiefer
+  - tiefes
+  definition: groß nicht zu der Sonne.
+- id: stark
+  lemma: stark
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: 454
+  forms:
+  - stark
+  - starke
+  - starken
+  - starker
+  - starkes
+  definition: ein Mann nimmt etwas Großes in die Hand.
+- id: frei
+  lemma: frei
+  pos: adj
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - frei
+  - freie
+  - freien
+  - freier
+  - freies
+  definition: 'gehen, wo du gehen? Nein: gehen zu dem Haus oder zu dem Baum.'
+- id: ding
+  lemma: Ding
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Ding
+  - Dinge
+  - Dingen
+  definition: etwas, das da ist und das du mit den Augen siehst.
+- id: ort
+  lemma: Ort
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 422
+  forms:
+  - Ort
+  - Orte
+  - Orten
+  - Ortes
+  definition: hier oder da; wo ein Haus oder ein Baum ist.
+- id: zeit
+  lemma: Zeit
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 101
+  forms:
+  - Zeit
+  - Zeiten
+  definition: Tag und Nacht, und Tag und Nacht.
+- id: welt
+  lemma: Welt
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 207
+  forms:
+  - Welt
+  - Welten
+  definition: Haus, Baum, Tier, Mensch, Sonne und Wasser.
+- id: weg_noun
+  lemma: Weg
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 201
+  forms:
+  - Weg
+  - Wege
+  - Wegen
+  - Weges
+  definition: da, wo du von einem Haus zu einem Haus gehst.
+- id: stadt
+  lemma: Stadt
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 206
+  forms:
+  - Stadt
+  - Städte
+  - Städten
+  definition: Haus und Haus und Haus, und Mensch und Mensch.
+- id: land
+  lemma: Land
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 313
+  forms:
+  - Land
+  - Länder
+  - Ländern
+  - Landes
+  definition: Baum und Baum, Haus und Haus, und Wasser.
+- id: teil
+  lemma: Teil
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 238
+  forms:
+  - Teil
+  - Teile
+  - Teilen
+  - Teils
+  definition: klein von einem Großen; eine Hand von einem Menschen.
+- id: freude
+  lemma: Freude
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Freude
+  - Freuden
+  definition: das Gute in dir.
+- id: name
+  lemma: Name
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 380
+  forms:
+  - Name
+  - Namen
+  - Namens
+  definition: 'was ein Mensch oder ein Tier ist: wer ist da?'
+- id: wort
+  lemma: Wort
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Wort
+  - Wörter
+  - Worte
+  - Worten
+  - Wortes
+  definition: das, was ein Mensch zu einem Menschen gibt.
+- id: buch
+  lemma: Buch
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Buch
+  - Bücher
+  - Büchern
+  - Buchs
+  definition: etwas in der Hand zu dem Sehen.
+- id: tisch
+  lemma: Tisch
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Tisch
+  - Tische
+  - Tischen
+  definition: 'etwas in dem Haus: du gibst Essen auf es.'
+- id: stuhl
+  lemma: Stuhl
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Stuhl
+  - Stühle
+  definition: 'etwas in dem Haus: ein Mensch ist auf ihm.'
+- id: tuer
+  lemma: Tür
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Tür
+  - Türen
+  definition: 'an dem Haus: du gehst in das Haus.'
+- id: fenster
+  lemma: Fenster
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Fenster
+  - Fenstern
+  definition: 'an dem Haus: die Sonne ist da, und du siehst.'
+- id: wand
+  lemma: Wand
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Wand
+  - Wände
+  definition: 'an dem Haus: groß, und du gehst nicht in sie.'
+- id: zimmer
+  lemma: Zimmer
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Zimmer
+  - Zimmern
+  definition: 'in dem Haus: da ist ein Mensch.'
+- id: kopf
+  lemma: Kopf
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 434
+  forms:
+  - Kopf
+  - Köpfe
+  - Köpfen
+  - Kopfes
+  definition: auf dem Menschen, mit den Augen.
+- id: herz
+  lemma: Herz
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Herz
+  - Herzen
+  - Herzens
+  definition: in dem Menschen; es ist gut und gibt dem Menschen das Sein.
+- id: koerper
+  lemma: Körper
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Körper
+  - Körpers
+  definition: 'der Mensch: Hand, Auge.'
+- id: mund
+  lemma: Mund
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Mund
+  - Münder
+  definition: 'in dem Menschen: Essen und Wasser gehen in ihn.'
+- id: ohr
+  lemma: Ohr
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Ohr
+  - Ohren
+  definition: an dem Menschen, nicht das Auge.
+- id: fuss
+  lemma: Fuß
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Fuß
+  - Füße
+  - Füßen
+  definition: an dem Menschen, nicht die Hand; mit ihm gehst du.
+- id: licht
+  lemma: Licht
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Licht
+  - Lichter
+  definition: das, was von der Sonne ist und am Tag da ist.
+- id: luft
+  lemma: Luft
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Luft
+  definition: das, was an dir und auf dir ist; du siehst es nicht.
+- id: kraft
+  lemma: Kraft
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Kraft
+  - Kräfte
+  definition: das in der Hand und in dem Menschen, das groß macht.
+- id: ruhe
+  lemma: Ruhe
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Ruhe
+  definition: nicht gehen und nicht machen; gut in der Nacht.
+- id: sinn
+  lemma: Sinn
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Sinn
+  - Sinne
+  - Sinnen
+  - Sinns
+  definition: was etwas für dich ist und macht.
+- id: freund
+  lemma: Freund
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Freund
+  - Freunde
+  - Freunden
+  - Freundin
+  definition: ein Mensch, der gut zu dir ist und mit dir geht.
+- id: familie
+  lemma: Familie
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 344
+  forms:
+  - Familie
+  - Familien
+  definition: Frau, Mann und Kind in einem Haus.
+- id: mutter
+  lemma: Mutter
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 470
+  forms:
+  - Mutter
+  - Mütter
+  definition: die Frau, die ein Kind hat.
+- id: vater
+  lemma: Vater
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Vater
+  - Väter
+  - Vaters
+  definition: der Mann, der ein Kind hat.
+- id: sohn
+  lemma: Sohn
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Sohn
+  - Söhne
+  definition: ein Mann oder ein Kind von Frau und Mann.
+- id: tochter
+  lemma: Tochter
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Tochter
+  - Töchter
+  definition: eine Frau oder ein Kind von Frau und Mann.
+- id: leute
+  lemma: Leute
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 215
+  forms:
+  - Leute
+  - Leuten
+  definition: Mensch und Mensch und Mensch.
+- id: person
+  lemma: Person
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 445
+  forms:
+  - Person
+  - Personen
+  definition: ein Mensch.
+- id: platz
+  lemma: Platz
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 319
+  forms:
+  - Platz
+  - Plätze
+  - Plätzen
+  definition: hier oder da, wo etwas ist.
+- id: boden
+  lemma: Boden
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Boden
+  - Böden
+  definition: da, wo das Haus und der Baum sind.
+- id: bett
+  lemma: Bett
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Bett
+  - Betten
+  definition: 'in dem Haus: auf ihm bist du in der Nacht.'
+- id: brot
+  lemma: Brot
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Brot
+  - Brote
+  definition: ein gutes Essen.
+- id: farbe
+  lemma: Farbe
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: null
+  forms:
+  - Farbe
+  - Farben
+  definition: das, was du mit dem Auge an einem Baum oder an der Sonne siehst.
+- id: leben_noun
+  lemma: Leben
+  pos: noun
+  layer: 1
+  kind: defined
+  freq_rank: 132
+  forms:
+  - Leben
+  - Lebens
+  definition: Tag und Nacht, wo ein Mensch oder ein Tier da ist.
+- id: jeder
+  lemma: jeder
+  pos: det
+  layer: 2
+  kind: defined
+  freq_rank: 221
+  forms:
+  - jeder
+  - jede
+  - jedes
+  - jeden
+  - jedem
+  definition: alle Menschen oder alle Dinge, eins nach dem anderen.
+- id: welcher
+  lemma: welcher
+  pos: det
+  layer: 2
+  kind: defined
+  freq_rank: 262
+  forms:
+  - welcher
+  - welche
+  - welches
+  - welchen
+  - welchem
+  definition: 'du fragst nach einem Ding oder einem Menschen: das hier oder das da?'
+- id: solcher
+  lemma: solcher
+  pos: det
+  layer: 2
+  kind: defined
+  freq_rank: 398
+  forms:
+  - solcher
+  - solche
+  - solches
+  - solchen
+  - solchem
+  definition: ein Ding oder ein Mensch so wie dieser.
+- id: einige
+  lemma: einige
+  pos: det
+  layer: 2
+  kind: defined
+  freq_rank: 265
+  forms:
+  - einige
+  - einigen
+  - einiger
+  - einiges
+  definition: nicht eins, nicht alle, aber mehr als eins.
+- id: mehrere
+  lemma: mehrere
+  pos: det
+  layer: 2
+  kind: defined
+  freq_rank: 492
+  forms:
+  - mehrere
+  - mehreren
+  - mehrerer
+  definition: mehr als eins, aber nicht sehr viele.
+- id: selbst
+  lemma: selbst
+  pos: pron
+  layer: 2
+  kind: defined
+  freq_rank: 122
+  forms:
+  - selbst
+  - selber
+  definition: du oder er oder sie, nicht ein anderer Mensch.
+- id: ab
+  lemma: ab
+  pos: prep
+  layer: 2
+  kind: defined
+  freq_rank: 102
+  forms:
+  - ab
+  definition: von hier und von jetzt an.
+- id: wegen
+  lemma: wegen
+  pos: prep
+  layer: 2
+  kind: defined
+  freq_rank: 202
+  forms:
+  - wegen
+  definition: weil etwas passiert; das macht es.
+- id: statt
+  lemma: statt
+  pos: prep
+  layer: 2
+  kind: defined
+  freq_rank: 315
+  forms:
+  - statt
+  definition: du nimmst nicht dieses Ding, du nimmst ein anderes.
+- id: dass
+  lemma: dass
+  pos: conj
+  layer: 2
+  kind: defined
+  freq_rank: 27
+  forms:
+  - dass
+  definition: ein Wort vor dem, was du sagst oder denkst.
+- id: ob
+  lemma: ob
+  pos: conj
+  layer: 2
+  kind: defined
+  freq_rank: 139
+  forms:
+  - ob
+  definition: 'du fragst und weißt noch nicht: ja oder nein?'
+- id: sondern
+  lemma: sondern
+  pos: conj
+  layer: 2
+  kind: defined
+  freq_rank: 157
+  forms:
+  - sondern
+  definition: nicht das eine, aber das andere.
+- id: doch
+  lemma: doch
+  pos: part
+  layer: 2
+  kind: defined
+  freq_rank: 71
+  forms:
+  - doch
+  definition: nicht nein, aber ja; gegen das, was ein Mensch sagt.
+- id: mal
+  lemma: mal
+  pos: part
+  layer: 2
+  kind: defined
+  freq_rank: 65
+  forms:
+  - mal
+  definition: ein Teil in der Zeit, wenn etwas passiert.
+- id: bitte
+  lemma: bitte
+  pos: part
+  layer: 2
+  kind: defined
+  freq_rank: 183
+  forms:
+  - bitte
+  definition: du sagst es zu einem Menschen, wenn du etwas willst.
+- id: danke
+  lemma: danke
+  pos: part
+  layer: 2
+  kind: defined
+  freq_rank: 212
+  forms:
+  - danke
+  definition: du sagst es zu einem Menschen, wenn er dir etwas Gutes gibt.
+- id: zwei
+  lemma: zwei
+  pos: num
+  layer: 2
+  kind: defined
+  freq_rank: 116
+  forms:
+  - zwei
+  - zweite
+  - zweiten
+  - zweiter
+  - zweites
+  definition: eins und eins; ein Mensch hat Augen und Hände.
+- id: also
+  lemma: also
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 98
+  forms:
+  - also
+  definition: weil das so war, ist es jetzt so.
+- id: damit
+  lemma: damit
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 107
+  forms:
+  - damit
+  definition: mit dem Ding; und für das, was du willst.
+- id: nun
+  lemma: nun
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 130
+  forms:
+  - nun
+  definition: jetzt, nach dem, was war.
+- id: dabei
+  lemma: dabei
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 151
+  forms:
+  - dabei
+  definition: mit dem und in der Zeit, wenn es passiert.
+- id: gerade
+  lemma: gerade
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 155
+  forms:
+  - gerade
+  definition: jetzt, in diesem kleinen Teil von der Zeit.
+- id: weiter
+  lemma: weiter
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 168
+  forms:
+  - weiter
+  - weitere
+  - weiteren
+  - weiterer
+  - weiteres
+  definition: nach vor gehen und nicht bleiben.
+- id: wirklich
+  lemma: wirklich
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 169
+  forms:
+  - wirklich
+  - wirkliche
+  definition: so wie es ist; nicht nur im Kopf.
+- id: wohl
+  lemma: wohl
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 174
+  forms:
+  - wohl
+  definition: so denkt man; ja, es kann so sein.
+- id: vielleicht
+  lemma: vielleicht
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 177
+  forms:
+  - vielleicht
+  definition: es kann ja sein, oder es kann nein sein.
+- id: dazu
+  lemma: dazu
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 178
+  forms:
+  - dazu
+  definition: zu dem noch mehr.
+- id: dafuer
+  lemma: dafür
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 191
+  forms:
+  - dafür
+  definition: für das da.
+- id: einmal
+  lemma: einmal
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 204
+  forms:
+  - einmal
+  definition: nur eins in der Zeit; ein Tag war so.
+- id: genau
+  lemma: genau
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 211
+  forms:
+  - genau
+  - genaue
+  - genaues
+  definition: ganz richtig, nicht nur ein wenig.
+- id: davon
+  lemma: davon
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 241
+  forms:
+  - davon
+  definition: von dem Ding oder von dem, was war.
+- id: zurueck
+  lemma: zurück
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 254
+  forms:
+  - zurück
+  definition: wieder zu dem Ort, wo du warst.
+- id: zusammen
+  lemma: zusammen
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 264
+  forms:
+  - zusammen
+  definition: du und ich, mit dir an einem Ort.
+- id: darauf
+  lemma: darauf
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 277
+  forms:
+  - darauf
+  definition: auf dem da, oder nach dem.
+- id: spaeter
+  lemma: später
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 296
+  forms:
+  - später
+  - spät
+  definition: nicht jetzt, nach dieser Zeit.
+- id: gerne
+  lemma: gerne
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 300
+  forms:
+  - gerne
+  - gern
+  definition: mit Freude; du willst es.
+- id: besonders
+  lemma: besonders
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 320
+  forms:
+  - besonders
+  - besondere
+  definition: mehr als bei anderen Dingen; sehr.
+- id: darueber
+  lemma: darüber
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 325
+  forms:
+  - darüber
+  definition: über dem Ding oder von dem Ding.
+- id: morgen_adv
+  lemma: morgen
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 333
+  forms:
+  - morgen
+  definition: der Tag nach heute.
+- id: sonst
+  lemma: sonst
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 334
+  forms:
+  - sonst
+  definition: wenn das nicht ist, dann das andere.
+- id: deshalb
+  lemma: deshalb
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 356
+  forms:
+  - deshalb
+  definition: weil das so ist.
+- id: leider
+  lemma: leider
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 367
+  forms:
+  - leider
+  definition: es ist so, und es ist schlecht für dich.
+- id: daran
+  lemma: daran
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 382
+  forms:
+  - daran
+  definition: an dem da.
+- id: allein
+  lemma: allein
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 391
+  forms:
+  - allein
+  - alleine
+  definition: nur ein Mensch, ohne andere Menschen.
+- id: direkt
+  lemma: direkt
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 393
+  forms:
+  - direkt
+  - direkte
+  definition: von hier zu da, ohne um etwas zu gehen.
+- id: anders
+  lemma: anders
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 401
+  forms:
+  - anders
+  definition: nicht so wie dieses, wie ein anderes.
+- id: bald
+  lemma: bald
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 417
+  forms:
+  - bald
+  definition: nach kleiner Zeit, nicht nach langer Zeit.
+- id: lieber
+  lemma: lieber
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 420
+  forms:
+  - lieber
+  definition: du willst das eine mehr als das andere.
+- id: sofort
+  lemma: sofort
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 423
+  forms:
+  - sofort
+  definition: jetzt, ohne Zeit.
+- id: danach
+  lemma: danach
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 428
+  forms:
+  - danach
+  definition: nach dem, was passiert ist.
+- id: endlich
+  lemma: endlich
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 440
+  forms:
+  - endlich
+  definition: nach langer Zeit passiert es jetzt.
+- id: bisschen
+  lemma: bisschen
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: 500
+  forms:
+  - bisschen
+  definition: sehr wenig; ein kleiner Teil.
+- id: gestern
+  lemma: gestern
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - gestern
+  definition: der Tag vor heute.
+- id: frueher
+  lemma: früher
+  pos: adv
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - früher
+  - früh
+  definition: in der Zeit vor heute.
+- id: werden
+  lemma: werden
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: 43
+  forms:
+  - werden
+  - werde
+  - wirst
+  - wird
+  - wurde
+  - wurden
+  - würde
+  - würden
+  - worden
+  - geworden
+  definition: etwas war nicht so, und jetzt ist es so.
+- id: muessen
+  lemma: müssen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: 83
+  forms:
+  - müssen
+  - muss
+  - musst
+  - müsst
+  - musste
+  - mussten
+  - müsste
+  - gemusst
+  definition: du kannst nicht nein sagen; du machst es.
+- id: sollen
+  lemma: sollen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: 121
+  forms:
+  - sollen
+  - soll
+  - sollst
+  - sollt
+  - sollte
+  - sollten
+  - gesollt
+  definition: 'ein Mensch sagt zu dir: mach das.'
+- id: lassen
+  lemma: lassen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: 162
+  forms:
+  - lassen
+  - lasse
+  - lässt
+  - ließ
+  - liess
+  - gelassen
+  - lass
+  definition: du machst nichts gegen etwas, und es passiert.
+- id: duerfen
+  lemma: dürfen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: 293
+  forms:
+  - dürfen
+  - darf
+  - darfst
+  - dürft
+  - durfte
+  - gedurft
+  definition: ein Mensch sagt ja zu dir; du kannst es machen.
+- id: moegen
+  lemma: mögen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: 301
+  forms:
+  - mögen
+  - mag
+  - magst
+  - möchte
+  - möchten
+  - mochte
+  - gemocht
+  definition: du findest etwas gut und willst es.
+- id: heissen
+  lemma: heißen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: 308
+  forms:
+  - heißen
+  - heisst
+  - heißt
+  - heiße
+  - hieß
+  - geheißen
+  definition: einen Namen haben; was ist dein Name?
+- id: gehoeren
+  lemma: gehören
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: 317
+  forms:
+  - gehören
+  - gehöre
+  - gehörst
+  - gehört
+  - gehörte
+  definition: mein sein oder dein sein; du hast es.
+- id: glauben
+  lemma: glauben
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: 359
+  forms:
+  - glauben
+  - glaube
+  - glaubst
+  - glaubt
+  - glaubte
+  - geglaubt
+  definition: etwas in dir für richtig halten, auch wenn du es nicht siehst.
+- id: brauchen
+  lemma: brauchen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: 474
+  forms:
+  - brauchen
+  - brauche
+  - brauchst
+  - braucht
+  - brauchte
+  - gebraucht
+  definition: du kannst nicht ohne das sein; du willst es haben.
+- id: treffen
+  lemma: treffen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: 482
+  forms:
+  - treffen
+  - treffe
+  - triffst
+  - trifft
+  - traf
+  - getroffen
+  definition: zu einem Ort gehen und da einen Menschen sehen.
+- id: verstehen
+  lemma: verstehen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - verstehen
+  - verstehe
+  - verstehst
+  - versteht
+  - verstand
+  - verstanden
+  definition: hören oder lesen und dann in dir wissen.
+- id: laufen
+  lemma: laufen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - laufen
+  - laufe
+  - läufst
+  - läuft
+  - lief
+  - gelaufen
+  definition: sehr schnell gehen.
+- id: reden
+  lemma: reden
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - reden
+  - rede
+  - redest
+  - redet
+  - redete
+  - geredet
+  definition: mit einem Menschen sprechen.
+- id: setzen
+  lemma: setzen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - setzen
+  - setze
+  - setzt
+  - setzte
+  - gesetzt
+  definition: etwas auf einen Platz geben, so wie auf einen Stuhl.
+- id: bewegen
+  lemma: bewegen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - bewegen
+  - bewege
+  - bewegst
+  - bewegt
+  - bewegte
+  definition: nicht stehen bleiben; von hier nach da gehen.
+- id: folgen_verb
+  lemma: folgen
+  pos: verb
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - folgen
+  - folge
+  - folgst
+  - folgt
+  - folgte
+  - gefolgt
+  definition: hinter einem Menschen gehen.
+- id: erst_adj
+  lemma: erste
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: 160
+  forms:
+  - erste
+  - ersten
+  - erster
+  - erstes
+  - erstem
+  definition: vor allen anderen Dingen.
+- id: deutsch
+  lemma: deutsch
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: 197
+  forms:
+  - deutsch
+  - deutsche
+  - deutschen
+  - deutscher
+  - deutsches
+  definition: wie die Menschen in einem Land sprechen und leben.
+- id: gleich
+  lemma: gleich
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: 234
+  forms:
+  - gleich
+  - gleiche
+  - gleichen
+  - gleicher
+  - gleiches
+  definition: so wie das andere Ding.
+- id: sicher
+  lemma: sicher
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: 270
+  forms:
+  - sicher
+  - sichere
+  - sicheren
+  - sicherer
+  - sicheres
+  definition: du weißt es gut, es ist nicht falsch.
+- id: letzt
+  lemma: letzte
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: 279
+  forms:
+  - letzte
+  - letzten
+  - letzter
+  - letztes
+  - letztem
+  definition: nach allen anderen; nichts kommt nach ihm.
+- id: moeglich
+  lemma: möglich
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: 353
+  forms:
+  - möglich
+  - mögliche
+  - möglichen
+  - möglicher
+  - mögliches
+  definition: man kann es machen; es kann passieren.
+- id: weit
+  lemma: weit
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: 355
+  forms:
+  - weit
+  - weite
+  - weiten
+  - weiter
+  definition: sehr lang von hier nach dort.
+- id: laut_adj
+  lemma: laut
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - laut
+  - laute
+  - lauten
+  - lauter
+  definition: man hört es sehr stark.
+- id: voll
+  lemma: voll
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - voll
+  - volle
+  - vollen
+  - voller
+  - volles
+  definition: sehr viel ist in dem Ding; nichts mehr geht in es.
+- id: gruen
+  lemma: grün
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - grün
+  - grüne
+  - grünen
+  - grüner
+  - grünes
+  definition: die Farbe von einem Baum.
+- id: schwarz
+  lemma: schwarz
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - schwarz
+  - schwarze
+  - schwarzen
+  - schwarzer
+  - schwarzes
+  definition: die Farbe in der Nacht, ohne Licht.
+- id: geschlossen
+  lemma: geschlossen
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - geschlossen
+  - geschlossene
+  - geschlossenen
+  definition: nicht offen; du kannst nicht in das Haus gehen.
+- id: dunkel
+  lemma: dunkel
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - dunkel
+  - dunkle
+  - dunklen
+  - dunkler
+  - dunkles
+  definition: ohne Licht, wie in der Nacht.
+- id: blau
+  lemma: blau
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - blau
+  - blaue
+  - blauen
+  - blauer
+  - blaues
+  definition: die Farbe von dem Wasser, wenn es tief ist.
+- id: weiss_adj
+  lemma: weiß
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - weiß
+  - weiße
+  - weißen
+  - weißer
+  - weißes
+  definition: die Farbe von Licht, wenn es sehr hell ist.
+- id: gelb
+  lemma: gelb
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - gelb
+  - gelbe
+  - gelben
+  - gelber
+  - gelbes
+  definition: die Farbe von der Sonne am Tag.
+- id: leer
+  lemma: leer
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - leer
+  - leere
+  - leeren
+  - leerer
+  - leeres
+  definition: nichts ist in dem Ding.
+- id: hart
+  lemma: hart
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - hart
+  - harte
+  - harten
+  - harter
+  - hartes
+  definition: wie ein Haus oder ein Baum; die Hand geht nicht in es.
+- id: gesund
+  lemma: gesund
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - gesund
+  - gesunde
+  - gesunden
+  - gesunder
+  definition: dem Körper geht es gut; er ist stark.
+- id: gluecklich
+  lemma: glücklich
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - glücklich
+  - glückliche
+  - glücklichen
+  definition: viel Freude in dir; es geht dir sehr gut.
+- id: muede
+  lemma: müde
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - müde
+  - müden
+  definition: du willst schlafen, weil du keine Kraft mehr hast.
+- id: wach
+  lemma: wach
+  pos: adj
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - wach
+  - wache
+  definition: nicht schlafen; die Augen sind offen und du hörst.
+- id: jahr
+  lemma: Jahr
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 138
+  forms:
+  - Jahr
+  - Jahre
+  - Jahren
+  - Jahres
+  definition: viele Tage und Nächte, ein Tag nach dem anderen.
+- id: ende
+  lemma: Ende
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 198
+  forms:
+  - Ende
+  - Enden
+  - Endes
+  definition: der Teil, wo etwas nicht mehr da ist und nicht mehr kommt.
+- id: arbeit
+  lemma: Arbeit
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 246
+  forms:
+  - Arbeit
+  - Arbeiten
+  definition: Das, was du machst, wenn du es nicht aus Freude machst.
+- id: frage
+  lemma: Frage
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 251
+  forms:
+  - Frage
+  - Fragen
+  definition: die Wörter, wenn ein Mensch etwas fragt.
+- id: art
+  lemma: Art
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 289
+  forms:
+  - Art
+  - Arten
+  definition: wie ein Mensch etwas macht oder wie ein Ding ist.
+- id: seite
+  lemma: Seite
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 302
+  forms:
+  - Seite
+  - Seiten
+  definition: links oder rechts von einem Ding; ein Teil von einem Buch.
+- id: bild
+  lemma: Bild
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 349
+  forms:
+  - Bild
+  - Bilder
+  - Bildern
+  - Bildes
+  definition: etwas, das dir ein Ding oder einen Menschen für die Augen zeigt.
+- id: grund
+  lemma: Grund
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 378
+  forms:
+  - Grund
+  - Gründe
+  - Gründen
+  - Grundes
+  definition: warum etwas passiert.
+- id: beispiel
+  lemma: Beispiel
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 389
+  forms:
+  - Beispiel
+  - Beispiele
+  - Beispielen
+  definition: ein Ding, das dir zeigt, wie etwas ist.
+- id: schule
+  lemma: Schule
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 397
+  forms:
+  - Schule
+  - Schulen
+  definition: ein Haus, in dem Kinder lernen.
+- id: musik
+  lemma: Musik
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 412
+  forms:
+  - Musik
+  definition: was man hört und was Freude macht.
+- id: auto
+  lemma: Auto
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 426
+  forms:
+  - Auto
+  - Autos
+  definition: ein großes Ding, mit dem Menschen schnell fahren.
+- id: strasse
+  lemma: Straße
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 462
+  forms:
+  - Straße
+  - Straßen
+  - Strasse
+  definition: ein großer Weg in der Stadt, auf dem Menschen gehen.
+- id: hilfe
+  lemma: Hilfe
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 490
+  forms:
+  - Hilfe
+  - Hilfen
+  definition: wenn ein Mensch für einen anderen Menschen etwas Gutes macht.
+- id: sache
+  lemma: Sache
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: 495
+  forms:
+  - Sache
+  - Sachen
+  definition: ein Ding oder etwas, über das man spricht.
+- id: richtung
+  lemma: Richtung
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Richtung
+  - Richtungen
+  definition: der Weg nach links, rechts, oben, unten oder vor.
+- id: spass
+  lemma: Spaß
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Spaß
+  - Spass
+  definition: viel Freude beim Spielen oder Lachen.
+- id: stelle
+  lemma: Stelle
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Stelle
+  - Stellen
+  definition: ein kleiner Ort oder Platz.
+- id: idee
+  lemma: Idee
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Idee
+  - Ideen
+  definition: etwas Neues, das du in deinem Kopf denkst.
+- id: ziel
+  lemma: Ziel
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Ziel
+  - Ziele
+  - Zielen
+  definition: der Ort oder das Ding, zu dem du gehen willst.
+- id: blick
+  lemma: Blick
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Blick
+  - Blicke
+  definition: wenn du mit den Augen zu etwas siehst.
+- id: moment
+  lemma: Moment
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Moment
+  - Momente
+  definition: ein sehr kleiner Teil von der Zeit.
+- id: raum
+  lemma: Raum
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Raum
+  - Räume
+  - Räumen
+  definition: ein Teil in einem Haus oder ein großer Platz.
+- id: stueck
+  lemma: Stück
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Stück
+  - Stücke
+  definition: ein Teil von einem Ding, wie ein Teil von einem Brot.
+- id: sorge
+  lemma: Sorge
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Sorge
+  - Sorgen
+  definition: wenn du viel über etwas Schlechtes denkst.
+- id: sprache
+  lemma: Sprache
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Sprache
+  - Sprachen
+  definition: die Wörter, die Menschen sprechen.
+- id: gefuehl
+  lemma: Gefühl
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Gefühl
+  - Gefühle
+  - Gefühlen
+  - Gefühls
+  definition: Das, was in dir passiert, wenn du etwas siehst. Es kommt einfach. Manchmal
+    ist es gut. Manchmal ist es schlecht.
+- id: antwort
+  lemma: Antwort
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Antwort
+  - Antworten
+  definition: was du sagst, wenn dich ein Mensch fragt.
+- id: gesicht
+  lemma: Gesicht
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Gesicht
+  - Gesichter
+  - Gesichtern
+  definition: das vor dem Kopf, mit Augen und Mund.
+- id: gedanke
+  lemma: Gedanke
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Gedanke
+  - Gedanken
+  definition: das, was du in deinem Kopf denkst.
+- id: stimme
+  lemma: Stimme
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Stimme
+  - Stimmen
+  definition: was du hörst, wenn ein Mensch spricht.
+- id: bruder
+  lemma: Bruder
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Bruder
+  - Brüder
+  definition: der Sohn von deiner Mutter und deinem Vater.
+- id: punkt
+  lemma: Punkt
+  pos: noun
+  layer: 2
+  kind: defined
+  freq_rank: null
+  forms:
+  - Punkt
+  - Punkte
+  - Punkten
+  definition: ein sehr kleiner Ort.
+- id: manche
+  lemma: manche
+  pos: det
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - manche
+  - mancher
+  - manchen
+  - manches
+  definition: einige Menschen oder einige Dinge, nicht alle.
+- id: beide
+  lemma: beide
+  pos: det
+  layer: 3
+  kind: defined
+  freq_rank: 240
+  forms:
+  - beide
+  - beiden
+  - beider
+  - beides
+  definition: der eine und der andere zusammen; zwei Dinge zusammen.
+- id: meist
+  lemma: meist
+  pos: det
+  layer: 3
+  kind: defined
+  freq_rank: 479
+  forms:
+  - meist
+  - meiste
+  - meisten
+  definition: sehr viele von allen, mehr als die anderen.
+- id: bis
+  lemma: bis
+  pos: prep
+  layer: 3
+  kind: defined
+  freq_rank: 70
+  forms:
+  - bis
+  definition: von hier zu einem Ort oder einer Zeit, wo das Ende ist.
+- id: neben
+  lemma: neben
+  pos: prep
+  layer: 3
+  kind: defined
+  freq_rank: 314
+  forms:
+  - neben
+  definition: hier an der Seite, links oder rechts von dir.
+- id: drei
+  lemma: drei
+  pos: num
+  layer: 3
+  kind: defined
+  freq_rank: 175
+  forms:
+  - drei
+  - dritte
+  - dritten
+  definition: zwei und eins.
+- id: vier
+  lemma: vier
+  pos: num
+  layer: 3
+  kind: defined
+  freq_rank: 328
+  forms:
+  - vier
+  - vierte
+  definition: zwei und zwei.
+- id: zehn
+  lemma: zehn
+  pos: num
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - zehn
+  - zehnte
+  definition: so viel wie an zwei Händen zusammen.
+- id: fast
+  lemma: fast
+  pos: adv
+  layer: 3
+  kind: defined
+  freq_rank: 243
+  forms:
+  - fast
+  definition: sehr viel, nur ein wenig nicht.
+- id: kaum
+  lemma: kaum
+  pos: adv
+  layer: 3
+  kind: defined
+  freq_rank: 379
+  forms:
+  - kaum
+  definition: nur sehr wenig.
+- id: genug
+  lemma: genug
+  pos: adv
+  layer: 3
+  kind: defined
+  freq_rank: 390
+  forms:
+  - genug
+  definition: so viel, wie man braucht; nicht mehr.
+- id: natuerlich
+  lemma: natürlich
+  pos: adv
+  layer: 3
+  kind: defined
+  freq_rank: 222
+  forms:
+  - natürlich
+  - natürliche
+  definition: so wie es immer ist, nicht anders.
+- id: eigentlich
+  lemma: eigentlich
+  pos: adv
+  layer: 3
+  kind: defined
+  freq_rank: 242
+  forms:
+  - eigentlich
+  - eigentliche
+  definition: im Grund; so wie es wirklich ist.
+- id: ueberall
+  lemma: überall
+  pos: adv
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - überall
+  definition: 'an jedem Ort: hier, da und dort.'
+- id: naehe
+  lemma: Nähe
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - Nähe
+  definition: ein Ort, der nicht weit von hier ist.
+- id: stellen
+  lemma: stellen
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: 370
+  forms:
+  - stellen
+  - stelle
+  - stellst
+  - stellt
+  - stellte
+  - gestellt
+  definition: etwas nehmen und so machen, dass es steht.
+- id: beginnen
+  lemma: beginnen
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - beginnen
+  - beginne
+  - beginnst
+  - beginnt
+  - begann
+  - begonnen
+  definition: das erste Stück von etwas machen.
+- id: enden
+  lemma: enden
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - enden
+  - ende
+  - endest
+  - endet
+  - endete
+  - geendet
+  definition: nicht mehr weiter gehen; zum letzten Stück kommen.
+- id: aendern
+  lemma: ändern
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - ändern
+  - ändere
+  - änderst
+  - ändert
+  - änderte
+  - geändert
+  definition: etwas anders machen, dass es nicht gleich bleibt.
+- id: wachsen
+  lemma: wachsen
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - wachsen
+  - wachse
+  - wächst
+  - wuchs
+  - gewachsen
+  definition: von klein zu groß werden.
+- id: kosten_verb
+  lemma: kosten
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - kosten
+  - kostet
+  - kostete
+  - gekostet
+  definition: so viel Geld muss man dafür geben.
+- id: klar
+  lemma: klar
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: 257
+  forms:
+  - klar
+  - klare
+  - klaren
+  - klarer
+  - klares
+  definition: wie Wasser, durch das man alles sieht; leicht zu verstehen.
+- id: echt
+  lemma: echt
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: 394
+  forms:
+  - echt
+  - echte
+  - echten
+  - echter
+  - echtes
+  definition: wirklich so und nicht falsch.
+- id: deutlich
+  lemma: deutlich
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: 429
+  forms:
+  - deutlich
+  - deutliche
+  - deutlichen
+  - deutlicher
+  definition: so, dass man es gut sehen oder hören kann.
+- id: naechst
+  lemma: nächste
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: 436
+  forms:
+  - nächste
+  - nächsten
+  - nächster
+  - nächstes
+  definition: das, was nach diesem kommt; nicht weit.
+- id: wichtig
+  lemma: wichtig
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: 447
+  forms:
+  - wichtig
+  - wichtige
+  - wichtigen
+  - wichtiger
+  - wichtiges
+  definition: sehr groß für dich; du brauchst es.
+- id: bekannt
+  lemma: bekannt
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: 463
+  forms:
+  - bekannt
+  - bekannte
+  - bekannten
+  - bekannter
+  definition: viele Menschen wissen von ihm.
+- id: bestimmt
+  lemma: bestimmt
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: 485
+  forms:
+  - bestimmt
+  - bestimmte
+  - bestimmten
+  definition: ganz sicher; dieses hier und nicht ein anderes.
+- id: fest
+  lemma: fest
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - fest
+  - feste
+  - festen
+  - fester
+  - festes
+  definition: stark, man kann es nicht mit der Hand bewegen.
+- id: verschieden
+  lemma: verschieden
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - verschieden
+  - verschiedene
+  - verschiedenen
+  - verschiedener
+  definition: nicht gleich; das eine ist anders als das andere.
+- id: fertig
+  lemma: fertig
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - fertig
+  - fertige
+  - fertigen
+  definition: du hast es gemacht, jetzt musst du nichts mehr machen.
+- id: rot
+  lemma: rot
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - rot
+  - rote
+  - roten
+  - roter
+  - rotes
+  definition: eine warme, starke Farbe, nicht blau und nicht grün.
+- id: leise
+  lemma: leise
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - leise
+  - leisen
+  - leiser
+  definition: nicht laut; man hört es nicht stark.
+- id: weich
+  lemma: weich
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - weich
+  - weiche
+  - weichen
+  - weicher
+  - weiches
+  definition: nicht hart; die Hand geht leicht in es.
+- id: krank
+  lemma: krank
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - krank
+  - kranke
+  - kranken
+  - kranker
+  definition: dem Körper geht es schlecht; er ist nicht gesund.
+- id: traurig
+  lemma: traurig
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - traurig
+  - traurige
+  - traurigen
+  definition: nicht glücklich; du willst weinen.
+- id: ruhig
+  lemma: ruhig
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - ruhig
+  - ruhige
+  - ruhigen
+  definition: mit Ruhe; nicht laut und nicht schnell.
+- id: wahr
+  lemma: wahr
+  pos: adj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - wahr
+  - wahre
+  - wahren
+  - wahres
+  definition: wirklich so, nicht falsch.
+- id: uhr
+  lemma: Uhr
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 200
+  forms:
+  - Uhr
+  - Uhren
+  definition: ein Ding, das dir zeigt, wie viel Zeit am Tag ist.
+- id: recht_noun
+  lemma: Recht
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 227
+  forms:
+  - Recht
+  - Rechte
+  - Rechten
+  definition: was ein Mensch machen darf, weil es gut und richtig ist.
+- id: paar
+  lemma: Paar
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 258
+  forms:
+  - Paar
+  - Paare
+  definition: zwei Dinge oder zwei Menschen zusammen.
+- id: fall
+  lemma: Fall
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 266
+  forms:
+  - Fall
+  - Fälle
+  - Fällen
+  - Falls
+  definition: etwas, das passiert; eine Sache, über die man spricht.
+- id: spiel
+  lemma: Spiel
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 303
+  forms:
+  - Spiel
+  - Spiele
+  - Spielen
+  - Spiels
+  definition: was Kinder oder Menschen zur Freude zusammen machen.
+- id: liebe
+  lemma: Liebe
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 309
+  forms:
+  - Liebe
+  definition: ein großes gutes Gefühl, wenn ein Mensch einen Menschen liebt.
+- id: problem
+  lemma: Problem
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 381
+  forms:
+  - Problem
+  - Probleme
+  - Problemen
+  - Problems
+  definition: etwas Schweres, für das man Hilfe braucht.
+- id: dank
+  lemma: Dank
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 406
+  forms:
+  - Dank
+  definition: gute Wörter für Hilfe oder für etwas Gutes.
+- id: alter
+  lemma: Alter
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 455
+  forms:
+  - Alter
+  - Alters
+  definition: wie viele Jahre ein Mensch oder ein Baum schon lebt.
+- id: anfang
+  lemma: Anfang
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 456
+  forms:
+  - Anfang
+  - Anfänge
+  definition: der erste Teil; vor allem anderen.
+- id: eltern
+  lemma: Eltern
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 465
+  forms:
+  - Eltern
+  definition: Mutter und Vater zusammen.
+- id: gruppe
+  lemma: Gruppe
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 476
+  forms:
+  - Gruppe
+  - Gruppen
+  definition: einige Menschen oder Dinge zusammen.
+- id: glueck
+  lemma: Glück
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 488
+  forms:
+  - Glück
+  - Glücks
+  definition: ein sehr gutes Gefühl, wenn etwas Schönes passiert.
+- id: maedchen
+  lemma: Mädchen
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - Mädchen
+  - Mädchens
+  definition: ein junges Kind, das eine Frau wird.
+- id: zukunft
+  lemma: Zukunft
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - Zukunft
+  definition: die Zeit nach heute und nach morgen.
+- id: form
+  lemma: Form
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - Form
+  - Formen
+  definition: 'wie ein Ding für das Auge ist: groß, klein, lang oder gleich.'
+- id: angst
+  lemma: Angst
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - Angst
+  - Ängste
+  definition: ein schlechtes Gefühl, wenn etwas Schlechtes passieren kann.
+- id: preis
+  lemma: Preis
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - Preis
+  - Preise
+  definition: wie viel Geld man für etwas geben muss.
+- id: zahl
+  lemma: Zahl
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - Zahl
+  - Zahlen
+  definition: eins, zwei und mehr; ein Wort für wie viel.
+- id: fehler
+  lemma: Fehler
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - Fehler
+  - Fehlern
+  definition: etwas, das falsch gemacht wird.
+- id: regel
+  lemma: Regel
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - Regel
+  - Regeln
+  definition: etwas, das sagt, was man machen darf und was nicht.
+- id: morgen_noun
+  lemma: Morgen
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 333
+  forms:
+  - Morgen
+  definition: die erste Zeit am Tag, wenn die Sonne kommt.
+- id: gegenueber
+  lemma: gegenüber
+  pos: prep
+  layer: 3
+  kind: defined
+  freq_rank: 457
+  forms:
+  - gegenüber
+  definition: auf der anderen Seite von dem Weg oder dem Tisch, mit dem Gesicht zu
+    dir.
+- id: waehrend
+  lemma: während
+  pos: conj
+  layer: 3
+  kind: defined
+  freq_rank: 195
+  forms:
+  - während
+  definition: in der gleichen Zeit, in der etwas anderes passiert.
+- id: nachdem
+  lemma: nachdem
+  pos: conj
+  layer: 3
+  kind: defined
+  freq_rank: 421
+  forms:
+  - nachdem
+  definition: ein Ding passiert, und danach passiert das andere.
+- id: bevor
+  lemma: bevor
+  pos: conj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - bevor
+  definition: das eine passiert, und später passiert das andere.
+- id: obwohl
+  lemma: obwohl
+  pos: conj
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - obwohl
+  definition: das eine ist so, und doch passiert das andere.
+- id: erklaeren
+  lemma: erklären
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - erklären
+  - erkläre
+  - erklärst
+  - erklärt
+  - erklärte
+  definition: so sagen oder zeigen, dass ein anderer Mensch es versteht.
+- id: erzaehlen
+  lemma: erzählen
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - erzählen
+  - erzähle
+  - erzählst
+  - erzählt
+  - erzählte
+  definition: etwas, das passiert ist, anderen Menschen sagen.
+- id: versuchen
+  lemma: versuchen
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - versuchen
+  - versuche
+  - versuchst
+  - versucht
+  - versuchte
+  definition: etwas machen wollen und sehen, ob es geht.
+- id: bedeuten
+  lemma: bedeuten
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - bedeuten
+  - bedeute
+  - bedeutet
+  - bedeutete
+  definition: einen Sinn haben; sagen, was ein Wort oder ein Ding ist.
+- id: kennen
+  lemma: kennen
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - kennen
+  - kenne
+  - kennst
+  - kennt
+  - kannte
+  - gekannt
+  definition: schon gesehen haben und wissen, wer oder was es ist.
+- id: fallen
+  lemma: fallen
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - fallen
+  - falle
+  - fällst
+  - fällt
+  - fiel
+  - gefallen
+  definition: schnell von oben nach unten gehen.
+- id: ziehen
+  lemma: ziehen
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - ziehen
+  - ziehe
+  - ziehst
+  - zieht
+  - zog
+  - gezogen
+  definition: etwas mit der Hand zu dir bewegen.
+- id: tragen
+  lemma: tragen
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - tragen
+  - trage
+  - trägst
+  - trägt
+  - trug
+  - getragen
+  definition: etwas nehmen, halten und mit ihm von hier nach dort gehen.
+- id: nutzen
+  lemma: nutzen
+  pos: verb
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - nutzen
+  - nutze
+  - nutzt
+  - nutzte
+  - genutzt
+  definition: etwas nehmen und damit etwas machen, weil es hilft.
+- id: minute
+  lemma: Minute
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 360
+  forms:
+  - Minute
+  - Minuten
+  definition: ein sehr kleiner Teil von dem Tag.
+- id: woche
+  lemma: Woche
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 373
+  forms:
+  - Woche
+  - Wochen
+  definition: einige Tage zusammen, mehr als zwei Tage und weniger als ein Jahr.
+- id: meinung
+  lemma: Meinung
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - Meinung
+  - Meinungen
+  definition: was ein Mensch über etwas denkt und glaubt.
+- id: wohnung
+  lemma: Wohnung
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: null
+  forms:
+  - Wohnung
+  - Wohnungen
+  definition: mehrere Zimmer in einem Haus, wo eine Familie lebt.
+- id: abend
+  lemma: Abend
+  pos: noun
+  layer: 3
+  kind: defined
+  freq_rank: 405
+  forms:
+  - Abend
+  - Abende
+  - Abends
+  definition: die Zeit am Ende von dem Tag, wenn die Sonne geht.
+- id: fuenf
+  lemma: fünf
+  pos: num
+  layer: 4
+  kind: defined
+  freq_rank: 442
+  forms:
+  - fünf
+  - fünfte
+  definition: vier und eins.
+- id: seit
+  lemma: seit
+  pos: prep
+  layer: 4
+  kind: defined
+  freq_rank: 120
+  forms:
+  - seit
+  definition: von einer Zeit früher bis jetzt.
+- id: erst
+  lemma: erst
+  pos: adv
+  layer: 4
+  kind: defined
+  freq_rank: 159
+  forms:
+  - erst
+  definition: nicht vor jetzt; hier und jetzt am Anfang.
+- id: rund
+  lemma: rund
+  pos: adj
+  layer: 4
+  kind: defined
+  freq_rank: 460
+  forms:
+  - rund
+  - runde
+  - runden
+  - runder
+  - rundes
+  definition: wie die Sonne; eine Form ohne Ende.
+- id: wert
+  lemma: Wert
+  pos: noun
+  layer: 4
+  kind: defined
+  freq_rank: null
+  forms:
+  - Wert
+  - Werte
+  - Werten
+  definition: wie wichtig etwas ist; wie viel Geld es kostet.
+- id: warten
+  lemma: warten
+  pos: verb
+  layer: 4
+  kind: defined
+  freq_rank: null
+  forms:
+  - warten
+  - warte
+  - wartest
+  - wartet
+  - wartete
+  - gewartet
+  definition: an einem Ort bleiben, bis jemand kommt oder etwas passiert.
+- id: gewinnen
+  lemma: gewinnen
+  pos: verb
+  layer: 4
+  kind: defined
+  freq_rank: null
+  forms:
+  - gewinnen
+  - gewinne
+  - gewinnst
+  - gewinnt
+  - gewann
+  - gewonnen
+  definition: in einem Spiel der Beste sein und etwas bekommen.
+- id: verlieren
+  lemma: verlieren
+  pos: verb
+  layer: 4
+  kind: defined
+  freq_rank: null
+  forms:
+  - verlieren
+  - verliere
+  - verlierst
+  - verliert
+  - verlor
+  - verloren
+  definition: etwas nicht mehr haben, weil es weg ist oder weil ein anderer es bekommt.
+- id: hoffen
+  lemma: hoffen
+  pos: verb
+  layer: 4
+  kind: defined
+  freq_rank: null
+  forms:
+  - hoffen
+  - hoffe
+  - hoffst
+  - hofft
+  - hoffte
+  - gehofft
+  definition: etwas Gutes für die Zukunft wollen und glauben, dass es passiert.
+- id: fehlen
+  lemma: fehlen
+  pos: verb
+  layer: 4
+  kind: defined
+  freq_rank: null
+  forms:
+  - fehlen
+  - fehle
+  - fehlst
+  - fehlt
+  - fehlte
+  - gefehlt
+  definition: nicht da sein, obwohl man es braucht.
+- id: trotzdem
+  lemma: trotzdem
+  pos: adv
+  layer: 4
+  kind: defined
+  freq_rank: 483
+  forms:
+  - trotzdem
+  definition: obwohl etwas gegen es ist, passiert es.
+- id: stunde
+  lemma: Stunde
+  pos: noun
+  layer: 4
+  kind: defined
+  freq_rank: 387
+  forms:
+  - Stunde
+  - Stunden
+  definition: ein Teil von einem Tag; viele Minuten zusammen.
+- id: geschichte
+  lemma: Geschichte
+  pos: noun
+  layer: 4
+  kind: defined
+  freq_rank: 321
+  forms:
+  - Geschichte
+  - Geschichten
+  definition: was früher wirklich passiert ist, oder was ein Mensch für andere erzählt.
+- id: mitte
+  lemma: Mitte
+  pos: noun
+  layer: 4
+  kind: defined
+  freq_rank: null
+  forms:
+  - Mitte
+  definition: der Ort genau zwischen links und rechts oder zwischen zwei Dingen.
+- id: tod
+  lemma: Tod
+  pos: noun
+  layer: 4
+  kind: defined
+  freq_rank: null
+  forms:
+  - Tod
+  - Todes
+  definition: das Ende von dem Leben; ein Mensch oder Tier lebt nicht mehr.
+- id: kreis
+  lemma: Kreis
+  pos: noun
+  layer: 4
+  kind: defined
+  freq_rank: null
+  forms:
+  - Kreis
+  - Kreise
+  definition: eine Form wie die Sonne, ohne Ende.

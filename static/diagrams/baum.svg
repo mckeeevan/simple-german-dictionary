@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" role="img" aria-label="Baum">
+  <rect x="53" y="48" width="14" height="30" rx="2" fill="#92400e"/>
+  <circle cx="60" cy="34" r="22" fill="#16a34a"/>
+  <circle cx="44" cy="40" r="14" fill="#22c55e"/>
+  <circle cx="76" cy="40" r="14" fill="#22c55e"/>
+</svg>

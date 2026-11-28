@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" role="img" aria-label="Auge">
+  <path d="M16 45 Q60 12 104 45 Q60 78 16 45 Z" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="60" cy="45" r="15" fill="#2563eb"/>
+  <circle cx="60" cy="45" r="7" fill="#0f172a"/>
+  <circle cx="64" cy="41" r="2.5" fill="#ffffff"/>
+</svg>
