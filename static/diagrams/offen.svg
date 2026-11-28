@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" role="img" aria-label="offen">
+  <rect x="34" y="18" width="44" height="56" fill="none" stroke="#475569" stroke-width="3"/>
+  <polygon points="78,18 98,26 98,66 78,74" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <line x1="16" y1="46" x2="54" y2="46" stroke="#16a34a" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="52,38 66,46 52,54" fill="#16a34a"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" role="img" aria-label="hoeren">
+  <path d="M40,26 C26,26 24,48 34,58 C38,62 36,72 44,72 C52,72 54,64 52,58 C50,52 54,48 54,40 C54,31 48,26 40,26 Z" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+  <path d="M68,36 Q74,45 68,54" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+  <path d="M78,28 Q88,45 78,62" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+  <path d="M88,20 Q102,45 88,70" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,14 +1,54 @@
 {
   "version": 1,
-  "total_entries": 438,
+  "total_entries": 439,
   "layer_counts": {
-    "0": 52,
-    "1": 165,
-    "2": 126,
-    "3": 79,
-    "4": 16
+    "0": 88,
+    "1": 96,
+    "2": 52,
+    "3": 23,
+    "4": 39,
+    "5": 30,
+    "6": 16,
+    "7": 36,
+    "8": 30,
+    "9": 15,
+    "10": 9,
+    "11": 4,
+    "12": 1
   },
   "entries": [
+    {
+      "id": "alle",
+      "lemma": "alle",
+      "pos": "det",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "alle",
+        "aller",
+        "allen",
+        "allem",
+        "alles"
+      ],
+      "freq_rank": 80,
+      "example": "Alle Menschen sind hier.",
+      "emoji": "👥",
+      "diagram": "diagrams/alle.svg"
+    },
+    {
+      "id": "als",
+      "lemma": "als",
+      "pos": "conj",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "als"
+      ],
+      "freq_rank": 24,
+      "example": "Der Baum ist groß, nicht klein als das Kind.",
+      "emoji": "⚖️",
+      "diagram": "diagrams/als.svg"
+    },
     {
       "id": "an",
       "lemma": "an",
@@ -55,6 +95,20 @@
       "diagram": "diagrams/auge.svg"
     },
     {
+      "id": "auto",
+      "lemma": "Auto",
+      "pos": "noun",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "Auto",
+        "Autos"
+      ],
+      "freq_rank": 426,
+      "example": "Das Auto geht schnell.",
+      "emoji": "🚗"
+    },
+    {
       "id": "baum",
       "lemma": "Baum",
       "pos": "noun",
@@ -70,6 +124,34 @@
       "diagram": "diagrams/baum.svg"
     },
     {
+      "id": "brot",
+      "lemma": "Brot",
+      "pos": "noun",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "Brot",
+        "Brote"
+      ],
+      "example": "Ich nehme ein Brot zum Essen.",
+      "emoji": "🍞"
+    },
+    {
+      "id": "buch",
+      "lemma": "Buch",
+      "pos": "noun",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "Buch",
+        "Bücher",
+        "Büchern",
+        "Buchs"
+      ],
+      "example": "Das Kind sieht in ein Buch.",
+      "emoji": "📖"
+    },
+    {
       "id": "da",
       "lemma": "da",
       "pos": "adv",
@@ -81,6 +163,20 @@
       "freq_rank": 55,
       "example": "Der Baum ist da.",
       "emoji": "👉"
+    },
+    {
+      "id": "dann",
+      "lemma": "dann",
+      "pos": "adv",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "dann"
+      ],
+      "freq_rank": 56,
+      "example": "Erst Tag, dann Nacht.",
+      "emoji": "➡️",
+      "diagram": "diagrams/dann.svg"
     },
     {
       "id": "der_art",
@@ -101,6 +197,19 @@
       "emoji": "👉"
     },
     {
+      "id": "deutschland",
+      "lemma": "Deutschland",
+      "pos": "noun",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "Deutschland",
+        "Deutschlands"
+      ],
+      "example": "Das Haus ist in Deutschland.",
+      "emoji": "🇩🇪"
+    },
+    {
       "id": "du",
       "lemma": "du",
       "pos": "pron",
@@ -115,6 +224,20 @@
       "example": "Du siehst das Haus.",
       "emoji": "🫵",
       "gesture": "Mit der Hand auf eine andere Person zeigen."
+    },
+    {
+      "id": "durch",
+      "lemma": "durch",
+      "pos": "prep",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "durch"
+      ],
+      "freq_rank": 67,
+      "example": "Ich gehe durch das Haus.",
+      "emoji": "➡️",
+      "diagram": "diagrams/durch.svg"
     },
     {
       "id": "ein",
@@ -236,6 +359,20 @@
       "example": "Die Frau gibt dem Kind Wasser.",
       "emoji": "🤲",
       "gesture": "Eine offene Hand mit etwas zu einer anderen Person bewegen."
+    },
+    {
+      "id": "gegen",
+      "lemma": "gegen",
+      "pos": "prep",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "gegen"
+      ],
+      "freq_rank": 95,
+      "example": "Hand gegen Hand.",
+      "emoji": "↔️",
+      "diagram": "diagrams/gegen.svg"
     },
     {
       "id": "gehen",
@@ -374,6 +511,20 @@
       "diagram": "diagrams/haus.svg"
     },
     {
+      "id": "herz",
+      "lemma": "Herz",
+      "pos": "noun",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "Herz",
+        "Herzen",
+        "Herzens"
+      ],
+      "example": "Das Herz in dem Menschen.",
+      "emoji": "❤️"
+    },
+    {
       "id": "hier",
       "lemma": "hier",
       "pos": "adv",
@@ -386,6 +537,24 @@
       "example": "Ich bin hier.",
       "emoji": "📍",
       "gesture": "Mit dem Finger nach unten auf den eigenen Platz zeigen."
+    },
+    {
+      "id": "hoeren",
+      "lemma": "hören",
+      "pos": "verb",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "hören",
+        "höre",
+        "hörst",
+        "hört",
+        "hörte",
+        "gehört"
+      ],
+      "example": "Ich höre mit dem Ohr.",
+      "emoji": "👂",
+      "diagram": "diagrams/hoeren.svg"
     },
     {
       "id": "ich",
@@ -434,6 +603,23 @@
       "gesture": "Den Kopf nach unten und oben bewegen."
     },
     {
+      "id": "kalt",
+      "lemma": "kalt",
+      "pos": "adj",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "kalt",
+        "kalte",
+        "kalten",
+        "kalter",
+        "kaltes"
+      ],
+      "example": "Das Wasser in der Nacht ist kalt.",
+      "emoji": "❄️",
+      "diagram": "diagrams/kalt.svg"
+    },
+    {
       "id": "kind",
       "lemma": "Kind",
       "pos": "noun",
@@ -466,6 +652,90 @@
       "freq_rank": 340,
       "example": "Ein kleines Tier.",
       "emoji": "🐁"
+    },
+    {
+      "id": "lachen",
+      "lemma": "lachen",
+      "pos": "verb",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "lachen",
+        "lache",
+        "lachst",
+        "lacht",
+        "lachte",
+        "gelacht"
+      ],
+      "example": "Das Kind lacht.",
+      "emoji": "😄"
+    },
+    {
+      "id": "langsam",
+      "lemma": "langsam",
+      "pos": "adj",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "langsam",
+        "langsame",
+        "langsamen",
+        "langsamer"
+      ],
+      "example": "Das Kind geht langsam.",
+      "emoji": "🐢",
+      "diagram": "diagrams/langsam.svg"
+    },
+    {
+      "id": "leicht",
+      "lemma": "leicht",
+      "pos": "adj",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "leicht",
+        "leichte",
+        "leichten",
+        "leichter",
+        "leichtes"
+      ],
+      "freq_rank": 491,
+      "example": "Das Buch ist leicht.",
+      "emoji": "🪶",
+      "diagram": "diagrams/leicht.svg"
+    },
+    {
+      "id": "liegen",
+      "lemma": "liegen",
+      "pos": "verb",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "liegen",
+        "liege",
+        "liegst",
+        "liegt",
+        "lag",
+        "lagen",
+        "gelegen"
+      ],
+      "freq_rank": 261,
+      "example": "Das Buch liegt auf dem Stuhl.",
+      "emoji": "🛌",
+      "diagram": "diagrams/liegen.svg"
+    },
+    {
+      "id": "links",
+      "lemma": "links",
+      "pos": "adv",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "links"
+      ],
+      "example": "Das Haus ist links.",
+      "emoji": "⬅️",
+      "diagram": "diagrams/links.svg"
     },
     {
       "id": "machen",
@@ -505,6 +775,20 @@
       "emoji": "👨"
     },
     {
+      "id": "mehr",
+      "lemma": "mehr",
+      "pos": "det",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "mehr"
+      ],
+      "freq_rank": 61,
+      "example": "Sie hat mehr Geld.",
+      "emoji": "➕",
+      "diagram": "diagrams/mehr.svg"
+    },
+    {
       "id": "mensch",
       "lemma": "Mensch",
       "pos": "noun",
@@ -531,6 +815,19 @@
       "example": "Das Kind geht mit der Frau.",
       "emoji": "🤝",
       "diagram": "diagrams/mit.svg"
+    },
+    {
+      "id": "mund",
+      "lemma": "Mund",
+      "pos": "noun",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "Mund",
+        "Münder"
+      ],
+      "example": "Das Essen geht in den Mund.",
+      "emoji": "👄"
     },
     {
       "id": "nacht",
@@ -596,6 +893,20 @@
       "gesture": "Den Kopf nach links und rechts bewegen."
     },
     {
+      "id": "oben",
+      "lemma": "oben",
+      "pos": "adv",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "oben"
+      ],
+      "freq_rank": 459,
+      "example": "Die Sonne ist oben.",
+      "emoji": "⬆️",
+      "diagram": "diagrams/oben.svg"
+    },
+    {
       "id": "oder",
       "lemma": "oder",
       "pos": "conj",
@@ -607,6 +918,49 @@
       "freq_rank": 42,
       "example": "groß oder klein, ja oder nein",
       "emoji": "🔀"
+    },
+    {
+      "id": "offen",
+      "lemma": "offen",
+      "pos": "adj",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "offen",
+        "offene",
+        "offenen",
+        "offener",
+        "offenes"
+      ],
+      "example": "Das Haus ist offen.",
+      "emoji": "🚪",
+      "diagram": "diagrams/offen.svg"
+    },
+    {
+      "id": "ohr",
+      "lemma": "Ohr",
+      "pos": "noun",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "Ohr",
+        "Ohren"
+      ],
+      "example": "Ich höre mit dem Ohr.",
+      "emoji": "👂"
+    },
+    {
+      "id": "rechts",
+      "lemma": "rechts",
+      "pos": "adv",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "rechts"
+      ],
+      "example": "Der Baum ist rechts.",
+      "emoji": "➡️",
+      "diagram": "diagrams/rechts.svg"
     },
     {
       "id": "schlecht",
@@ -623,6 +977,42 @@
       ],
       "example": "Das Essen ist schlecht.",
       "emoji": "👎"
+    },
+    {
+      "id": "schnell",
+      "lemma": "schnell",
+      "pos": "adj",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "schnell",
+        "schnelle",
+        "schnellen",
+        "schneller",
+        "schnelles"
+      ],
+      "freq_rank": 290,
+      "example": "Das Auto geht schnell.",
+      "emoji": "⚡",
+      "diagram": "diagrams/schnell.svg"
+    },
+    {
+      "id": "schwer",
+      "lemma": "schwer",
+      "pos": "adj",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "schwer",
+        "schwere",
+        "schweren",
+        "schwerer",
+        "schweres"
+      ],
+      "freq_rank": 446,
+      "example": "Der Baum ist schwer.",
+      "emoji": "🏋️",
+      "diagram": "diagrams/schwer.svg"
     },
     {
       "id": "sehen",
@@ -700,6 +1090,37 @@
       "diagram": "diagrams/sonne.svg"
     },
     {
+      "id": "sprechen",
+      "lemma": "sprechen",
+      "pos": "verb",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "sprechen",
+        "spreche",
+        "sprichst",
+        "spricht",
+        "sprach",
+        "gesprochen"
+      ],
+      "example": "Wir sprechen mit dem Mund.",
+      "emoji": "🗣️",
+      "diagram": "diagrams/sprechen.svg"
+    },
+    {
+      "id": "stuhl",
+      "lemma": "Stuhl",
+      "pos": "noun",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "Stuhl",
+        "Stühle"
+      ],
+      "example": "Der Stuhl ist in dem Haus.",
+      "emoji": "🪑"
+    },
+    {
       "id": "tag",
       "lemma": "Tag",
       "pos": "noun",
@@ -714,6 +1135,23 @@
       "freq_rank": 189,
       "example": "Die Sonne ist da: Tag.",
       "emoji": "☀️"
+    },
+    {
+      "id": "tief",
+      "lemma": "tief",
+      "pos": "adj",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "tief",
+        "tiefe",
+        "tiefen",
+        "tiefer",
+        "tiefes"
+      ],
+      "example": "Das Wasser ist tief.",
+      "emoji": "⬇️",
+      "diagram": "diagrams/tief.svg"
     },
     {
       "id": "tier",
@@ -731,6 +1169,34 @@
       "emoji": "🐾"
     },
     {
+      "id": "uhr",
+      "lemma": "Uhr",
+      "pos": "noun",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "Uhr",
+        "Uhren"
+      ],
+      "freq_rank": 200,
+      "example": "Die Uhr an dem Haus.",
+      "emoji": "🕒"
+    },
+    {
+      "id": "um",
+      "lemma": "um",
+      "pos": "prep",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "um"
+      ],
+      "freq_rank": 49,
+      "example": "Wir gehen um das Haus.",
+      "emoji": "🔄",
+      "diagram": "diagrams/um.svg"
+    },
+    {
       "id": "und",
       "lemma": "und",
       "pos": "conj",
@@ -742,6 +1208,19 @@
       "freq_rank": 3,
       "example": "Frau und Mann, Tag und Nacht",
       "emoji": "➕"
+    },
+    {
+      "id": "unten",
+      "lemma": "unten",
+      "pos": "adv",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "unten"
+      ],
+      "example": "Das Wasser ist unten.",
+      "emoji": "⬇️",
+      "diagram": "diagrams/unten.svg"
     },
     {
       "id": "von",
@@ -757,6 +1236,23 @@
       "example": "Ich gehe von dem Haus.",
       "emoji": "➡️",
       "diagram": "diagrams/von.svg"
+    },
+    {
+      "id": "warm",
+      "lemma": "warm",
+      "pos": "adj",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "warm",
+        "warme",
+        "warmen",
+        "warmer",
+        "warmes"
+      ],
+      "example": "Die Sonne ist warm.",
+      "emoji": "🔥",
+      "diagram": "diagrams/warm.svg"
     },
     {
       "id": "was",
@@ -787,6 +1283,24 @@
       "diagram": "diagrams/wasser.svg"
     },
     {
+      "id": "wenig",
+      "lemma": "wenig",
+      "pos": "det",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "wenig",
+        "wenige",
+        "wenigen",
+        "weniger",
+        "wenigem"
+      ],
+      "freq_rank": 305,
+      "example": "Er hat wenig Wasser.",
+      "emoji": "➖",
+      "diagram": "diagrams/wenig.svg"
+    },
+    {
       "id": "wer",
       "lemma": "wer",
       "pos": "pron",
@@ -801,6 +1315,20 @@
       "freq_rank": 133,
       "example": "Wer ist da?",
       "emoji": "🧑"
+    },
+    {
+      "id": "wie",
+      "lemma": "wie",
+      "pos": "conj",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "wie"
+      ],
+      "freq_rank": 30,
+      "example": "Groß wie ein Haus.",
+      "emoji": "🟰",
+      "diagram": "diagrams/wie.svg"
     },
     {
       "id": "wir",
@@ -830,6 +1358,24 @@
       "emoji": "🗺️"
     },
     {
+      "id": "zeigen",
+      "lemma": "zeigen",
+      "pos": "verb",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "zeigen",
+        "zeige",
+        "zeigst",
+        "zeigt",
+        "zeigte",
+        "gezeigt"
+      ],
+      "freq_rank": 399,
+      "example": "Sie zeigt auf den Baum.",
+      "emoji": "👉"
+    },
+    {
       "id": "zu",
       "lemma": "zu",
       "pos": "prep",
@@ -846,6 +1392,20 @@
       "diagram": "diagrams/zu.svg"
     },
     {
+      "id": "ueber",
+      "lemma": "über",
+      "pos": "prep",
+      "layer": 0,
+      "kind": "seed",
+      "forms": [
+        "über"
+      ],
+      "freq_rank": 54,
+      "example": "Die Sonne ist über dem Haus.",
+      "emoji": "☁️",
+      "diagram": "diagrams/ueber.svg"
+    },
+    {
       "id": "aber",
       "lemma": "aber",
       "pos": "conj",
@@ -856,34 +1416,6 @@
       ],
       "freq_rank": 31,
       "definition": "das ist gut, das da ist nicht gut."
-    },
-    {
-      "id": "alle",
-      "lemma": "alle",
-      "pos": "det",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "alle",
-        "aller",
-        "allen",
-        "allem",
-        "alles"
-      ],
-      "freq_rank": 80,
-      "definition": "du, ich, er, sie, wir, Mann, Frau und Kind; nicht ein kleines."
-    },
-    {
-      "id": "als",
-      "lemma": "als",
-      "pos": "conj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "als"
-      ],
-      "freq_rank": 24,
-      "definition": "das ist groß, und das ist klein."
     },
     {
       "id": "alt",
@@ -935,18 +1467,6 @@
       ],
       "freq_rank": 348,
       "definition": "mit den Händen oder für Geld etwas machen."
-    },
-    {
-      "id": "auch",
-      "lemma": "auch",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "auch"
-      ],
-      "freq_rank": 21,
-      "definition": "und das da mit dem hier."
     },
     {
       "id": "aus",
@@ -1052,18 +1572,6 @@
       "definition": "hier oder da sein und nicht gehen."
     },
     {
-      "id": "boden",
-      "lemma": "Boden",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Boden",
-        "Böden"
-      ],
-      "definition": "da, wo das Haus und der Baum sind."
-    },
-    {
       "id": "bringen",
       "lemma": "bringen",
       "pos": "verb",
@@ -1081,42 +1589,28 @@
       "definition": "etwas nehmen und zu einem Menschen gehen und es geben."
     },
     {
-      "id": "brot",
-      "lemma": "Brot",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Brot",
-        "Brote"
-      ],
-      "definition": "ein gutes Essen."
-    },
-    {
-      "id": "buch",
-      "lemma": "Buch",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Buch",
-        "Bücher",
-        "Büchern",
-        "Buchs"
-      ],
-      "definition": "etwas in der Hand zu dem Sehen."
-    },
-    {
-      "id": "dann",
-      "lemma": "dann",
+      "id": "dafuer",
+      "lemma": "dafür",
       "pos": "adv",
       "layer": 1,
       "kind": "defined",
       "forms": [
-        "dann"
+        "dafür"
       ],
-      "freq_rank": 56,
-      "definition": "das ist da, und das geht."
+      "freq_rank": 191,
+      "definition": "für das da."
+    },
+    {
+      "id": "daran",
+      "lemma": "daran",
+      "pos": "adv",
+      "layer": 1,
+      "kind": "defined",
+      "forms": [
+        "daran"
+      ],
+      "freq_rank": 382,
+      "definition": "an dem da."
     },
     {
       "id": "dein",
@@ -1151,18 +1645,6 @@
       ],
       "freq_rank": 475,
       "definition": "in dir etwas machen, nicht mit den Händen."
-    },
-    {
-      "id": "denn",
-      "lemma": "denn",
-      "pos": "conj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "denn"
-      ],
-      "freq_rank": 105,
-      "definition": "es ist für das, das macht es."
     },
     {
       "id": "dieser",
@@ -1207,34 +1689,6 @@
       "definition": "da, nicht hier."
     },
     {
-      "id": "durch",
-      "lemma": "durch",
-      "pos": "prep",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "durch"
-      ],
-      "freq_rank": 67,
-      "definition": "in ein Haus gehen und von ihm gehen."
-    },
-    {
-      "id": "einfach",
-      "lemma": "einfach",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "einfach",
-        "einfache",
-        "einfachen",
-        "einfacher",
-        "einfaches"
-      ],
-      "freq_rank": 110,
-      "definition": "ein kleines Kind macht es mit der Hand."
-    },
-    {
       "id": "eins",
       "lemma": "eins",
       "pos": "num",
@@ -1260,37 +1714,6 @@
       ],
       "freq_rank": 402,
       "definition": "Essen nehmen und in den Menschen geben."
-    },
-    {
-      "id": "fahren",
-      "lemma": "fahren",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "fahren",
-        "fahre",
-        "fährst",
-        "fährt",
-        "fuhr",
-        "gefahren"
-      ],
-      "definition": "nicht zu dem Haus gehen, mit einem großen Etwas gehen."
-    },
-    {
-      "id": "falsch",
-      "lemma": "falsch",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "falsch",
-        "falsche",
-        "falschen",
-        "falscher",
-        "falsches"
-      ],
-      "definition": "nicht gut und nein."
     },
     {
       "id": "familie",
@@ -1330,24 +1753,6 @@
       "definition": "an dem Haus: die Sonne ist da, und du siehst."
     },
     {
-      "id": "finden",
-      "lemma": "finden",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "finden",
-        "finde",
-        "findest",
-        "findet",
-        "fand",
-        "fanden",
-        "gefunden"
-      ],
-      "freq_rank": 228,
-      "definition": "du siehst etwas, was nicht da war."
-    },
-    {
       "id": "fragen_verb",
       "lemma": "fragen",
       "pos": "verb",
@@ -1363,33 +1768,6 @@
       ],
       "freq_rank": 312,
       "definition": "ein Mensch zu einem Menschen: was, wer oder wo?"
-    },
-    {
-      "id": "frei",
-      "lemma": "frei",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "frei",
-        "freie",
-        "freien",
-        "freier",
-        "freies"
-      ],
-      "definition": "gehen, wo du gehen? Nein: gehen zu dem Haus oder zu dem Baum."
-    },
-    {
-      "id": "freude",
-      "lemma": "Freude",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Freude",
-        "Freuden"
-      ],
-      "definition": "das Gute in dir."
     },
     {
       "id": "freund",
@@ -1435,34 +1813,6 @@
       "definition": "etwas in dir haben, gut oder schlecht."
     },
     {
-      "id": "ganz",
-      "lemma": "ganz",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "ganz",
-        "ganze",
-        "ganzen",
-        "ganzer",
-        "ganzes"
-      ],
-      "freq_rank": 103,
-      "definition": "mit dem, was groß ist, und dem, was klein ist."
-    },
-    {
-      "id": "gegen",
-      "lemma": "gegen",
-      "pos": "prep",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "gegen"
-      ],
-      "freq_rank": 95,
-      "definition": "Hand an Hand, nicht mit."
-    },
-    {
       "id": "halten",
       "lemma": "halten",
       "pos": "verb",
@@ -1478,6 +1828,21 @@
       ],
       "freq_rank": 395,
       "definition": "etwas in der Hand haben und nicht gehen."
+    },
+    {
+      "id": "hart",
+      "lemma": "hart",
+      "pos": "adj",
+      "layer": 1,
+      "kind": "defined",
+      "forms": [
+        "hart",
+        "harte",
+        "harten",
+        "harter",
+        "hartes"
+      ],
+      "definition": "wie ein Haus oder ein Baum; die Hand geht nicht in es."
     },
     {
       "id": "helfen",
@@ -1509,19 +1874,6 @@
         "helles"
       ],
       "definition": "mit der Sonne, am Tag."
-    },
-    {
-      "id": "herz",
-      "lemma": "Herz",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Herz",
-        "Herzen",
-        "Herzens"
-      ],
-      "definition": "in dem Menschen; es ist gut und gibt dem Menschen das Sein."
     },
     {
       "id": "heute",
@@ -1564,22 +1916,6 @@
       "definition": "groß zu der Sonne, ein Baum oder ein Haus."
     },
     {
-      "id": "hoeren",
-      "lemma": "hören",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "hören",
-        "höre",
-        "hörst",
-        "hört",
-        "hörte",
-        "gehört"
-      ],
-      "definition": "nicht mit dem Auge sehen; ein Mensch oder ein Tier macht etwas und du hast es in dir."
-    },
-    {
       "id": "ihr_det",
       "lemma": "ihr",
       "pos": "det",
@@ -1608,18 +1944,6 @@
       ],
       "freq_rank": 72,
       "definition": "du und er oder du und sie."
-    },
-    {
-      "id": "immer",
-      "lemma": "immer",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "immer"
-      ],
-      "freq_rank": 73,
-      "definition": "an dem Tag und in der Nacht, nicht nicht da."
     },
     {
       "id": "jemand",
@@ -1662,21 +1986,6 @@
       ],
       "freq_rank": 419,
       "definition": "ein kleines Kind, nicht ein großer Mann oder eine große Frau."
-    },
-    {
-      "id": "kalt",
-      "lemma": "kalt",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "kalt",
-        "kalte",
-        "kalten",
-        "kalter",
-        "kaltes"
-      ],
-      "definition": "nicht mit der Sonne; Wasser in der Nacht."
     },
     {
       "id": "kaufen",
@@ -1746,18 +2055,6 @@
       "definition": "auf dem Menschen, mit den Augen."
     },
     {
-      "id": "kraft",
-      "lemma": "Kraft",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Kraft",
-        "Kräfte"
-      ],
-      "definition": "das in der Hand und in dem Menschen, das groß macht."
-    },
-    {
       "id": "kurz",
       "lemma": "kurz",
       "pos": "adj",
@@ -1774,26 +2071,6 @@
       "definition": "klein von hier zu da."
     },
     {
-      "id": "koennen",
-      "lemma": "können",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "können",
-        "kann",
-        "kannst",
-        "könnt",
-        "konnte",
-        "konnten",
-        "könnte",
-        "könnten",
-        "gekonnt"
-      ],
-      "freq_rank": 53,
-      "definition": "du machst es mit der Hand oder mit dem Auge, es geht."
-    },
-    {
       "id": "koerper",
       "lemma": "Körper",
       "pos": "noun",
@@ -1804,37 +2081,6 @@
         "Körpers"
       ],
       "definition": "der Mensch: Hand, Auge."
-    },
-    {
-      "id": "lachen",
-      "lemma": "lachen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "lachen",
-        "lache",
-        "lachst",
-        "lacht",
-        "lachte",
-        "gelacht"
-      ],
-      "definition": "ein Mensch hat Gutes in ihm und gibt es."
-    },
-    {
-      "id": "land",
-      "lemma": "Land",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Land",
-        "Länder",
-        "Ländern",
-        "Landes"
-      ],
-      "freq_rank": 313,
-      "definition": "Baum und Baum, Haus und Haus, und Wasser."
     },
     {
       "id": "lang",
@@ -1852,20 +2098,6 @@
       ],
       "freq_rank": 236,
       "definition": "groß von hier zu da."
-    },
-    {
-      "id": "langsam",
-      "lemma": "langsam",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "langsam",
-        "langsame",
-        "langsamen",
-        "langsamer"
-      ],
-      "definition": "gehen und gehen und nicht da sein."
     },
     {
       "id": "leben_noun",
@@ -1896,53 +2128,6 @@
       ],
       "freq_rank": 132,
       "definition": "da sein, Essen und Wasser haben, sehen und gehen."
-    },
-    {
-      "id": "leicht",
-      "lemma": "leicht",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "leicht",
-        "leichte",
-        "leichten",
-        "leichter",
-        "leichtes"
-      ],
-      "freq_rank": 491,
-      "definition": "ein kleines Kind nimmt es in die Hand."
-    },
-    {
-      "id": "lernen",
-      "lemma": "lernen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "lernen",
-        "lerne",
-        "lernst",
-        "lernt",
-        "lernte",
-        "gelernt"
-      ],
-      "definition": "sehen und machen und in dir haben."
-    },
-    {
-      "id": "lesen",
-      "lemma": "lesen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "lesen",
-        "lese",
-        "liest",
-        "las",
-        "gelesen"
-      ],
-      "definition": "mit den Augen auf etwas gehen und es in dir sehen."
     },
     {
       "id": "leute",
@@ -1986,46 +2171,6 @@
       "definition": "ein Mensch ist für einen Menschen gut in ihm."
     },
     {
-      "id": "liegen",
-      "lemma": "liegen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "liegen",
-        "liege",
-        "liegst",
-        "liegt",
-        "lag",
-        "lagen",
-        "gelegen"
-      ],
-      "freq_rank": 261,
-      "definition": "auf dem Haus oder auf etwas sein und nicht gehen."
-    },
-    {
-      "id": "links",
-      "lemma": "links",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "links"
-      ],
-      "definition": "an der einen Hand."
-    },
-    {
-      "id": "luft",
-      "lemma": "Luft",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Luft"
-      ],
-      "definition": "das, was an dir und auf dir ist; du siehst es nicht."
-    },
-    {
       "id": "man",
       "lemma": "man",
       "pos": "pron",
@@ -2049,18 +2194,6 @@
       "definition": "ein Tag ja, ein Tag nein."
     },
     {
-      "id": "mehr",
-      "lemma": "mehr",
-      "pos": "det",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "mehr"
-      ],
-      "freq_rank": 61,
-      "definition": "groß und groß; ein Haus und ein Haus."
-    },
-    {
       "id": "mein",
       "lemma": "mein",
       "pos": "det",
@@ -2076,18 +2209,6 @@
       ],
       "freq_rank": 106,
       "definition": "von mir; ich habe es."
-    },
-    {
-      "id": "mund",
-      "lemma": "Mund",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Mund",
-        "Münder"
-      ],
-      "definition": "in dem Menschen: Essen und Wasser gehen in ihn."
     },
     {
       "id": "mutter",
@@ -2113,20 +2234,6 @@
       ],
       "freq_rank": 35,
       "definition": "zu dem Haus gehen; von hier zu da."
-    },
-    {
-      "id": "name",
-      "lemma": "Name",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Name",
-        "Namen",
-        "Namens"
-      ],
-      "freq_rank": 380,
-      "definition": "was ein Mensch oder ein Tier ist: wer ist da?"
     },
     {
       "id": "neu",
@@ -2158,18 +2265,6 @@
       "definition": "nicht etwas; da ist nicht ein Etwas."
     },
     {
-      "id": "nie",
-      "lemma": "nie",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "nie"
-      ],
-      "freq_rank": 199,
-      "definition": "nicht an dem Tag und nicht in der Nacht."
-    },
-    {
       "id": "niemand",
       "lemma": "niemand",
       "pos": "pron",
@@ -2196,45 +2291,6 @@
       "definition": "es war da und es ist da."
     },
     {
-      "id": "nur",
-      "lemma": "nur",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "nur"
-      ],
-      "freq_rank": 40,
-      "definition": "ein Haus und nicht ein Baum."
-    },
-    {
-      "id": "oben",
-      "lemma": "oben",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "oben"
-      ],
-      "freq_rank": 459,
-      "definition": "da, wo die Sonne ist."
-    },
-    {
-      "id": "offen",
-      "lemma": "offen",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "offen",
-        "offene",
-        "offenen",
-        "offener",
-        "offenes"
-      ],
-      "definition": "du gehst in das Haus, nicht nicht in das Haus."
-    },
-    {
       "id": "oft",
       "lemma": "oft",
       "pos": "adv",
@@ -2259,18 +2315,6 @@
       "definition": "nicht mit; ein Mensch geht und hat das nicht."
     },
     {
-      "id": "ohr",
-      "lemma": "Ohr",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Ohr",
-        "Ohren"
-      ],
-      "definition": "an dem Menschen, nicht das Auge."
-    },
-    {
       "id": "ort",
       "lemma": "Ort",
       "pos": "noun",
@@ -2284,19 +2328,6 @@
       ],
       "freq_rank": 422,
       "definition": "hier oder da; wo ein Haus oder ein Baum ist."
-    },
-    {
-      "id": "passieren",
-      "lemma": "passieren",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "passieren",
-        "passiert",
-        "passierte"
-      ],
-      "definition": "etwas geht und ist da."
     },
     {
       "id": "person",
@@ -2326,31 +2357,20 @@
       "definition": "hier oder da, wo etwas ist."
     },
     {
-      "id": "rechts",
-      "lemma": "rechts",
-      "pos": "adv",
+      "id": "reden",
+      "lemma": "reden",
+      "pos": "verb",
       "layer": 1,
       "kind": "defined",
       "forms": [
-        "rechts"
+        "reden",
+        "rede",
+        "redest",
+        "redet",
+        "redete",
+        "geredet"
       ],
-      "definition": "an der Hand, nicht an der einen Hand."
-    },
-    {
-      "id": "richtig",
-      "lemma": "richtig",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "richtig",
-        "richtige",
-        "richtigen",
-        "richtiger",
-        "richtiges"
-      ],
-      "freq_rank": 244,
-      "definition": "gut und ja."
+      "definition": "mit einem Menschen sprechen."
     },
     {
       "id": "ruhe",
@@ -2362,25 +2382,6 @@
         "Ruhe"
       ],
       "definition": "nicht gehen und nicht machen; gut in der Nacht."
-    },
-    {
-      "id": "sagen",
-      "lemma": "sagen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "sagen",
-        "sage",
-        "sagst",
-        "sagt",
-        "sagte",
-        "sagten",
-        "gesagt",
-        "sag"
-      ],
-      "freq_rank": 193,
-      "definition": "ein Mensch zu einem Menschen: ja oder nein."
     },
     {
       "id": "schlafen",
@@ -2397,49 +2398,6 @@
         "geschlafen"
       ],
       "definition": "in der Nacht die Augen zu machen und nicht sehen."
-    },
-    {
-      "id": "schliessen",
-      "lemma": "schließen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "schließen",
-        "schließe",
-        "schließt",
-        "schloss",
-        "geschlossen"
-      ],
-      "definition": "etwas an dem Haus machen, und du gehst nicht in das Haus."
-    },
-    {
-      "id": "schnell",
-      "lemma": "schnell",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "schnell",
-        "schnelle",
-        "schnellen",
-        "schneller",
-        "schnelles"
-      ],
-      "freq_rank": 290,
-      "definition": "in kleinem Tag? Nein: von hier zu da gehen, nicht klein."
-    },
-    {
-      "id": "schon",
-      "lemma": "schon",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "schon"
-      ],
-      "freq_rank": 58,
-      "definition": "es ist da und war da, nicht nein."
     },
     {
       "id": "schreiben",
@@ -2459,22 +2417,6 @@
       "definition": "mit der Hand etwas auf etwas machen, und ein Mensch sieht es."
     },
     {
-      "id": "schwer",
-      "lemma": "schwer",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "schwer",
-        "schwere",
-        "schweren",
-        "schwerer",
-        "schweres"
-      ],
-      "freq_rank": 446,
-      "definition": "ein kleines Kind nimmt es nicht in die Hand."
-    },
-    {
       "id": "schoen",
       "lemma": "schön",
       "pos": "adj",
@@ -2490,18 +2432,6 @@
       ],
       "freq_rank": 282,
       "definition": "Das ist etwas, das du siehst und das gut ist in dir."
-    },
-    {
-      "id": "sehr",
-      "lemma": "sehr",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "sehr"
-      ],
-      "freq_rank": 81,
-      "definition": "groß und groß; gut und gut."
     },
     {
       "id": "sein_det",
@@ -2532,44 +2462,6 @@
       "definition": "ein Tag ja, Tag und Tag nein."
     },
     {
-      "id": "sich",
-      "lemma": "sich",
-      "pos": "pron",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "sich"
-      ],
-      "freq_rank": 20,
-      "definition": "ein Mensch macht es für den Menschen."
-    },
-    {
-      "id": "sinn",
-      "lemma": "Sinn",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Sinn",
-        "Sinne",
-        "Sinnen",
-        "Sinns"
-      ],
-      "definition": "was etwas für dich ist und macht."
-    },
-    {
-      "id": "so",
-      "lemma": "so",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "so"
-      ],
-      "freq_rank": 28,
-      "definition": "in dem hier, das du siehst."
-    },
-    {
       "id": "sohn",
       "lemma": "Sohn",
       "pos": "noun",
@@ -2580,39 +2472,6 @@
         "Söhne"
       ],
       "definition": "ein Mann oder ein Kind von Frau und Mann."
-    },
-    {
-      "id": "spielen",
-      "lemma": "spielen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "spielen",
-        "spiele",
-        "spielst",
-        "spielt",
-        "spielte",
-        "gespielt"
-      ],
-      "freq_rank": 341,
-      "definition": "ein Kind macht etwas Gutes mit einem Tier oder mit der Hand."
-    },
-    {
-      "id": "sprechen",
-      "lemma": "sprechen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "sprechen",
-        "spreche",
-        "sprichst",
-        "spricht",
-        "sprach",
-        "gesprochen"
-      ],
-      "definition": "ein Mensch zu einem Menschen: ja, nein, was."
     },
     {
       "id": "stadt",
@@ -2627,22 +2486,6 @@
       ],
       "freq_rank": 206,
       "definition": "Haus und Haus und Haus, und Mensch und Mensch."
-    },
-    {
-      "id": "stark",
-      "lemma": "stark",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "stark",
-        "starke",
-        "starken",
-        "starker",
-        "starkes"
-      ],
-      "freq_rank": 454,
-      "definition": "ein Mann nimmt etwas Großes in die Hand."
     },
     {
       "id": "stehen",
@@ -2663,34 +2506,6 @@
       "definition": "ein Baum ist da und geht nicht."
     },
     {
-      "id": "stuhl",
-      "lemma": "Stuhl",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Stuhl",
-        "Stühle"
-      ],
-      "definition": "etwas in dem Haus: ein Mensch ist auf ihm."
-    },
-    {
-      "id": "suchen",
-      "lemma": "suchen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "suchen",
-        "suche",
-        "suchst",
-        "sucht",
-        "suchte",
-        "gesucht"
-      ],
-      "definition": "mit den Augen gehen und etwas nicht sehen, und gehen."
-    },
-    {
       "id": "teil",
       "lemma": "Teil",
       "pos": "noun",
@@ -2704,21 +2519,6 @@
       ],
       "freq_rank": 238,
       "definition": "klein von einem Großen; eine Hand von einem Menschen."
-    },
-    {
-      "id": "tief",
-      "lemma": "tief",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "tief",
-        "tiefe",
-        "tiefen",
-        "tiefer",
-        "tiefes"
-      ],
-      "definition": "groß nicht zu der Sonne."
     },
     {
       "id": "tisch",
@@ -2792,18 +2592,6 @@
       "definition": "an dem Haus: du gehst in das Haus."
     },
     {
-      "id": "um",
-      "lemma": "um",
-      "pos": "prep",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "um"
-      ],
-      "freq_rank": 49,
-      "definition": "an dem Haus und an dem Haus."
-    },
-    {
       "id": "unser",
       "lemma": "unser",
       "pos": "det",
@@ -2819,17 +2607,6 @@
       ],
       "freq_rank": 218,
       "definition": "von uns; wir haben es."
-    },
-    {
-      "id": "unten",
-      "lemma": "unten",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "unten"
-      ],
-      "definition": "nicht da, wo die Sonne ist; da, wo das Haus ist."
     },
     {
       "id": "unter",
@@ -2896,21 +2673,6 @@
         "Wände"
       ],
       "definition": "an dem Haus: groß, und du gehst nicht in sie."
-    },
-    {
-      "id": "warm",
-      "lemma": "warm",
-      "pos": "adj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "warm",
-        "warme",
-        "warmen",
-        "warmer",
-        "warmes"
-      ],
-      "definition": "gut und mit der Sonne auf der Hand."
     },
     {
       "id": "warum",
@@ -2993,109 +2755,6 @@
       "definition": "Haus, Baum, Tier, Mensch, Sonne und Wasser."
     },
     {
-      "id": "wenig",
-      "lemma": "wenig",
-      "pos": "det",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "wenig",
-        "wenige",
-        "wenigen",
-        "weniger",
-        "wenigem"
-      ],
-      "freq_rank": 305,
-      "definition": "klein; nicht groß in der Hand."
-    },
-    {
-      "id": "wenn",
-      "lemma": "wenn",
-      "pos": "conj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "wenn"
-      ],
-      "freq_rank": 41,
-      "definition": "mit dem, was da ist: der Tag ist da und die Sonne ist da."
-    },
-    {
-      "id": "wie",
-      "lemma": "wie",
-      "pos": "conj",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "wie"
-      ],
-      "freq_rank": 30,
-      "definition": "ein Baum und ein Baum; ein Baum ist gut und ein Baum ist gut."
-    },
-    {
-      "id": "wieder",
-      "lemma": "wieder",
-      "pos": "adv",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "wieder"
-      ],
-      "freq_rank": 78,
-      "definition": "es war da, es geht, und es ist da."
-    },
-    {
-      "id": "wissen",
-      "lemma": "wissen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "wissen",
-        "weiß",
-        "weiss",
-        "weißt",
-        "wisst",
-        "wusste",
-        "gewusst"
-      ],
-      "freq_rank": 167,
-      "definition": "du siehst es in dir, und es ist ja, nicht nein."
-    },
-    {
-      "id": "wollen",
-      "lemma": "wollen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "wollen",
-        "will",
-        "willst",
-        "wollt",
-        "wollte",
-        "wollten",
-        "gewollt"
-      ],
-      "freq_rank": 109,
-      "definition": "du machst ja in dir zu etwas."
-    },
-    {
-      "id": "wort",
-      "lemma": "Wort",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Wort",
-        "Wörter",
-        "Worte",
-        "Worten",
-        "Wortes"
-      ],
-      "definition": "das, was ein Mensch zu einem Menschen gibt."
-    },
-    {
       "id": "zahlen",
       "lemma": "zahlen",
       "pos": "verb",
@@ -3112,48 +2771,6 @@
       "definition": "Geld geben."
     },
     {
-      "id": "zeigen",
-      "lemma": "zeigen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "zeigen",
-        "zeige",
-        "zeigst",
-        "zeigt",
-        "zeigte",
-        "gezeigt"
-      ],
-      "freq_rank": 399,
-      "definition": "mit der Hand zu etwas gehen, und du siehst es."
-    },
-    {
-      "id": "zeit",
-      "lemma": "Zeit",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Zeit",
-        "Zeiten"
-      ],
-      "freq_rank": 101,
-      "definition": "Tag und Nacht, und Tag und Nacht."
-    },
-    {
-      "id": "zimmer",
-      "lemma": "Zimmer",
-      "pos": "noun",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "Zimmer",
-        "Zimmern"
-      ],
-      "definition": "in dem Haus: da ist ein Mensch."
-    },
-    {
       "id": "zwischen",
       "lemma": "zwischen",
       "pos": "prep",
@@ -3164,34 +2781,6 @@
       ],
       "freq_rank": 144,
       "definition": "ein Haus und ein Haus, und in dem ist ein Baum."
-    },
-    {
-      "id": "oeffnen",
-      "lemma": "öffnen",
-      "pos": "verb",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "öffnen",
-        "öffne",
-        "öffnest",
-        "öffnet",
-        "öffnete",
-        "geöffnet"
-      ],
-      "definition": "etwas an dem Haus machen, und du gehst in das Haus."
-    },
-    {
-      "id": "ueber",
-      "lemma": "über",
-      "pos": "prep",
-      "layer": 1,
-      "kind": "defined",
-      "forms": [
-        "über"
-      ],
-      "freq_rank": 54,
-      "definition": "auf dem Haus, nicht an dem Haus."
     },
     {
       "id": "ab",
@@ -3206,68 +2795,6 @@
       "definition": "von hier und von jetzt an."
     },
     {
-      "id": "allein",
-      "lemma": "allein",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "allein",
-        "alleine"
-      ],
-      "freq_rank": 391,
-      "definition": "nur ein Mensch, ohne andere Menschen."
-    },
-    {
-      "id": "also",
-      "lemma": "also",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "also"
-      ],
-      "freq_rank": 98,
-      "definition": "weil das so war, ist es jetzt so."
-    },
-    {
-      "id": "anders",
-      "lemma": "anders",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "anders"
-      ],
-      "freq_rank": 401,
-      "definition": "nicht so wie dieses, wie ein anderes."
-    },
-    {
-      "id": "antwort",
-      "lemma": "Antwort",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Antwort",
-        "Antworten"
-      ],
-      "definition": "was du sagst, wenn dich ein Mensch fragt."
-    },
-    {
-      "id": "arbeit",
-      "lemma": "Arbeit",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Arbeit",
-        "Arbeiten"
-      ],
-      "freq_rank": 246,
-      "definition": "Das, was du machst, wenn du es nicht aus Freude machst."
-    },
-    {
       "id": "art",
       "lemma": "Art",
       "pos": "noun",
@@ -3279,73 +2806,6 @@
       ],
       "freq_rank": 289,
       "definition": "wie ein Mensch etwas macht oder wie ein Ding ist."
-    },
-    {
-      "id": "auto",
-      "lemma": "Auto",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Auto",
-        "Autos"
-      ],
-      "freq_rank": 426,
-      "definition": "ein großes Ding, mit dem Menschen schnell fahren."
-    },
-    {
-      "id": "bald",
-      "lemma": "bald",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "bald"
-      ],
-      "freq_rank": 417,
-      "definition": "nach kleiner Zeit, nicht nach langer Zeit."
-    },
-    {
-      "id": "beispiel",
-      "lemma": "Beispiel",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Beispiel",
-        "Beispiele",
-        "Beispielen"
-      ],
-      "freq_rank": 389,
-      "definition": "ein Ding, das dir zeigt, wie etwas ist."
-    },
-    {
-      "id": "besonders",
-      "lemma": "besonders",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "besonders",
-        "besondere"
-      ],
-      "freq_rank": 320,
-      "definition": "mehr als bei anderen Dingen; sehr."
-    },
-    {
-      "id": "bewegen",
-      "lemma": "bewegen",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "bewegen",
-        "bewege",
-        "bewegst",
-        "bewegt",
-        "bewegte"
-      ],
-      "definition": "nicht stehen bleiben; von hier nach da gehen."
     },
     {
       "id": "bild",
@@ -3363,74 +2823,6 @@
       "definition": "etwas, das dir ein Ding oder einen Menschen für die Augen zeigt."
     },
     {
-      "id": "bisschen",
-      "lemma": "bisschen",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "bisschen"
-      ],
-      "freq_rank": 500,
-      "definition": "sehr wenig; ein kleiner Teil."
-    },
-    {
-      "id": "bitte",
-      "lemma": "bitte",
-      "pos": "part",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "bitte"
-      ],
-      "freq_rank": 183,
-      "definition": "du sagst es zu einem Menschen, wenn du etwas willst."
-    },
-    {
-      "id": "blau",
-      "lemma": "blau",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "blau",
-        "blaue",
-        "blauen",
-        "blauer",
-        "blaues"
-      ],
-      "definition": "die Farbe von dem Wasser, wenn es tief ist."
-    },
-    {
-      "id": "blick",
-      "lemma": "Blick",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Blick",
-        "Blicke"
-      ],
-      "definition": "wenn du mit den Augen zu etwas siehst."
-    },
-    {
-      "id": "brauchen",
-      "lemma": "brauchen",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "brauchen",
-        "brauche",
-        "brauchst",
-        "braucht",
-        "brauchte",
-        "gebraucht"
-      ],
-      "freq_rank": 474,
-      "definition": "du kannst nicht ohne das sein; du willst es haben."
-    },
-    {
       "id": "bruder",
       "lemma": "Bruder",
       "pos": "noun",
@@ -3441,78 +2833,6 @@
         "Brüder"
       ],
       "definition": "der Sohn von deiner Mutter und deinem Vater."
-    },
-    {
-      "id": "dabei",
-      "lemma": "dabei",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "dabei"
-      ],
-      "freq_rank": 151,
-      "definition": "mit dem und in der Zeit, wenn es passiert."
-    },
-    {
-      "id": "dafuer",
-      "lemma": "dafür",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "dafür"
-      ],
-      "freq_rank": 191,
-      "definition": "für das da."
-    },
-    {
-      "id": "damit",
-      "lemma": "damit",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "damit"
-      ],
-      "freq_rank": 107,
-      "definition": "mit dem Ding; und für das, was du willst."
-    },
-    {
-      "id": "danach",
-      "lemma": "danach",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "danach"
-      ],
-      "freq_rank": 428,
-      "definition": "nach dem, was passiert ist."
-    },
-    {
-      "id": "danke",
-      "lemma": "danke",
-      "pos": "part",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "danke"
-      ],
-      "freq_rank": 212,
-      "definition": "du sagst es zu einem Menschen, wenn er dir etwas Gutes gibt."
-    },
-    {
-      "id": "daran",
-      "lemma": "daran",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "daran"
-      ],
-      "freq_rank": 382,
-      "definition": "an dem da."
     },
     {
       "id": "darauf",
@@ -3539,18 +2859,6 @@
       "definition": "über dem Ding oder von dem Ding."
     },
     {
-      "id": "dass",
-      "lemma": "dass",
-      "pos": "conj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "dass"
-      ],
-      "freq_rank": 27,
-      "definition": "ein Wort vor dem, was du sagst oder denkst."
-    },
-    {
       "id": "davon",
       "lemma": "davon",
       "pos": "adv",
@@ -3575,34 +2883,6 @@
       "definition": "zu dem noch mehr."
     },
     {
-      "id": "deshalb",
-      "lemma": "deshalb",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "deshalb"
-      ],
-      "freq_rank": 356,
-      "definition": "weil das so ist."
-    },
-    {
-      "id": "deutsch",
-      "lemma": "deutsch",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "deutsch",
-        "deutsche",
-        "deutschen",
-        "deutscher",
-        "deutsches"
-      ],
-      "freq_rank": 197,
-      "definition": "wie die Menschen in einem Land sprechen und leben."
-    },
-    {
       "id": "direkt",
       "lemma": "direkt",
       "pos": "adv",
@@ -3614,18 +2894,6 @@
       ],
       "freq_rank": 393,
       "definition": "von hier zu da, ohne um etwas zu gehen."
-    },
-    {
-      "id": "doch",
-      "lemma": "doch",
-      "pos": "part",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "doch"
-      ],
-      "freq_rank": 71,
-      "definition": "nicht nein, aber ja; gegen das, was ein Mensch sagt."
     },
     {
       "id": "dunkel",
@@ -3643,23 +2911,6 @@
       "definition": "ohne Licht, wie in der Nacht."
     },
     {
-      "id": "duerfen",
-      "lemma": "dürfen",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "dürfen",
-        "darf",
-        "darfst",
-        "dürft",
-        "durfte",
-        "gedurft"
-      ],
-      "freq_rank": 293,
-      "definition": "ein Mensch sagt ja zu dir; du kannst es machen."
-    },
-    {
       "id": "einige",
       "lemma": "einige",
       "pos": "det",
@@ -3675,18 +2926,6 @@
       "definition": "nicht eins, nicht alle, aber mehr als eins."
     },
     {
-      "id": "einmal",
-      "lemma": "einmal",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "einmal"
-      ],
-      "freq_rank": 204,
-      "definition": "nur eins in der Zeit; ein Tag war so."
-    },
-    {
       "id": "ende",
       "lemma": "Ende",
       "pos": "noun",
@@ -3699,18 +2938,6 @@
       ],
       "freq_rank": 198,
       "definition": "der Teil, wo etwas nicht mehr da ist und nicht mehr kommt."
-    },
-    {
-      "id": "endlich",
-      "lemma": "endlich",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "endlich"
-      ],
-      "freq_rank": 440,
-      "definition": "nach langer Zeit passiert es jetzt."
     },
     {
       "id": "erst_adj",
@@ -3729,6 +2956,38 @@
       "definition": "vor allen anderen Dingen."
     },
     {
+      "id": "fahren",
+      "lemma": "fahren",
+      "pos": "verb",
+      "layer": 2,
+      "kind": "defined",
+      "forms": [
+        "fahren",
+        "fahre",
+        "fährst",
+        "fährt",
+        "fuhr",
+        "gefahren"
+      ],
+      "definition": "mit einem Auto schnell von hier zu einem anderen Ort gehen, nicht zu Fuß."
+    },
+    {
+      "id": "fallen",
+      "lemma": "fallen",
+      "pos": "verb",
+      "layer": 2,
+      "kind": "defined",
+      "forms": [
+        "fallen",
+        "falle",
+        "fällst",
+        "fällt",
+        "fiel",
+        "gefallen"
+      ],
+      "definition": "schnell von oben nach unten gehen."
+    },
+    {
       "id": "folgen_verb",
       "lemma": "folgen",
       "pos": "verb",
@@ -3745,31 +3004,6 @@
       "definition": "hinter einem Menschen gehen."
     },
     {
-      "id": "frage",
-      "lemma": "Frage",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Frage",
-        "Fragen"
-      ],
-      "freq_rank": 251,
-      "definition": "die Wörter, wenn ein Mensch etwas fragt."
-    },
-    {
-      "id": "frueher",
-      "lemma": "früher",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "früher",
-        "früh"
-      ],
-      "definition": "in der Zeit vor heute."
-    },
-    {
       "id": "gedanke",
       "lemma": "Gedanke",
       "pos": "noun",
@@ -3780,20 +3014,6 @@
         "Gedanken"
       ],
       "definition": "das, was du in deinem Kopf denkst."
-    },
-    {
-      "id": "gefuehl",
-      "lemma": "Gefühl",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Gefühl",
-        "Gefühle",
-        "Gefühlen",
-        "Gefühls"
-      ],
-      "definition": "Das, was in dir passiert, wenn du etwas siehst. Es kommt einfach. Manchmal ist es gut. Manchmal ist es schlecht."
     },
     {
       "id": "gehoeren",
@@ -3827,58 +3047,6 @@
       "definition": "die Farbe von der Sonne am Tag."
     },
     {
-      "id": "genau",
-      "lemma": "genau",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "genau",
-        "genaue",
-        "genaues"
-      ],
-      "freq_rank": 211,
-      "definition": "ganz richtig, nicht nur ein wenig."
-    },
-    {
-      "id": "gerade",
-      "lemma": "gerade",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "gerade"
-      ],
-      "freq_rank": 155,
-      "definition": "jetzt, in diesem kleinen Teil von der Zeit."
-    },
-    {
-      "id": "gerne",
-      "lemma": "gerne",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "gerne",
-        "gern"
-      ],
-      "freq_rank": 300,
-      "definition": "mit Freude; du willst es."
-    },
-    {
-      "id": "geschlossen",
-      "lemma": "geschlossen",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "geschlossen",
-        "geschlossene",
-        "geschlossenen"
-      ],
-      "definition": "nicht offen; du kannst nicht in das Haus gehen."
-    },
-    {
       "id": "gesicht",
       "lemma": "Gesicht",
       "pos": "noun",
@@ -3903,81 +3071,6 @@
       "definition": "der Tag vor heute."
     },
     {
-      "id": "gesund",
-      "lemma": "gesund",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "gesund",
-        "gesunde",
-        "gesunden",
-        "gesunder"
-      ],
-      "definition": "dem Körper geht es gut; er ist stark."
-    },
-    {
-      "id": "glauben",
-      "lemma": "glauben",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "glauben",
-        "glaube",
-        "glaubst",
-        "glaubt",
-        "glaubte",
-        "geglaubt"
-      ],
-      "freq_rank": 359,
-      "definition": "etwas in dir für richtig halten, auch wenn du es nicht siehst."
-    },
-    {
-      "id": "gleich",
-      "lemma": "gleich",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "gleich",
-        "gleiche",
-        "gleichen",
-        "gleicher",
-        "gleiches"
-      ],
-      "freq_rank": 234,
-      "definition": "so wie das andere Ding."
-    },
-    {
-      "id": "gluecklich",
-      "lemma": "glücklich",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "glücklich",
-        "glückliche",
-        "glücklichen"
-      ],
-      "definition": "viel Freude in dir; es geht dir sehr gut."
-    },
-    {
-      "id": "grund",
-      "lemma": "Grund",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Grund",
-        "Gründe",
-        "Gründen",
-        "Grundes"
-      ],
-      "freq_rank": 378,
-      "definition": "warum etwas passiert."
-    },
-    {
       "id": "gruen",
       "lemma": "grün",
       "pos": "adj",
@@ -3993,51 +3086,6 @@
       "definition": "die Farbe von einem Baum."
     },
     {
-      "id": "hart",
-      "lemma": "hart",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "hart",
-        "harte",
-        "harten",
-        "harter",
-        "hartes"
-      ],
-      "definition": "wie ein Haus oder ein Baum; die Hand geht nicht in es."
-    },
-    {
-      "id": "heissen",
-      "lemma": "heißen",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "heißen",
-        "heisst",
-        "heißt",
-        "heiße",
-        "hieß",
-        "geheißen"
-      ],
-      "freq_rank": 308,
-      "definition": "einen Namen haben; was ist dein Name?"
-    },
-    {
-      "id": "hilfe",
-      "lemma": "Hilfe",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Hilfe",
-        "Hilfen"
-      ],
-      "freq_rank": 490,
-      "definition": "wenn ein Mensch für einen anderen Menschen etwas Gutes macht."
-    },
-    {
       "id": "idee",
       "lemma": "Idee",
       "pos": "noun",
@@ -4048,6 +3096,18 @@
         "Ideen"
       ],
       "definition": "etwas Neues, das du in deinem Kopf denkst."
+    },
+    {
+      "id": "immer",
+      "lemma": "immer",
+      "pos": "adv",
+      "layer": 2,
+      "kind": "defined",
+      "forms": [
+        "immer"
+      ],
+      "freq_rank": 73,
+      "definition": "an dem Tag und in der Nacht; alle Tage da, nicht weg."
     },
     {
       "id": "jahr",
@@ -4081,54 +3141,6 @@
       "definition": "alle Menschen oder alle Dinge, eins nach dem anderen."
     },
     {
-      "id": "lassen",
-      "lemma": "lassen",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "lassen",
-        "lasse",
-        "lässt",
-        "ließ",
-        "liess",
-        "gelassen",
-        "lass"
-      ],
-      "freq_rank": 162,
-      "definition": "du machst nichts gegen etwas, und es passiert."
-    },
-    {
-      "id": "laufen",
-      "lemma": "laufen",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "laufen",
-        "laufe",
-        "läufst",
-        "läuft",
-        "lief",
-        "gelaufen"
-      ],
-      "definition": "sehr schnell gehen."
-    },
-    {
-      "id": "laut_adj",
-      "lemma": "laut",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "laut",
-        "laute",
-        "lauten",
-        "lauter"
-      ],
-      "definition": "man hört es sehr stark."
-    },
-    {
       "id": "leer",
       "lemma": "leer",
       "pos": "adj",
@@ -4142,18 +3154,6 @@
         "leeres"
       ],
       "definition": "nichts ist in dem Ding."
-    },
-    {
-      "id": "leider",
-      "lemma": "leider",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "leider"
-      ],
-      "freq_rank": 367,
-      "definition": "es ist so, und es ist schlecht für dich."
     },
     {
       "id": "letzt",
@@ -4172,56 +3172,6 @@
       "definition": "nach allen anderen; nichts kommt nach ihm."
     },
     {
-      "id": "lieber",
-      "lemma": "lieber",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "lieber"
-      ],
-      "freq_rank": 420,
-      "definition": "du willst das eine mehr als das andere."
-    },
-    {
-      "id": "mal",
-      "lemma": "mal",
-      "pos": "part",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "mal"
-      ],
-      "freq_rank": 65,
-      "definition": "ein Teil in der Zeit, wenn etwas passiert."
-    },
-    {
-      "id": "mehrere",
-      "lemma": "mehrere",
-      "pos": "det",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "mehrere",
-        "mehreren",
-        "mehrerer"
-      ],
-      "freq_rank": 492,
-      "definition": "mehr als eins, aber nicht sehr viele."
-    },
-    {
-      "id": "moment",
-      "lemma": "Moment",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Moment",
-        "Momente"
-      ],
-      "definition": "ein sehr kleiner Teil von der Zeit."
-    },
-    {
       "id": "morgen_adv",
       "lemma": "morgen",
       "pos": "adv",
@@ -4232,83 +3182,6 @@
       ],
       "freq_rank": 333,
       "definition": "der Tag nach heute."
-    },
-    {
-      "id": "musik",
-      "lemma": "Musik",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Musik"
-      ],
-      "freq_rank": 412,
-      "definition": "was man hört und was Freude macht."
-    },
-    {
-      "id": "moegen",
-      "lemma": "mögen",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "mögen",
-        "mag",
-        "magst",
-        "möchte",
-        "möchten",
-        "mochte",
-        "gemocht"
-      ],
-      "freq_rank": 301,
-      "definition": "du findest etwas gut und willst es."
-    },
-    {
-      "id": "moeglich",
-      "lemma": "möglich",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "möglich",
-        "mögliche",
-        "möglichen",
-        "möglicher",
-        "mögliches"
-      ],
-      "freq_rank": 353,
-      "definition": "man kann es machen; es kann passieren."
-    },
-    {
-      "id": "muede",
-      "lemma": "müde",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "müde",
-        "müden"
-      ],
-      "definition": "du willst schlafen, weil du keine Kraft mehr hast."
-    },
-    {
-      "id": "muessen",
-      "lemma": "müssen",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "müssen",
-        "muss",
-        "musst",
-        "müsst",
-        "musste",
-        "mussten",
-        "müsste",
-        "gemusst"
-      ],
-      "freq_rank": 83,
-      "definition": "du kannst nicht nein sagen; du machst es."
     },
     {
       "id": "nun",
@@ -4323,31 +3196,6 @@
       "definition": "jetzt, nach dem, was war."
     },
     {
-      "id": "ob",
-      "lemma": "ob",
-      "pos": "conj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "ob"
-      ],
-      "freq_rank": 139,
-      "definition": "du fragst und weißt noch nicht: ja oder nein?"
-    },
-    {
-      "id": "punkt",
-      "lemma": "Punkt",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Punkt",
-        "Punkte",
-        "Punkten"
-      ],
-      "definition": "ein sehr kleiner Ort."
-    },
-    {
       "id": "raum",
       "lemma": "Raum",
       "pos": "noun",
@@ -4359,22 +3207,6 @@
         "Räumen"
       ],
       "definition": "ein Teil in einem Haus oder ein großer Platz."
-    },
-    {
-      "id": "reden",
-      "lemma": "reden",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "reden",
-        "rede",
-        "redest",
-        "redet",
-        "redete",
-        "geredet"
-      ],
-      "definition": "mit einem Menschen sprechen."
     },
     {
       "id": "richtung",
@@ -4400,19 +3232,6 @@
       ],
       "freq_rank": 495,
       "definition": "ein Ding oder etwas, über das man spricht."
-    },
-    {
-      "id": "schule",
-      "lemma": "Schule",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Schule",
-        "Schulen"
-      ],
-      "freq_rank": 397,
-      "definition": "ein Haus, in dem Kinder lernen."
     },
     {
       "id": "schwarz",
@@ -4456,83 +3275,6 @@
       "definition": "du oder er oder sie, nicht ein anderer Mensch."
     },
     {
-      "id": "setzen",
-      "lemma": "setzen",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "setzen",
-        "setze",
-        "setzt",
-        "setzte",
-        "gesetzt"
-      ],
-      "definition": "etwas auf einen Platz geben, so wie auf einen Stuhl."
-    },
-    {
-      "id": "sicher",
-      "lemma": "sicher",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "sicher",
-        "sichere",
-        "sicheren",
-        "sicherer",
-        "sicheres"
-      ],
-      "freq_rank": 270,
-      "definition": "du weißt es gut, es ist nicht falsch."
-    },
-    {
-      "id": "sofort",
-      "lemma": "sofort",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "sofort"
-      ],
-      "freq_rank": 423,
-      "definition": "jetzt, ohne Zeit."
-    },
-    {
-      "id": "solcher",
-      "lemma": "solcher",
-      "pos": "det",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "solcher",
-        "solche",
-        "solches",
-        "solchen",
-        "solchem"
-      ],
-      "freq_rank": 398,
-      "definition": "ein Ding oder ein Mensch so wie dieser."
-    },
-    {
-      "id": "sollen",
-      "lemma": "sollen",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "sollen",
-        "soll",
-        "sollst",
-        "sollt",
-        "sollte",
-        "sollten",
-        "gesollt"
-      ],
-      "freq_rank": 121,
-      "definition": "ein Mensch sagt zu dir: mach das."
-    },
-    {
       "id": "sondern",
       "lemma": "sondern",
       "pos": "conj",
@@ -4543,67 +3285,6 @@
       ],
       "freq_rank": 157,
       "definition": "nicht das eine, aber das andere."
-    },
-    {
-      "id": "sonst",
-      "lemma": "sonst",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "sonst"
-      ],
-      "freq_rank": 334,
-      "definition": "wenn das nicht ist, dann das andere."
-    },
-    {
-      "id": "sorge",
-      "lemma": "Sorge",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Sorge",
-        "Sorgen"
-      ],
-      "definition": "wenn du viel über etwas Schlechtes denkst."
-    },
-    {
-      "id": "spass",
-      "lemma": "Spaß",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Spaß",
-        "Spass"
-      ],
-      "definition": "viel Freude beim Spielen oder Lachen."
-    },
-    {
-      "id": "sprache",
-      "lemma": "Sprache",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Sprache",
-        "Sprachen"
-      ],
-      "definition": "die Wörter, die Menschen sprechen."
-    },
-    {
-      "id": "spaeter",
-      "lemma": "später",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "später",
-        "spät"
-      ],
-      "freq_rank": 296,
-      "definition": "nicht jetzt, nach dieser Zeit."
     },
     {
       "id": "statt",
@@ -4628,18 +3309,6 @@
         "Stellen"
       ],
       "definition": "ein kleiner Ort oder Platz."
-    },
-    {
-      "id": "stimme",
-      "lemma": "Stimme",
-      "pos": "noun",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "Stimme",
-        "Stimmen"
-      ],
-      "definition": "was du hörst, wenn ein Mensch spricht."
     },
     {
       "id": "strasse",
@@ -4668,6 +3337,22 @@
       "definition": "ein Teil von einem Ding, wie ein Teil von einem Brot."
     },
     {
+      "id": "tragen",
+      "lemma": "tragen",
+      "pos": "verb",
+      "layer": 2,
+      "kind": "defined",
+      "forms": [
+        "tragen",
+        "trage",
+        "trägst",
+        "trägt",
+        "trug",
+        "getragen"
+      ],
+      "definition": "etwas nehmen, halten und mit ihm von hier nach dort gehen."
+    },
+    {
       "id": "treffen",
       "lemma": "treffen",
       "pos": "verb",
@@ -4685,47 +3370,20 @@
       "definition": "zu einem Ort gehen und da einen Menschen sehen."
     },
     {
-      "id": "verstehen",
-      "lemma": "verstehen",
+      "id": "verlieren",
+      "lemma": "verlieren",
       "pos": "verb",
       "layer": 2,
       "kind": "defined",
       "forms": [
-        "verstehen",
-        "verstehe",
-        "verstehst",
-        "versteht",
-        "verstand",
-        "verstanden"
+        "verlieren",
+        "verliere",
+        "verlierst",
+        "verliert",
+        "verlor",
+        "verloren"
       ],
-      "definition": "hören oder lesen und dann in dir wissen."
-    },
-    {
-      "id": "vielleicht",
-      "lemma": "vielleicht",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "vielleicht"
-      ],
-      "freq_rank": 177,
-      "definition": "es kann ja sein, oder es kann nein sein."
-    },
-    {
-      "id": "voll",
-      "lemma": "voll",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "voll",
-        "volle",
-        "vollen",
-        "voller",
-        "volles"
-      ],
-      "definition": "sehr viel ist in dem Ding; nichts mehr geht in es."
+      "definition": "etwas nicht mehr haben, weil es weg ist oder weil ein anderer es bekommt."
     },
     {
       "id": "wach",
@@ -4740,46 +3398,19 @@
       "definition": "nicht schlafen; die Augen sind offen und du hörst."
     },
     {
-      "id": "wegen",
-      "lemma": "wegen",
-      "pos": "prep",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "wegen"
-      ],
-      "freq_rank": 202,
-      "definition": "weil etwas passiert; das macht es."
-    },
-    {
-      "id": "weiss_adj",
-      "lemma": "weiß",
+      "id": "weich",
+      "lemma": "weich",
       "pos": "adj",
       "layer": 2,
       "kind": "defined",
       "forms": [
-        "weiß",
-        "weiße",
-        "weißen",
-        "weißer",
-        "weißes"
+        "weich",
+        "weiche",
+        "weichen",
+        "weicher",
+        "weiches"
       ],
-      "definition": "die Farbe von Licht, wenn es sehr hell ist."
-    },
-    {
-      "id": "weit",
-      "lemma": "weit",
-      "pos": "adj",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "weit",
-        "weite",
-        "weiten",
-        "weiter"
-      ],
-      "freq_rank": 355,
-      "definition": "sehr lang von hier nach dort."
+      "definition": "nicht hart; die Hand geht leicht in es."
     },
     {
       "id": "weiter",
@@ -4814,75 +3445,19 @@
       "definition": "du fragst nach einem Ding oder einem Menschen: das hier oder das da?"
     },
     {
-      "id": "werden",
-      "lemma": "werden",
-      "pos": "verb",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "werden",
-        "werde",
-        "wirst",
-        "wird",
-        "wurde",
-        "wurden",
-        "würde",
-        "würden",
-        "worden",
-        "geworden"
-      ],
-      "freq_rank": 43,
-      "definition": "etwas war nicht so, und jetzt ist es so."
-    },
-    {
-      "id": "wirklich",
-      "lemma": "wirklich",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "wirklich",
-        "wirkliche"
-      ],
-      "freq_rank": 169,
-      "definition": "so wie es ist; nicht nur im Kopf."
-    },
-    {
-      "id": "wohl",
-      "lemma": "wohl",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "wohl"
-      ],
-      "freq_rank": 174,
-      "definition": "so denkt man; ja, es kann so sein."
-    },
-    {
-      "id": "ziel",
-      "lemma": "Ziel",
+      "id": "wort",
+      "lemma": "Wort",
       "pos": "noun",
       "layer": 2,
       "kind": "defined",
       "forms": [
-        "Ziel",
-        "Ziele",
-        "Zielen"
+        "Wort",
+        "Wörter",
+        "Worte",
+        "Worten",
+        "Wortes"
       ],
-      "definition": "der Ort oder das Ding, zu dem du gehen willst."
-    },
-    {
-      "id": "zurueck",
-      "lemma": "zurück",
-      "pos": "adv",
-      "layer": 2,
-      "kind": "defined",
-      "forms": [
-        "zurück"
-      ],
-      "freq_rank": 254,
-      "definition": "wieder zu dem Ort, wo du warst."
+      "definition": "ein kleines Teil von dem, was ein Mensch spricht oder schreibt — wie Haus, Baum oder gut."
     },
     {
       "id": "zusammen",
@@ -4913,31 +3488,20 @@
       "definition": "eins und eins; ein Mensch hat Augen und Hände."
     },
     {
-      "id": "abend",
-      "lemma": "Abend",
-      "pos": "noun",
-      "layer": 3,
+      "id": "oeffnen",
+      "lemma": "öffnen",
+      "pos": "verb",
+      "layer": 2,
       "kind": "defined",
       "forms": [
-        "Abend",
-        "Abende",
-        "Abends"
+        "öffnen",
+        "öffne",
+        "öffnest",
+        "öffnet",
+        "öffnete",
+        "geöffnet"
       ],
-      "freq_rank": 405,
-      "definition": "die Zeit am Ende von dem Tag, wenn die Sonne geht."
-    },
-    {
-      "id": "alter",
-      "lemma": "Alter",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Alter",
-        "Alters"
-      ],
-      "freq_rank": 455,
-      "definition": "wie viele Jahre ein Mensch oder ein Baum schon lebt."
+      "definition": "etwas offen machen, wie eine Tür, ein Fenster oder ein Buch."
     },
     {
       "id": "anfang",
@@ -4951,32 +3515,6 @@
       ],
       "freq_rank": 456,
       "definition": "der erste Teil; vor allem anderen."
-    },
-    {
-      "id": "angst",
-      "lemma": "Angst",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Angst",
-        "Ängste"
-      ],
-      "definition": "ein schlechtes Gefühl, wenn etwas Schlechtes passieren kann."
-    },
-    {
-      "id": "bedeuten",
-      "lemma": "bedeuten",
-      "pos": "verb",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "bedeuten",
-        "bedeute",
-        "bedeutet",
-        "bedeutete"
-      ],
-      "definition": "einen Sinn haben; sagen, was ein Wort oder ein Ding ist."
     },
     {
       "id": "beginnen",
@@ -5010,85 +3548,6 @@
       "definition": "der eine und der andere zusammen; zwei Dinge zusammen."
     },
     {
-      "id": "bekannt",
-      "lemma": "bekannt",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "bekannt",
-        "bekannte",
-        "bekannten",
-        "bekannter"
-      ],
-      "freq_rank": 463,
-      "definition": "viele Menschen wissen von ihm."
-    },
-    {
-      "id": "bestimmt",
-      "lemma": "bestimmt",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "bestimmt",
-        "bestimmte",
-        "bestimmten"
-      ],
-      "freq_rank": 485,
-      "definition": "ganz sicher; dieses hier und nicht ein anderes."
-    },
-    {
-      "id": "bevor",
-      "lemma": "bevor",
-      "pos": "conj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "bevor"
-      ],
-      "definition": "das eine passiert, und später passiert das andere."
-    },
-    {
-      "id": "bis",
-      "lemma": "bis",
-      "pos": "prep",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "bis"
-      ],
-      "freq_rank": 70,
-      "definition": "von hier zu einem Ort oder einer Zeit, wo das Ende ist."
-    },
-    {
-      "id": "dank",
-      "lemma": "Dank",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Dank"
-      ],
-      "freq_rank": 406,
-      "definition": "gute Wörter für Hilfe oder für etwas Gutes."
-    },
-    {
-      "id": "deutlich",
-      "lemma": "deutlich",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "deutlich",
-        "deutliche",
-        "deutlichen",
-        "deutlicher"
-      ],
-      "freq_rank": 429,
-      "definition": "so, dass man es gut sehen oder hören kann."
-    },
-    {
       "id": "drei",
       "lemma": "drei",
       "pos": "num",
@@ -5103,35 +3562,6 @@
       "definition": "zwei und eins."
     },
     {
-      "id": "echt",
-      "lemma": "echt",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "echt",
-        "echte",
-        "echten",
-        "echter",
-        "echtes"
-      ],
-      "freq_rank": 394,
-      "definition": "wirklich so und nicht falsch."
-    },
-    {
-      "id": "eigentlich",
-      "lemma": "eigentlich",
-      "pos": "adv",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "eigentlich",
-        "eigentliche"
-      ],
-      "freq_rank": 242,
-      "definition": "im Grund; so wie es wirklich ist."
-    },
-    {
       "id": "eltern",
       "lemma": "Eltern",
       "pos": "noun",
@@ -5144,147 +3574,6 @@
       "definition": "Mutter und Vater zusammen."
     },
     {
-      "id": "enden",
-      "lemma": "enden",
-      "pos": "verb",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "enden",
-        "ende",
-        "endest",
-        "endet",
-        "endete",
-        "geendet"
-      ],
-      "definition": "nicht mehr weiter gehen; zum letzten Stück kommen."
-    },
-    {
-      "id": "erklaeren",
-      "lemma": "erklären",
-      "pos": "verb",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "erklären",
-        "erkläre",
-        "erklärst",
-        "erklärt",
-        "erklärte"
-      ],
-      "definition": "so sagen oder zeigen, dass ein anderer Mensch es versteht."
-    },
-    {
-      "id": "erzaehlen",
-      "lemma": "erzählen",
-      "pos": "verb",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "erzählen",
-        "erzähle",
-        "erzählst",
-        "erzählt",
-        "erzählte"
-      ],
-      "definition": "etwas, das passiert ist, anderen Menschen sagen."
-    },
-    {
-      "id": "fall",
-      "lemma": "Fall",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Fall",
-        "Fälle",
-        "Fällen",
-        "Falls"
-      ],
-      "freq_rank": 266,
-      "definition": "etwas, das passiert; eine Sache, über die man spricht."
-    },
-    {
-      "id": "fallen",
-      "lemma": "fallen",
-      "pos": "verb",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "fallen",
-        "falle",
-        "fällst",
-        "fällt",
-        "fiel",
-        "gefallen"
-      ],
-      "definition": "schnell von oben nach unten gehen."
-    },
-    {
-      "id": "fast",
-      "lemma": "fast",
-      "pos": "adv",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "fast"
-      ],
-      "freq_rank": 243,
-      "definition": "sehr viel, nur ein wenig nicht."
-    },
-    {
-      "id": "fehler",
-      "lemma": "Fehler",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Fehler",
-        "Fehlern"
-      ],
-      "definition": "etwas, das falsch gemacht wird."
-    },
-    {
-      "id": "fertig",
-      "lemma": "fertig",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "fertig",
-        "fertige",
-        "fertigen"
-      ],
-      "definition": "du hast es gemacht, jetzt musst du nichts mehr machen."
-    },
-    {
-      "id": "fest",
-      "lemma": "fest",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "fest",
-        "feste",
-        "festen",
-        "fester",
-        "festes"
-      ],
-      "definition": "stark, man kann es nicht mit der Hand bewegen."
-    },
-    {
-      "id": "form",
-      "lemma": "Form",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Form",
-        "Formen"
-      ],
-      "definition": "wie ein Ding für das Auge ist: groß, klein, lang oder gleich."
-    },
-    {
       "id": "gegenueber",
       "lemma": "gegenüber",
       "pos": "prep",
@@ -5295,31 +3584,6 @@
       ],
       "freq_rank": 457,
       "definition": "auf der anderen Seite von dem Weg oder dem Tisch, mit dem Gesicht zu dir."
-    },
-    {
-      "id": "genug",
-      "lemma": "genug",
-      "pos": "adv",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "genug"
-      ],
-      "freq_rank": 390,
-      "definition": "so viel, wie man braucht; nicht mehr."
-    },
-    {
-      "id": "glueck",
-      "lemma": "Glück",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Glück",
-        "Glücks"
-      ],
-      "freq_rank": 488,
-      "definition": "ein sehr gutes Gefühl, wenn etwas Schönes passiert."
     },
     {
       "id": "gruppe",
@@ -5335,101 +3599,19 @@
       "definition": "einige Menschen oder Dinge zusammen."
     },
     {
-      "id": "kaum",
-      "lemma": "kaum",
-      "pos": "adv",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "kaum"
-      ],
-      "freq_rank": 379,
-      "definition": "nur sehr wenig."
-    },
-    {
-      "id": "kennen",
-      "lemma": "kennen",
-      "pos": "verb",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "kennen",
-        "kenne",
-        "kennst",
-        "kennt",
-        "kannte",
-        "gekannt"
-      ],
-      "definition": "schon gesehen haben und wissen, wer oder was es ist."
-    },
-    {
-      "id": "klar",
-      "lemma": "klar",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "klar",
-        "klare",
-        "klaren",
-        "klarer",
-        "klares"
-      ],
-      "freq_rank": 257,
-      "definition": "wie Wasser, durch das man alles sieht; leicht zu verstehen."
-    },
-    {
-      "id": "kosten_verb",
-      "lemma": "kosten",
-      "pos": "verb",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "kosten",
-        "kostet",
-        "kostete",
-        "gekostet"
-      ],
-      "definition": "so viel Geld muss man dafür geben."
-    },
-    {
-      "id": "krank",
-      "lemma": "krank",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "krank",
-        "kranke",
-        "kranken",
-        "kranker"
-      ],
-      "definition": "dem Körper geht es schlecht; er ist nicht gesund."
-    },
-    {
-      "id": "leise",
-      "lemma": "leise",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "leise",
-        "leisen",
-        "leiser"
-      ],
-      "definition": "nicht laut; man hört es nicht stark."
-    },
-    {
-      "id": "liebe",
-      "lemma": "Liebe",
+      "id": "land",
+      "lemma": "Land",
       "pos": "noun",
       "layer": 3,
       "kind": "defined",
       "forms": [
-        "Liebe"
+        "Land",
+        "Länder",
+        "Ländern",
+        "Landes"
       ],
-      "freq_rank": 309,
-      "definition": "ein großes gutes Gefühl, wenn ein Mensch einen Menschen liebt."
+      "freq_rank": 313,
+      "definition": "ein großer Raum auf der Welt, wie Deutschland, mit Städten, Menschen, Bäumen und Wasser."
     },
     {
       "id": "manche",
@@ -5446,94 +3628,6 @@
       "definition": "einige Menschen oder einige Dinge, nicht alle."
     },
     {
-      "id": "meinung",
-      "lemma": "Meinung",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Meinung",
-        "Meinungen"
-      ],
-      "definition": "was ein Mensch über etwas denkt und glaubt."
-    },
-    {
-      "id": "meist",
-      "lemma": "meist",
-      "pos": "det",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "meist",
-        "meiste",
-        "meisten"
-      ],
-      "freq_rank": 479,
-      "definition": "sehr viele von allen, mehr als die anderen."
-    },
-    {
-      "id": "minute",
-      "lemma": "Minute",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Minute",
-        "Minuten"
-      ],
-      "freq_rank": 360,
-      "definition": "ein sehr kleiner Teil von dem Tag."
-    },
-    {
-      "id": "morgen_noun",
-      "lemma": "Morgen",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Morgen"
-      ],
-      "freq_rank": 333,
-      "definition": "die erste Zeit am Tag, wenn die Sonne kommt."
-    },
-    {
-      "id": "maedchen",
-      "lemma": "Mädchen",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Mädchen",
-        "Mädchens"
-      ],
-      "definition": "ein junges Kind, das eine Frau wird."
-    },
-    {
-      "id": "nachdem",
-      "lemma": "nachdem",
-      "pos": "conj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "nachdem"
-      ],
-      "freq_rank": 421,
-      "definition": "ein Ding passiert, und danach passiert das andere."
-    },
-    {
-      "id": "natuerlich",
-      "lemma": "natürlich",
-      "pos": "adv",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "natürlich",
-        "natürliche"
-      ],
-      "freq_rank": 222,
-      "definition": "so wie es immer ist, nicht anders."
-    },
-    {
       "id": "neben",
       "lemma": "neben",
       "pos": "prep",
@@ -5546,56 +3640,16 @@
       "definition": "hier an der Seite, links oder rechts von dir."
     },
     {
-      "id": "nutzen",
-      "lemma": "nutzen",
-      "pos": "verb",
+      "id": "nur",
+      "lemma": "nur",
+      "pos": "adv",
       "layer": 3,
       "kind": "defined",
       "forms": [
-        "nutzen",
-        "nutze",
-        "nutzt",
-        "nutzte",
-        "genutzt"
+        "nur"
       ],
-      "definition": "etwas nehmen und damit etwas machen, weil es hilft."
-    },
-    {
-      "id": "naechst",
-      "lemma": "nächste",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "nächste",
-        "nächsten",
-        "nächster",
-        "nächstes"
-      ],
-      "freq_rank": 436,
-      "definition": "das, was nach diesem kommt; nicht weit."
-    },
-    {
-      "id": "naehe",
-      "lemma": "Nähe",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Nähe"
-      ],
-      "definition": "ein Ort, der nicht weit von hier ist."
-    },
-    {
-      "id": "obwohl",
-      "lemma": "obwohl",
-      "pos": "conj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "obwohl"
-      ],
-      "definition": "das eine ist so, und doch passiert das andere."
+      "freq_rank": 40,
+      "definition": "nicht mehr als das eine: kein anderes Ding, keine andere Person und nichts dazu."
     },
     {
       "id": "paar",
@@ -5611,188 +3665,71 @@
       "definition": "zwei Dinge oder zwei Menschen zusammen."
     },
     {
-      "id": "preis",
-      "lemma": "Preis",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Preis",
-        "Preise"
-      ],
-      "definition": "wie viel Geld man für etwas geben muss."
-    },
-    {
-      "id": "problem",
-      "lemma": "Problem",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Problem",
-        "Probleme",
-        "Problemen",
-        "Problems"
-      ],
-      "freq_rank": 381,
-      "definition": "etwas Schweres, für das man Hilfe braucht."
-    },
-    {
-      "id": "recht_noun",
-      "lemma": "Recht",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Recht",
-        "Rechte",
-        "Rechten"
-      ],
-      "freq_rank": 227,
-      "definition": "was ein Mensch machen darf, weil es gut und richtig ist."
-    },
-    {
-      "id": "regel",
-      "lemma": "Regel",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Regel",
-        "Regeln"
-      ],
-      "definition": "etwas, das sagt, was man machen darf und was nicht."
-    },
-    {
-      "id": "rot",
-      "lemma": "rot",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "rot",
-        "rote",
-        "roten",
-        "roter",
-        "rotes"
-      ],
-      "definition": "eine warme, starke Farbe, nicht blau und nicht grün."
-    },
-    {
-      "id": "ruhig",
-      "lemma": "ruhig",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "ruhig",
-        "ruhige",
-        "ruhigen"
-      ],
-      "definition": "mit Ruhe; nicht laut und nicht schnell."
-    },
-    {
-      "id": "spiel",
-      "lemma": "Spiel",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Spiel",
-        "Spiele",
-        "Spielen",
-        "Spiels"
-      ],
-      "freq_rank": 303,
-      "definition": "was Kinder oder Menschen zur Freude zusammen machen."
-    },
-    {
-      "id": "stellen",
-      "lemma": "stellen",
+      "id": "sagen",
+      "lemma": "sagen",
       "pos": "verb",
       "layer": 3,
       "kind": "defined",
       "forms": [
-        "stellen",
-        "stelle",
-        "stellst",
-        "stellt",
-        "stellte",
-        "gestellt"
+        "sagen",
+        "sage",
+        "sagst",
+        "sagt",
+        "sagte",
+        "sagten",
+        "gesagt",
+        "sag"
       ],
-      "freq_rank": 370,
-      "definition": "etwas nehmen und so machen, dass es steht."
+      "freq_rank": 193,
+      "definition": "mit dem Mund ein Wort oder viele Wörter zu jemandem sprechen."
     },
     {
-      "id": "tragen",
-      "lemma": "tragen",
-      "pos": "verb",
+      "id": "sehr",
+      "lemma": "sehr",
+      "pos": "adv",
       "layer": 3,
       "kind": "defined",
       "forms": [
-        "tragen",
-        "trage",
-        "trägst",
-        "trägt",
-        "trug",
-        "getragen"
+        "sehr"
       ],
-      "definition": "etwas nehmen, halten und mit ihm von hier nach dort gehen."
+      "freq_rank": 81,
+      "definition": "viel mehr als wenig oder etwas: vor einem Wort (wie gut, groß oder schnell) zeigt es noch viel mehr davon."
     },
     {
-      "id": "traurig",
-      "lemma": "traurig",
-      "pos": "adj",
+      "id": "sich",
+      "lemma": "sich",
+      "pos": "pron",
       "layer": 3,
       "kind": "defined",
       "forms": [
-        "traurig",
-        "traurige",
-        "traurigen"
+        "sich"
       ],
-      "definition": "nicht glücklich; du willst weinen."
+      "freq_rank": 20,
+      "definition": "ein kleines Wort für er, sie oder es: eine Person macht etwas selbst für diese eine Person — nicht für einen anderen Menschen."
     },
     {
-      "id": "uhr",
-      "lemma": "Uhr",
+      "id": "so",
+      "lemma": "so",
+      "pos": "adv",
+      "layer": 3,
+      "kind": "defined",
+      "forms": [
+        "so"
+      ],
+      "freq_rank": 28,
+      "definition": "auf diese Art, wie ich es dir jetzt mit der Hand zeige oder spreche."
+    },
+    {
+      "id": "tod",
+      "lemma": "Tod",
       "pos": "noun",
       "layer": 3,
       "kind": "defined",
       "forms": [
-        "Uhr",
-        "Uhren"
+        "Tod",
+        "Todes"
       ],
-      "freq_rank": 200,
-      "definition": "ein Ding, das dir zeigt, wie viel Zeit am Tag ist."
-    },
-    {
-      "id": "verschieden",
-      "lemma": "verschieden",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "verschieden",
-        "verschiedene",
-        "verschiedenen",
-        "verschiedener"
-      ],
-      "definition": "nicht gleich; das eine ist anders als das andere."
-    },
-    {
-      "id": "versuchen",
-      "lemma": "versuchen",
-      "pos": "verb",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "versuchen",
-        "versuche",
-        "versuchst",
-        "versucht",
-        "versuchte"
-      ],
-      "definition": "etwas machen wollen und sehen, ob es geht."
+      "definition": "das Ende von dem Leben; ein Mensch oder Tier lebt nicht mehr."
     },
     {
       "id": "vier",
@@ -5808,66 +3745,6 @@
       "definition": "zwei und zwei."
     },
     {
-      "id": "wachsen",
-      "lemma": "wachsen",
-      "pos": "verb",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "wachsen",
-        "wachse",
-        "wächst",
-        "wuchs",
-        "gewachsen"
-      ],
-      "definition": "von klein zu groß werden."
-    },
-    {
-      "id": "wahr",
-      "lemma": "wahr",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "wahr",
-        "wahre",
-        "wahren",
-        "wahres"
-      ],
-      "definition": "wirklich so, nicht falsch."
-    },
-    {
-      "id": "weich",
-      "lemma": "weich",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "weich",
-        "weiche",
-        "weichen",
-        "weicher",
-        "weiches"
-      ],
-      "definition": "nicht hart; die Hand geht leicht in es."
-    },
-    {
-      "id": "wichtig",
-      "lemma": "wichtig",
-      "pos": "adj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "wichtig",
-        "wichtige",
-        "wichtigen",
-        "wichtiger",
-        "wichtiges"
-      ],
-      "freq_rank": 447,
-      "definition": "sehr groß für dich; du brauchst es."
-    },
-    {
       "id": "woche",
       "lemma": "Woche",
       "pos": "noun",
@@ -5879,30 +3756,6 @@
       ],
       "freq_rank": 373,
       "definition": "einige Tage zusammen, mehr als zwei Tage und weniger als ein Jahr."
-    },
-    {
-      "id": "wohnung",
-      "lemma": "Wohnung",
-      "pos": "noun",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "Wohnung",
-        "Wohnungen"
-      ],
-      "definition": "mehrere Zimmer in einem Haus, wo eine Familie lebt."
-    },
-    {
-      "id": "waehrend",
-      "lemma": "während",
-      "pos": "conj",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "während"
-      ],
-      "freq_rank": 195,
-      "definition": "in der gleichen Zeit, in der etwas anderes passiert."
     },
     {
       "id": "zahl",
@@ -5917,59 +3770,29 @@
       "definition": "eins, zwei und mehr; ein Wort für wie viel."
     },
     {
-      "id": "zehn",
-      "lemma": "zehn",
-      "pos": "num",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "zehn",
-        "zehnte"
-      ],
-      "definition": "so viel wie an zwei Händen zusammen."
-    },
-    {
-      "id": "ziehen",
-      "lemma": "ziehen",
-      "pos": "verb",
-      "layer": 3,
-      "kind": "defined",
-      "forms": [
-        "ziehen",
-        "ziehe",
-        "ziehst",
-        "zieht",
-        "zog",
-        "gezogen"
-      ],
-      "definition": "etwas mit der Hand zu dir bewegen."
-    },
-    {
-      "id": "zukunft",
-      "lemma": "Zukunft",
+      "id": "zeit",
+      "lemma": "Zeit",
       "pos": "noun",
       "layer": 3,
       "kind": "defined",
       "forms": [
-        "Zukunft"
+        "Zeit",
+        "Zeiten"
       ],
-      "definition": "die Zeit nach heute und nach morgen."
+      "freq_rank": 101,
+      "definition": "was die Uhr zeigt und was immer geht: Tag und Nacht, heute, gestern und morgen."
     },
     {
-      "id": "aendern",
-      "lemma": "ändern",
-      "pos": "verb",
+      "id": "zimmer",
+      "lemma": "Zimmer",
+      "pos": "noun",
       "layer": 3,
       "kind": "defined",
       "forms": [
-        "ändern",
-        "ändere",
-        "änderst",
-        "ändert",
-        "änderte",
-        "geändert"
+        "Zimmer",
+        "Zimmern"
       ],
-      "definition": "etwas anders machen, dass es nicht gleich bleibt."
+      "definition": "ein Teil in einem Haus mit Wand an jeder Seite, einer Tür und oft einem Fenster, einem Tisch oder einem Bett."
     },
     {
       "id": "ueberall",
@@ -5983,32 +3806,178 @@
       "definition": "an jedem Ort: hier, da und dort."
     },
     {
-      "id": "erst",
-      "lemma": "erst",
+      "id": "allein",
+      "lemma": "allein",
       "pos": "adv",
       "layer": 4,
       "kind": "defined",
       "forms": [
-        "erst"
+        "allein",
+        "alleine"
       ],
-      "freq_rank": 159,
-      "definition": "nicht vor jetzt; hier und jetzt am Anfang."
+      "freq_rank": 391,
+      "definition": "nur ein Mensch, ohne andere Menschen."
     },
     {
-      "id": "fehlen",
-      "lemma": "fehlen",
-      "pos": "verb",
+      "id": "anders",
+      "lemma": "anders",
+      "pos": "adv",
       "layer": 4,
       "kind": "defined",
       "forms": [
-        "fehlen",
-        "fehle",
-        "fehlst",
-        "fehlt",
-        "fehlte",
-        "gefehlt"
+        "anders"
       ],
-      "definition": "nicht da sein, obwohl man es braucht."
+      "freq_rank": 401,
+      "definition": "nicht so wie dieses, wie ein anderes."
+    },
+    {
+      "id": "auch",
+      "lemma": "auch",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "auch"
+      ],
+      "freq_rank": 21,
+      "definition": "nicht nur das eine, sondern das andere noch dazu: du hast Brot, und ich habe Brot."
+    },
+    {
+      "id": "bald",
+      "lemma": "bald",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "bald"
+      ],
+      "freq_rank": 417,
+      "definition": "nach kleiner Zeit, nicht nach langer Zeit."
+    },
+    {
+      "id": "besonders",
+      "lemma": "besonders",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "besonders",
+        "besondere"
+      ],
+      "freq_rank": 320,
+      "definition": "mehr als bei anderen Dingen; sehr."
+    },
+    {
+      "id": "bis",
+      "lemma": "bis",
+      "pos": "prep",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "bis"
+      ],
+      "freq_rank": 70,
+      "definition": "von hier zu einem Ort oder einer Zeit, wo das Ende ist."
+    },
+    {
+      "id": "boden",
+      "lemma": "Boden",
+      "pos": "noun",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "Boden",
+        "Böden"
+      ],
+      "definition": "unten in einem Zimmer oder unter den Bäumen: darauf gehst und stehst du."
+    },
+    {
+      "id": "dass",
+      "lemma": "dass",
+      "pos": "conj",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "dass"
+      ],
+      "freq_rank": 27,
+      "definition": "ein Wort vor dem, was du sagst oder denkst."
+    },
+    {
+      "id": "deshalb",
+      "lemma": "deshalb",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "deshalb"
+      ],
+      "freq_rank": 356,
+      "definition": "weil das so ist."
+    },
+    {
+      "id": "doch",
+      "lemma": "doch",
+      "pos": "part",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "doch"
+      ],
+      "freq_rank": 71,
+      "definition": "nicht nein, aber ja; gegen das, was ein Mensch sagt."
+    },
+    {
+      "id": "einfach",
+      "lemma": "einfach",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "einfach",
+        "einfache",
+        "einfachen",
+        "einfacher",
+        "einfaches"
+      ],
+      "freq_rank": 110,
+      "definition": "nicht schwer; ohne viele Teile und so leicht zu machen, wie ein kleines Kind es gut macht."
+    },
+    {
+      "id": "einmal",
+      "lemma": "einmal",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "einmal"
+      ],
+      "freq_rank": 204,
+      "definition": "nur eins in der Zeit; ein Tag war so."
+    },
+    {
+      "id": "fast",
+      "lemma": "fast",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "fast"
+      ],
+      "freq_rank": 243,
+      "definition": "sehr viel, nur ein wenig nicht."
+    },
+    {
+      "id": "frueher",
+      "lemma": "früher",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "früher",
+        "früh"
+      ],
+      "definition": "in der Zeit vor heute."
     },
     {
       "id": "fuenf",
@@ -6024,94 +3993,589 @@
       "definition": "vier und eins."
     },
     {
-      "id": "geschichte",
-      "lemma": "Geschichte",
-      "pos": "noun",
+      "id": "gerade",
+      "lemma": "gerade",
+      "pos": "adv",
       "layer": 4,
       "kind": "defined",
       "forms": [
-        "Geschichte",
-        "Geschichten"
+        "gerade"
       ],
-      "freq_rank": 321,
-      "definition": "was früher wirklich passiert ist, oder was ein Mensch für andere erzählt."
+      "freq_rank": 155,
+      "definition": "jetzt, in diesem kleinen Teil von der Zeit."
     },
     {
-      "id": "gewinnen",
-      "lemma": "gewinnen",
-      "pos": "verb",
-      "layer": 4,
-      "kind": "defined",
-      "forms": [
-        "gewinnen",
-        "gewinne",
-        "gewinnst",
-        "gewinnt",
-        "gewann",
-        "gewonnen"
-      ],
-      "definition": "in einem Spiel der Beste sein und etwas bekommen."
-    },
-    {
-      "id": "hoffen",
-      "lemma": "hoffen",
-      "pos": "verb",
-      "layer": 4,
-      "kind": "defined",
-      "forms": [
-        "hoffen",
-        "hoffe",
-        "hoffst",
-        "hofft",
-        "hoffte",
-        "gehofft"
-      ],
-      "definition": "etwas Gutes für die Zukunft wollen und glauben, dass es passiert."
-    },
-    {
-      "id": "kreis",
-      "lemma": "Kreis",
-      "pos": "noun",
-      "layer": 4,
-      "kind": "defined",
-      "forms": [
-        "Kreis",
-        "Kreise"
-      ],
-      "definition": "eine Form wie die Sonne, ohne Ende."
-    },
-    {
-      "id": "mitte",
-      "lemma": "Mitte",
-      "pos": "noun",
-      "layer": 4,
-      "kind": "defined",
-      "forms": [
-        "Mitte"
-      ],
-      "definition": "der Ort genau zwischen links und rechts oder zwischen zwei Dingen."
-    },
-    {
-      "id": "rund",
-      "lemma": "rund",
+      "id": "gleich",
+      "lemma": "gleich",
       "pos": "adj",
       "layer": 4,
       "kind": "defined",
       "forms": [
-        "rund",
-        "runde",
-        "runden",
-        "runder",
-        "rundes"
+        "gleich",
+        "gleiche",
+        "gleichen",
+        "gleicher",
+        "gleiches"
       ],
-      "freq_rank": 460,
-      "definition": "wie die Sonne; eine Form ohne Ende."
+      "freq_rank": 234,
+      "definition": "so wie das andere Ding."
+    },
+    {
+      "id": "kaum",
+      "lemma": "kaum",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "kaum"
+      ],
+      "freq_rank": 379,
+      "definition": "nur sehr wenig."
+    },
+    {
+      "id": "kraft",
+      "lemma": "Kraft",
+      "pos": "noun",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "Kraft",
+        "Kräfte"
+      ],
+      "definition": "das im Körper und in den Händen: ein Mensch nimmt oder hält so etwas Schweres leicht."
+    },
+    {
+      "id": "laufen",
+      "lemma": "laufen",
+      "pos": "verb",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "laufen",
+        "laufe",
+        "läufst",
+        "läuft",
+        "lief",
+        "gelaufen"
+      ],
+      "definition": "sehr schnell gehen."
+    },
+    {
+      "id": "leider",
+      "lemma": "leider",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "leider"
+      ],
+      "freq_rank": 367,
+      "definition": "es ist so, und es ist schlecht für dich."
+    },
+    {
+      "id": "mehrere",
+      "lemma": "mehrere",
+      "pos": "det",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "mehrere",
+        "mehreren",
+        "mehrerer"
+      ],
+      "freq_rank": 492,
+      "definition": "mehr als eins, aber nicht sehr viele."
+    },
+    {
+      "id": "meist",
+      "lemma": "meist",
+      "pos": "det",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "meist",
+        "meiste",
+        "meisten"
+      ],
+      "freq_rank": 479,
+      "definition": "sehr viele von allen, mehr als die anderen."
+    },
+    {
+      "id": "minute",
+      "lemma": "Minute",
+      "pos": "noun",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "Minute",
+        "Minuten"
+      ],
+      "freq_rank": 360,
+      "definition": "ein sehr kleiner Teil von dem Tag."
+    },
+    {
+      "id": "moment",
+      "lemma": "Moment",
+      "pos": "noun",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "Moment",
+        "Momente"
+      ],
+      "definition": "ein sehr kleiner Teil von der Zeit."
+    },
+    {
+      "id": "name",
+      "lemma": "Name",
+      "pos": "noun",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "Name",
+        "Namen",
+        "Namens"
+      ],
+      "freq_rank": 380,
+      "definition": "ein Wort für einen Menschen, ein Tier oder ein Land (wie Deutschland); jeder Mensch hat es."
+    },
+    {
+      "id": "passieren",
+      "lemma": "passieren",
+      "pos": "verb",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "passieren",
+        "passiert",
+        "passierte"
+      ],
+      "definition": "etwas Neues kommt in der Zeit und ist dann da: man sieht es und fragt, was da ist."
+    },
+    {
+      "id": "punkt",
+      "lemma": "Punkt",
+      "pos": "noun",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "Punkt",
+        "Punkte",
+        "Punkten"
+      ],
+      "definition": "ein sehr kleiner Ort."
+    },
+    {
+      "id": "setzen",
+      "lemma": "setzen",
+      "pos": "verb",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "setzen",
+        "setze",
+        "setzt",
+        "setzte",
+        "gesetzt"
+      ],
+      "definition": "etwas auf einen Platz geben, so wie auf einen Stuhl."
+    },
+    {
+      "id": "sofort",
+      "lemma": "sofort",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "sofort"
+      ],
+      "freq_rank": 423,
+      "definition": "jetzt, ohne Zeit."
+    },
+    {
+      "id": "solcher",
+      "lemma": "solcher",
+      "pos": "det",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "solcher",
+        "solche",
+        "solches",
+        "solchen",
+        "solchem"
+      ],
+      "freq_rank": 398,
+      "definition": "ein Ding oder ein Mensch so wie dieser."
+    },
+    {
+      "id": "sprache",
+      "lemma": "Sprache",
+      "pos": "noun",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "Sprache",
+        "Sprachen"
+      ],
+      "definition": "wie die Menschen in einem Land sprechen und schreiben, wie in Deutschland."
+    },
+    {
+      "id": "spaeter",
+      "lemma": "später",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "später",
+        "spät"
+      ],
+      "freq_rank": 296,
+      "definition": "nicht jetzt, nach dieser Zeit."
+    },
+    {
+      "id": "voll",
+      "lemma": "voll",
+      "pos": "adj",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "voll",
+        "volle",
+        "vollen",
+        "voller",
+        "volles"
+      ],
+      "definition": "sehr viel ist in dem Ding; nichts mehr geht in es."
+    },
+    {
+      "id": "weit",
+      "lemma": "weit",
+      "pos": "adj",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "weit",
+        "weite",
+        "weiten",
+        "weiter"
+      ],
+      "freq_rank": 355,
+      "definition": "sehr lang von hier nach dort."
+    },
+    {
+      "id": "werden",
+      "lemma": "werden",
+      "pos": "verb",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "werden",
+        "werde",
+        "wirst",
+        "wird",
+        "wurde",
+        "wurden",
+        "würde",
+        "würden",
+        "worden",
+        "geworden"
+      ],
+      "freq_rank": 43,
+      "definition": "etwas war nicht so, und jetzt ist es so."
+    },
+    {
+      "id": "wirklich",
+      "lemma": "wirklich",
+      "pos": "adv",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "wirklich",
+        "wirkliche"
+      ],
+      "freq_rank": 169,
+      "definition": "so wie es ist; nicht nur im Kopf."
+    },
+    {
+      "id": "zehn",
+      "lemma": "zehn",
+      "pos": "num",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "zehn",
+        "zehnte"
+      ],
+      "definition": "so viel wie an zwei Händen zusammen."
+    },
+    {
+      "id": "zukunft",
+      "lemma": "Zukunft",
+      "pos": "noun",
+      "layer": 4,
+      "kind": "defined",
+      "forms": [
+        "Zukunft"
+      ],
+      "definition": "die Zeit nach heute und nach morgen."
+    },
+    {
+      "id": "bevor",
+      "lemma": "bevor",
+      "pos": "conj",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "bevor"
+      ],
+      "definition": "das eine passiert, und später passiert das andere."
+    },
+    {
+      "id": "danach",
+      "lemma": "danach",
+      "pos": "adv",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "danach"
+      ],
+      "freq_rank": 428,
+      "definition": "nach dem, was passiert ist."
+    },
+    {
+      "id": "deutsch",
+      "lemma": "deutsch",
+      "pos": "adj",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "deutsch",
+        "deutsche",
+        "deutschen",
+        "deutscher",
+        "deutsches"
+      ],
+      "freq_rank": 197,
+      "definition": "aus Deutschland; wie das Land, die Menschen und die Sprache in Deutschland."
+    },
+    {
+      "id": "enden",
+      "lemma": "enden",
+      "pos": "verb",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "enden",
+        "ende",
+        "endest",
+        "endet",
+        "endete",
+        "geendet"
+      ],
+      "definition": "nicht mehr weiter gehen; zum letzten Stück kommen."
+    },
+    {
+      "id": "endlich",
+      "lemma": "endlich",
+      "pos": "adv",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "endlich"
+      ],
+      "freq_rank": 440,
+      "definition": "nach langer Zeit passiert es jetzt."
+    },
+    {
+      "id": "erzaehlen",
+      "lemma": "erzählen",
+      "pos": "verb",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "erzählen",
+        "erzähle",
+        "erzählst",
+        "erzählt",
+        "erzählte"
+      ],
+      "definition": "etwas, das passiert ist, anderen Menschen sagen."
+    },
+    {
+      "id": "fall",
+      "lemma": "Fall",
+      "pos": "noun",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "Fall",
+        "Fälle",
+        "Fällen",
+        "Falls"
+      ],
+      "freq_rank": 266,
+      "definition": "etwas, das passiert; eine Sache, über die man spricht."
+    },
+    {
+      "id": "form",
+      "lemma": "Form",
+      "pos": "noun",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "Form",
+        "Formen"
+      ],
+      "definition": "wie ein Ding für das Auge ist: groß, klein, lang oder gleich."
+    },
+    {
+      "id": "ganz",
+      "lemma": "ganz",
+      "pos": "adv",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "ganz",
+        "ganze",
+        "ganzen",
+        "ganzer",
+        "ganzes"
+      ],
+      "freq_rank": 103,
+      "definition": "mit allen Teilen zusammen, nicht nur ein Stück oder ein wenig; vor einem Wort auch wie sehr."
+    },
+    {
+      "id": "grund",
+      "lemma": "Grund",
+      "pos": "noun",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "Grund",
+        "Gründe",
+        "Gründen",
+        "Grundes"
+      ],
+      "freq_rank": 378,
+      "definition": "warum etwas passiert."
+    },
+    {
+      "id": "heissen",
+      "lemma": "heißen",
+      "pos": "verb",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "heißen",
+        "heisst",
+        "heißt",
+        "heiße",
+        "hieß",
+        "geheißen"
+      ],
+      "freq_rank": 308,
+      "definition": "einen Namen haben; was ist dein Name?"
+    },
+    {
+      "id": "lassen",
+      "lemma": "lassen",
+      "pos": "verb",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "lassen",
+        "lasse",
+        "lässt",
+        "ließ",
+        "liess",
+        "gelassen",
+        "lass"
+      ],
+      "freq_rank": 162,
+      "definition": "du machst nichts gegen etwas, und es passiert."
+    },
+    {
+      "id": "maedchen",
+      "lemma": "Mädchen",
+      "pos": "noun",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "Mädchen",
+        "Mädchens"
+      ],
+      "definition": "ein junges Kind, das eine Frau wird."
+    },
+    {
+      "id": "nie",
+      "lemma": "nie",
+      "pos": "adv",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "nie"
+      ],
+      "freq_rank": 199,
+      "definition": "zu keiner Zeit, an keinem Tag und in keiner Nacht: nicht einmal."
+    },
+    {
+      "id": "naechst",
+      "lemma": "nächste",
+      "pos": "adj",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "nächste",
+        "nächsten",
+        "nächster",
+        "nächstes"
+      ],
+      "freq_rank": 436,
+      "definition": "das, was nach diesem kommt; nicht weit."
+    },
+    {
+      "id": "naehe",
+      "lemma": "Nähe",
+      "pos": "noun",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "Nähe"
+      ],
+      "definition": "ein Ort, der nicht weit von hier ist."
+    },
+    {
+      "id": "obwohl",
+      "lemma": "obwohl",
+      "pos": "conj",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "obwohl"
+      ],
+      "definition": "das eine ist so, und doch passiert das andere."
+    },
+    {
+      "id": "schliessen",
+      "lemma": "schließen",
+      "pos": "verb",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "schließen",
+        "schließe",
+        "schließt",
+        "schloss",
+        "geschlossen"
+      ],
+      "definition": "eine Tür, ein Fenster oder ein Buch zu machen, so dass es nicht mehr offen ist."
     },
     {
       "id": "seit",
       "lemma": "seit",
       "pos": "prep",
-      "layer": 4,
+      "layer": 5,
       "kind": "defined",
       "forms": [
         "seit"
@@ -6120,10 +4584,43 @@
       "definition": "von einer Zeit früher bis jetzt."
     },
     {
+      "id": "stark",
+      "lemma": "stark",
+      "pos": "adj",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "stark",
+        "starke",
+        "starken",
+        "starker",
+        "starkes"
+      ],
+      "freq_rank": 454,
+      "definition": "mit viel Kraft: jemand nimmt oder trägt etwas Schweres leicht."
+    },
+    {
+      "id": "stellen",
+      "lemma": "stellen",
+      "pos": "verb",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "stellen",
+        "stelle",
+        "stellst",
+        "stellt",
+        "stellte",
+        "gestellt"
+      ],
+      "freq_rank": 370,
+      "definition": "etwas nehmen und so machen, dass es steht."
+    },
+    {
       "id": "stunde",
       "lemma": "Stunde",
       "pos": "noun",
-      "layer": 4,
+      "layer": 5,
       "kind": "defined",
       "forms": [
         "Stunde",
@@ -6133,50 +4630,39 @@
       "definition": "ein Teil von einem Tag; viele Minuten zusammen."
     },
     {
-      "id": "tod",
-      "lemma": "Tod",
-      "pos": "noun",
-      "layer": 4,
+      "id": "verschieden",
+      "lemma": "verschieden",
+      "pos": "adj",
+      "layer": 5,
       "kind": "defined",
       "forms": [
-        "Tod",
-        "Todes"
+        "verschieden",
+        "verschiedene",
+        "verschiedenen",
+        "verschiedener"
       ],
-      "definition": "das Ende von dem Leben; ein Mensch oder Tier lebt nicht mehr."
+      "definition": "nicht gleich; das eine ist anders als das andere."
     },
     {
-      "id": "trotzdem",
-      "lemma": "trotzdem",
-      "pos": "adv",
-      "layer": 4,
-      "kind": "defined",
-      "forms": [
-        "trotzdem"
-      ],
-      "freq_rank": 483,
-      "definition": "obwohl etwas gegen es ist, passiert es."
-    },
-    {
-      "id": "verlieren",
-      "lemma": "verlieren",
+      "id": "wachsen",
+      "lemma": "wachsen",
       "pos": "verb",
-      "layer": 4,
+      "layer": 5,
       "kind": "defined",
       "forms": [
-        "verlieren",
-        "verliere",
-        "verlierst",
-        "verliert",
-        "verlor",
-        "verloren"
+        "wachsen",
+        "wachse",
+        "wächst",
+        "wuchs",
+        "gewachsen"
       ],
-      "definition": "etwas nicht mehr haben, weil es weg ist oder weil ein anderer es bekommt."
+      "definition": "von klein zu groß werden."
     },
     {
       "id": "warten",
       "lemma": "warten",
       "pos": "verb",
-      "layer": 4,
+      "layer": 5,
       "kind": "defined",
       "forms": [
         "warten",
@@ -6189,10 +4675,1371 @@
       "definition": "an einem Ort bleiben, bis jemand kommt oder etwas passiert."
     },
     {
+      "id": "wegen",
+      "lemma": "wegen",
+      "pos": "prep",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "wegen"
+      ],
+      "freq_rank": 202,
+      "definition": "weil etwas passiert; das macht es."
+    },
+    {
+      "id": "wissen",
+      "lemma": "wissen",
+      "pos": "verb",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "wissen",
+        "weiß",
+        "weiss",
+        "weißt",
+        "wisst",
+        "wusste",
+        "gewusst"
+      ],
+      "freq_rank": 167,
+      "definition": "im Kopf haben, dass etwas wirklich so ist: man hat es selbst gesehen oder gehört — nicht nur denken."
+    },
+    {
+      "id": "wohnung",
+      "lemma": "Wohnung",
+      "pos": "noun",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "Wohnung",
+        "Wohnungen"
+      ],
+      "definition": "mehrere Zimmer in einem Haus, wo eine Familie lebt."
+    },
+    {
+      "id": "waehrend",
+      "lemma": "während",
+      "pos": "conj",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "während"
+      ],
+      "freq_rank": 195,
+      "definition": "in der gleichen Zeit, in der etwas anderes passiert."
+    },
+    {
+      "id": "aendern",
+      "lemma": "ändern",
+      "pos": "verb",
+      "layer": 5,
+      "kind": "defined",
+      "forms": [
+        "ändern",
+        "ändere",
+        "änderst",
+        "ändert",
+        "änderte",
+        "geändert"
+      ],
+      "definition": "etwas anders machen, dass es nicht gleich bleibt."
+    },
+    {
+      "id": "bekannt",
+      "lemma": "bekannt",
+      "pos": "adj",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "bekannt",
+        "bekannte",
+        "bekannten",
+        "bekannter"
+      ],
+      "freq_rank": 463,
+      "definition": "viele Menschen wissen von ihm."
+    },
+    {
+      "id": "bisschen",
+      "lemma": "bisschen",
+      "pos": "adv",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "bisschen"
+      ],
+      "freq_rank": 500,
+      "definition": "nur ein ganz kleiner Teil oder ein kleines Stück von etwas: wenig, aber mehr als nichts."
+    },
+    {
+      "id": "denn",
+      "lemma": "denn",
+      "pos": "conj",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "denn"
+      ],
+      "freq_rank": 105,
+      "definition": "ein Wort wie weil: es zeigt den Grund, warum etwas so ist."
+    },
+    {
+      "id": "eigentlich",
+      "lemma": "eigentlich",
+      "pos": "adv",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "eigentlich",
+        "eigentliche"
+      ],
+      "freq_rank": 242,
+      "definition": "im Grund; so wie es wirklich ist."
+    },
+    {
+      "id": "geschichte",
+      "lemma": "Geschichte",
+      "pos": "noun",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "Geschichte",
+        "Geschichten"
+      ],
+      "freq_rank": 321,
+      "definition": "was früher wirklich passiert ist, oder was ein Mensch für andere erzählt."
+    },
+    {
+      "id": "gesund",
+      "lemma": "gesund",
+      "pos": "adj",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "gesund",
+        "gesunde",
+        "gesunden",
+        "gesunder"
+      ],
+      "definition": "dem Körper geht es gut; er ist stark."
+    },
+    {
+      "id": "kreis",
+      "lemma": "Kreis",
+      "pos": "noun",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "Kreis",
+        "Kreise"
+      ],
+      "definition": "eine Form wie die Sonne, ohne Ende."
+    },
+    {
+      "id": "koennen",
+      "lemma": "können",
+      "pos": "verb",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "können",
+        "kann",
+        "kannst",
+        "könnt",
+        "konnte",
+        "konnten",
+        "könnte",
+        "könnten",
+        "gekonnt"
+      ],
+      "freq_rank": 53,
+      "definition": "es geht für dich, etwas zu machen: du hast die Kraft, den Weg oder das Wissen dafür."
+    },
+    {
+      "id": "laut_adj",
+      "lemma": "laut",
+      "pos": "adj",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "laut",
+        "laute",
+        "lauten",
+        "lauter"
+      ],
+      "definition": "man hört es sehr stark."
+    },
+    {
+      "id": "nachdem",
+      "lemma": "nachdem",
+      "pos": "conj",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "nachdem"
+      ],
+      "freq_rank": 421,
+      "definition": "ein Ding passiert, und danach passiert das andere."
+    },
+    {
+      "id": "ob",
+      "lemma": "ob",
+      "pos": "conj",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "ob"
+      ],
+      "freq_rank": 139,
+      "definition": "du fragst und weißt noch nicht: ja oder nein?"
+    },
+    {
+      "id": "rund",
+      "lemma": "rund",
+      "pos": "adj",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "rund",
+        "runde",
+        "runden",
+        "runder",
+        "rundes"
+      ],
+      "freq_rank": 460,
+      "definition": "wie die Sonne; eine Form ohne Ende."
+    },
+    {
+      "id": "sinn",
+      "lemma": "Sinn",
+      "pos": "noun",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "Sinn",
+        "Sinne",
+        "Sinnen",
+        "Sinns"
+      ],
+      "definition": "der Grund und das, was ein Wort oder eine Sache sagt — auch wie das Sehen mit dem Auge oder das Hören mit dem Ohr."
+    },
+    {
+      "id": "trotzdem",
+      "lemma": "trotzdem",
+      "pos": "adv",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "trotzdem"
+      ],
+      "freq_rank": 483,
+      "definition": "obwohl etwas gegen es ist, passiert es."
+    },
+    {
+      "id": "wenn",
+      "lemma": "wenn",
+      "pos": "conj",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "wenn"
+      ],
+      "freq_rank": 41,
+      "definition": "zu der Zeit, in der etwas passiert, oder für den Fall, dass etwas so ist — dann folgt das andere."
+    },
+    {
+      "id": "wollen",
+      "lemma": "wollen",
+      "pos": "verb",
+      "layer": 6,
+      "kind": "defined",
+      "forms": [
+        "wollen",
+        "will",
+        "willst",
+        "wollt",
+        "wollte",
+        "wollten",
+        "gewollt"
+      ],
+      "freq_rank": 109,
+      "definition": "du hast den starken Gedanken in deinem Kopf und Herzen: du tust viel, um etwas zu bekommen oder zu machen."
+    },
+    {
+      "id": "abend",
+      "lemma": "Abend",
+      "pos": "noun",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "Abend",
+        "Abende",
+        "Abends"
+      ],
+      "freq_rank": 405,
+      "definition": "die Zeit am Ende von dem Tag, wenn die Sonne geht."
+    },
+    {
+      "id": "also",
+      "lemma": "also",
+      "pos": "adv",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "also"
+      ],
+      "freq_rank": 98,
+      "definition": "wie deshalb oder nun: man denkt kurz nach und sagt dann, was folgt oder was man will."
+    },
+    {
+      "id": "antwort",
+      "lemma": "Antwort",
+      "pos": "noun",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "Antwort",
+        "Antworten"
+      ],
+      "definition": "was du sagst, wenn dich ein Mensch fragt."
+    },
+    {
+      "id": "bedeuten",
+      "lemma": "bedeuten",
+      "pos": "verb",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "bedeuten",
+        "bedeute",
+        "bedeutet",
+        "bedeutete"
+      ],
+      "definition": "einen Sinn haben; sagen, was ein Wort oder ein Ding ist."
+    },
+    {
+      "id": "bitte",
+      "lemma": "bitte",
+      "pos": "part",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "bitte"
+      ],
+      "freq_rank": 183,
+      "definition": "du sagst es zu einem Menschen, wenn du etwas willst."
+    },
+    {
+      "id": "blau",
+      "lemma": "blau",
+      "pos": "adj",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "blau",
+        "blaue",
+        "blauen",
+        "blauer",
+        "blaues"
+      ],
+      "definition": "die Farbe von dem Wasser, wenn es tief ist."
+    },
+    {
+      "id": "blick",
+      "lemma": "Blick",
+      "pos": "noun",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "Blick",
+        "Blicke"
+      ],
+      "definition": "wenn du mit den Augen zu etwas siehst."
+    },
+    {
+      "id": "brauchen",
+      "lemma": "brauchen",
+      "pos": "verb",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "brauchen",
+        "brauche",
+        "brauchst",
+        "braucht",
+        "brauchte",
+        "gebraucht"
+      ],
+      "freq_rank": 474,
+      "definition": "du kannst nicht ohne das sein; du willst es haben."
+    },
+    {
+      "id": "dabei",
+      "lemma": "dabei",
+      "pos": "adv",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "dabei"
+      ],
+      "freq_rank": 151,
+      "definition": "mit dem und in der Zeit, wenn es passiert."
+    },
+    {
+      "id": "damit",
+      "lemma": "damit",
+      "pos": "adv",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "damit"
+      ],
+      "freq_rank": 107,
+      "definition": "mit dem Ding; und für das, was du willst."
+    },
+    {
+      "id": "danke",
+      "lemma": "danke",
+      "pos": "part",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "danke"
+      ],
+      "freq_rank": 212,
+      "definition": "du sagst es zu einem Menschen, wenn er dir etwas Gutes gibt."
+    },
+    {
+      "id": "deutlich",
+      "lemma": "deutlich",
+      "pos": "adj",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "deutlich",
+        "deutliche",
+        "deutlichen",
+        "deutlicher"
+      ],
+      "freq_rank": 429,
+      "definition": "so, dass man es gut sehen oder hören kann."
+    },
+    {
+      "id": "duerfen",
+      "lemma": "dürfen",
+      "pos": "verb",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "dürfen",
+        "darf",
+        "darfst",
+        "dürft",
+        "durfte",
+        "gedurft"
+      ],
+      "freq_rank": 293,
+      "definition": "wie können, aber weil jemand ja sagt und nicht nein: ein Mensch lässt dich es machen."
+    },
+    {
+      "id": "frage",
+      "lemma": "Frage",
+      "pos": "noun",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "Frage",
+        "Fragen"
+      ],
+      "freq_rank": 251,
+      "definition": "die Wörter, wenn ein Mensch etwas fragt."
+    },
+    {
+      "id": "freude",
+      "lemma": "Freude",
+      "pos": "noun",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "Freude",
+        "Freuden"
+      ],
+      "definition": "das Gute und Warme in dir und im Herzen, wenn etwas Schönes passiert und du lachen willst."
+    },
+    {
+      "id": "gefuehl",
+      "lemma": "Gefühl",
+      "pos": "noun",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "Gefühl",
+        "Gefühle",
+        "Gefühlen",
+        "Gefühls"
+      ],
+      "definition": "Das, was in dir passiert, wenn du etwas siehst. Es kommt einfach. Manchmal ist es gut. Manchmal ist es schlecht."
+    },
+    {
+      "id": "geschlossen",
+      "lemma": "geschlossen",
+      "pos": "adj",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "geschlossen",
+        "geschlossene",
+        "geschlossenen"
+      ],
+      "definition": "nicht offen; du kannst nicht in das Haus gehen."
+    },
+    {
+      "id": "hilfe",
+      "lemma": "Hilfe",
+      "pos": "noun",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "Hilfe",
+        "Hilfen"
+      ],
+      "freq_rank": 490,
+      "definition": "wenn ein Mensch für einen anderen Menschen etwas Gutes macht."
+    },
+    {
+      "id": "krank",
+      "lemma": "krank",
+      "pos": "adj",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "krank",
+        "kranke",
+        "kranken",
+        "kranker"
+      ],
+      "definition": "dem Körper geht es schlecht; er ist nicht gesund."
+    },
+    {
+      "id": "leise",
+      "lemma": "leise",
+      "pos": "adj",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "leise",
+        "leisen",
+        "leiser"
+      ],
+      "definition": "nicht laut; man hört es nicht stark."
+    },
+    {
+      "id": "lesen",
+      "lemma": "lesen",
+      "pos": "verb",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "lesen",
+        "lese",
+        "liest",
+        "las",
+        "gelesen"
+      ],
+      "definition": "mit den Augen auf Wörter in einem Buch sehen und ihren Sinn im Kopf haben."
+    },
+    {
+      "id": "lieber",
+      "lemma": "lieber",
+      "pos": "adv",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "lieber"
+      ],
+      "freq_rank": 420,
+      "definition": "du willst das eine mehr als das andere."
+    },
+    {
+      "id": "morgen_noun",
+      "lemma": "Morgen",
+      "pos": "noun",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "Morgen"
+      ],
+      "freq_rank": 333,
+      "definition": "die erste Zeit am Tag, wenn die Sonne kommt."
+    },
+    {
+      "id": "moeglich",
+      "lemma": "möglich",
+      "pos": "adj",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "möglich",
+        "mögliche",
+        "möglichen",
+        "möglicher",
+        "mögliches"
+      ],
+      "freq_rank": 353,
+      "definition": "man kann es machen; es kann passieren."
+    },
+    {
+      "id": "muede",
+      "lemma": "müde",
+      "pos": "adj",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "müde",
+        "müden"
+      ],
+      "definition": "du willst schlafen, weil du keine Kraft mehr hast."
+    },
+    {
+      "id": "muessen",
+      "lemma": "müssen",
+      "pos": "verb",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "müssen",
+        "muss",
+        "musst",
+        "müsst",
+        "musste",
+        "mussten",
+        "müsste",
+        "gemusst"
+      ],
+      "freq_rank": 83,
+      "definition": "du kannst nicht nein sagen; du machst es."
+    },
+    {
+      "id": "ruhig",
+      "lemma": "ruhig",
+      "pos": "adj",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "ruhig",
+        "ruhige",
+        "ruhigen"
+      ],
+      "definition": "mit Ruhe; nicht laut und nicht schnell."
+    },
+    {
+      "id": "schon",
+      "lemma": "schon",
+      "pos": "adv",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "schon"
+      ],
+      "freq_rank": 58,
+      "definition": "früher als du denkst; nicht mehr warten, denn es ist jetzt da."
+    },
+    {
+      "id": "sonst",
+      "lemma": "sonst",
+      "pos": "adv",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "sonst"
+      ],
+      "freq_rank": 334,
+      "definition": "wenn das nicht ist, dann das andere."
+    },
+    {
+      "id": "sorge",
+      "lemma": "Sorge",
+      "pos": "noun",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "Sorge",
+        "Sorgen"
+      ],
+      "definition": "wenn du viel über etwas Schlechtes denkst."
+    },
+    {
+      "id": "stimme",
+      "lemma": "Stimme",
+      "pos": "noun",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "Stimme",
+        "Stimmen"
+      ],
+      "definition": "was du hörst, wenn ein Mensch spricht."
+    },
+    {
+      "id": "versuchen",
+      "lemma": "versuchen",
+      "pos": "verb",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "versuchen",
+        "versuche",
+        "versuchst",
+        "versucht",
+        "versuchte"
+      ],
+      "definition": "etwas machen wollen und sehen, ob es geht."
+    },
+    {
+      "id": "vielleicht",
+      "lemma": "vielleicht",
+      "pos": "adv",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "vielleicht"
+      ],
+      "freq_rank": 177,
+      "definition": "es kann ja sein, oder es kann nein sein."
+    },
+    {
+      "id": "weiss_adj",
+      "lemma": "weiß",
+      "pos": "adj",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "weiß",
+        "weiße",
+        "weißen",
+        "weißer",
+        "weißes"
+      ],
+      "definition": "die Farbe von Licht, wenn es sehr hell ist."
+    },
+    {
+      "id": "wohl",
+      "lemma": "wohl",
+      "pos": "adv",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "wohl"
+      ],
+      "freq_rank": 174,
+      "definition": "so denkt man; ja, es kann so sein."
+    },
+    {
+      "id": "ziel",
+      "lemma": "Ziel",
+      "pos": "noun",
+      "layer": 7,
+      "kind": "defined",
+      "forms": [
+        "Ziel",
+        "Ziele",
+        "Zielen"
+      ],
+      "definition": "der Ort oder das Ding, zu dem du gehen willst."
+    },
+    {
+      "id": "alter",
+      "lemma": "Alter",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Alter",
+        "Alters"
+      ],
+      "freq_rank": 455,
+      "definition": "wie viele Jahre ein Mensch oder ein Baum schon lebt."
+    },
+    {
+      "id": "angst",
+      "lemma": "Angst",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Angst",
+        "Ängste"
+      ],
+      "definition": "ein schlechtes Gefühl, wenn etwas Schlechtes passieren kann."
+    },
+    {
+      "id": "arbeit",
+      "lemma": "Arbeit",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Arbeit",
+        "Arbeiten"
+      ],
+      "freq_rank": 246,
+      "definition": "Das, was du machst, wenn du es nicht aus Freude machst."
+    },
+    {
+      "id": "beispiel",
+      "lemma": "Beispiel",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Beispiel",
+        "Beispiele",
+        "Beispielen"
+      ],
+      "freq_rank": 389,
+      "definition": "ein Fall, der dir deutlich zeigt, wie etwas ist oder was ein Wort bedeutet — wie Haus für ein großes Ding oder Deutschland für ein Land."
+    },
+    {
+      "id": "bewegen",
+      "lemma": "bewegen",
+      "pos": "verb",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "bewegen",
+        "bewege",
+        "bewegst",
+        "bewegt",
+        "bewegte"
+      ],
+      "definition": "nicht ruhig an einem Ort bleiben; die Hand, den Fuß oder ein Ding nach links, rechts, oben oder unten bringen."
+    },
+    {
+      "id": "dank",
+      "lemma": "Dank",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Dank"
+      ],
+      "freq_rank": 406,
+      "definition": "die guten Wörter und das Gefühl, wenn jemand dir Hilfe gibt und du danke sagst."
+    },
+    {
+      "id": "erst",
+      "lemma": "erst",
+      "pos": "adv",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "erst"
+      ],
+      "freq_rank": 159,
+      "definition": "nicht schon früher, sondern nicht vor dieser Zeit (wie nicht vor jetzt oder nicht vor morgen); auch ganz am Anfang."
+    },
+    {
+      "id": "fehlen",
+      "lemma": "fehlen",
+      "pos": "verb",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "fehlen",
+        "fehle",
+        "fehlst",
+        "fehlt",
+        "fehlte",
+        "gefehlt"
+      ],
+      "definition": "nicht da sein, obwohl man es braucht."
+    },
+    {
+      "id": "fertig",
+      "lemma": "fertig",
+      "pos": "adj",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "fertig",
+        "fertige",
+        "fertigen"
+      ],
+      "definition": "du hast es gemacht, jetzt musst du nichts mehr machen."
+    },
+    {
+      "id": "genug",
+      "lemma": "genug",
+      "pos": "adv",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "genug"
+      ],
+      "freq_rank": 390,
+      "definition": "so viel, wie man braucht; nicht mehr."
+    },
+    {
+      "id": "gerne",
+      "lemma": "gerne",
+      "pos": "adv",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "gerne",
+        "gern"
+      ],
+      "freq_rank": 300,
+      "definition": "mit Freude; du willst es."
+    },
+    {
+      "id": "glueck",
+      "lemma": "Glück",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Glück",
+        "Glücks"
+      ],
+      "freq_rank": 488,
+      "definition": "ein sehr gutes Gefühl, wenn etwas Schönes passiert."
+    },
+    {
+      "id": "gluecklich",
+      "lemma": "glücklich",
+      "pos": "adj",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "glücklich",
+        "glückliche",
+        "glücklichen"
+      ],
+      "definition": "viel Freude in dir; es geht dir sehr gut."
+    },
+    {
+      "id": "kennen",
+      "lemma": "kennen",
+      "pos": "verb",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "kennen",
+        "kenne",
+        "kennst",
+        "kennt",
+        "kannte",
+        "gekannt"
+      ],
+      "definition": "schon gesehen haben und wissen, wer oder was es ist."
+    },
+    {
+      "id": "kosten_verb",
+      "lemma": "kosten",
+      "pos": "verb",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "kosten",
+        "kostet",
+        "kostete",
+        "gekostet"
+      ],
+      "definition": "so viel Geld muss man dafür geben."
+    },
+    {
+      "id": "lernen",
+      "lemma": "lernen",
+      "pos": "verb",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "lernen",
+        "lerne",
+        "lernst",
+        "lernt",
+        "lernte",
+        "gelernt"
+      ],
+      "definition": "etwas Neues hören, sehen oder lesen, bis du es im Kopf hast und weißt oder kannst."
+    },
+    {
+      "id": "liebe",
+      "lemma": "Liebe",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Liebe"
+      ],
+      "freq_rank": 309,
+      "definition": "ein großes gutes Gefühl, wenn ein Mensch einen Menschen liebt."
+    },
+    {
+      "id": "luft",
+      "lemma": "Luft",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Luft"
+      ],
+      "definition": "das um uns und über dem Land, das man nicht sieht, aber im Körper und im Mund braucht, um zu leben."
+    },
+    {
+      "id": "mal",
+      "lemma": "mal",
+      "pos": "part",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "mal"
+      ],
+      "freq_rank": 65,
+      "definition": "als kleines Wort in einer Bitte (wie: gib mir das doch!), oder um mit einer Zahl zu sagen, wie oft etwas passiert."
+    },
+    {
+      "id": "musik",
+      "lemma": "Musik",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Musik"
+      ],
+      "freq_rank": 412,
+      "definition": "was man hört und was Freude macht."
+    },
+    {
+      "id": "nutzen",
+      "lemma": "nutzen",
+      "pos": "verb",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "nutzen",
+        "nutze",
+        "nutzt",
+        "nutzte",
+        "genutzt"
+      ],
+      "definition": "etwas nehmen und damit etwas machen, weil es hilft."
+    },
+    {
+      "id": "preis",
+      "lemma": "Preis",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Preis",
+        "Preise"
+      ],
+      "definition": "wie viel Geld man für etwas geben muss."
+    },
+    {
+      "id": "problem",
+      "lemma": "Problem",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Problem",
+        "Probleme",
+        "Problemen",
+        "Problems"
+      ],
+      "freq_rank": 381,
+      "definition": "etwas Schweres, für das man Hilfe braucht."
+    },
+    {
+      "id": "regel",
+      "lemma": "Regel",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Regel",
+        "Regeln"
+      ],
+      "definition": "etwas, das sagt, was man machen darf und was nicht."
+    },
+    {
+      "id": "richtig",
+      "lemma": "richtig",
+      "pos": "adj",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "richtig",
+        "richtige",
+        "richtigen",
+        "richtiger",
+        "richtiges"
+      ],
+      "freq_rank": 244,
+      "definition": "so wie es wirklich ist oder wie eine gute Antwort auf eine Frage ist; ja, nicht anders."
+    },
+    {
+      "id": "rot",
+      "lemma": "rot",
+      "pos": "adj",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "rot",
+        "rote",
+        "roten",
+        "roter",
+        "rotes"
+      ],
+      "definition": "eine warme, starke Farbe, nicht blau und nicht grün."
+    },
+    {
+      "id": "spiel",
+      "lemma": "Spiel",
+      "pos": "noun",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "Spiel",
+        "Spiele",
+        "Spielen",
+        "Spiels"
+      ],
+      "freq_rank": 303,
+      "definition": "was Kinder oder Menschen zur Freude zusammen machen."
+    },
+    {
+      "id": "verstehen",
+      "lemma": "verstehen",
+      "pos": "verb",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "verstehen",
+        "verstehe",
+        "verstehst",
+        "versteht",
+        "verstand",
+        "verstanden"
+      ],
+      "definition": "hören oder lesen und dann in dir wissen."
+    },
+    {
+      "id": "wichtig",
+      "lemma": "wichtig",
+      "pos": "adj",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "wichtig",
+        "wichtige",
+        "wichtigen",
+        "wichtiger",
+        "wichtiges"
+      ],
+      "freq_rank": 447,
+      "definition": "sehr groß für dich; du brauchst es."
+    },
+    {
+      "id": "wieder",
+      "lemma": "wieder",
+      "pos": "adv",
+      "layer": 8,
+      "kind": "defined",
+      "forms": [
+        "wieder"
+      ],
+      "freq_rank": 78,
+      "definition": "noch einmal: etwas war früher schon da, war weg und kommt oder passiert jetzt neu."
+    },
+    {
+      "id": "erklaeren",
+      "lemma": "erklären",
+      "pos": "verb",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "erklären",
+        "erkläre",
+        "erklärst",
+        "erklärt",
+        "erklärte"
+      ],
+      "definition": "so sagen oder zeigen, dass ein anderer Mensch es versteht."
+    },
+    {
+      "id": "falsch",
+      "lemma": "falsch",
+      "pos": "adj",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "falsch",
+        "falsche",
+        "falschen",
+        "falscher",
+        "falsches"
+      ],
+      "definition": "nicht richtig: eine Antwort oder eine Sache, die nicht so ist, wie sie wirklich ist."
+    },
+    {
+      "id": "fest",
+      "lemma": "fest",
+      "pos": "adj",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "fest",
+        "feste",
+        "festen",
+        "fester",
+        "festes"
+      ],
+      "definition": "stark, man kann es nicht mit der Hand bewegen."
+    },
+    {
+      "id": "gewinnen",
+      "lemma": "gewinnen",
+      "pos": "verb",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "gewinnen",
+        "gewinne",
+        "gewinnst",
+        "gewinnt",
+        "gewann",
+        "gewonnen"
+      ],
+      "definition": "in einem Spiel der Beste sein und etwas bekommen."
+    },
+    {
+      "id": "glauben",
+      "lemma": "glauben",
+      "pos": "verb",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "glauben",
+        "glaube",
+        "glaubst",
+        "glaubt",
+        "glaubte",
+        "geglaubt"
+      ],
+      "freq_rank": 359,
+      "definition": "etwas in dir für richtig halten, auch wenn du es nicht siehst."
+    },
+    {
+      "id": "klar",
+      "lemma": "klar",
+      "pos": "adj",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "klar",
+        "klare",
+        "klaren",
+        "klarer",
+        "klares"
+      ],
+      "freq_rank": 257,
+      "definition": "wie Wasser, durch das man alles sieht; leicht zu verstehen."
+    },
+    {
+      "id": "recht_noun",
+      "lemma": "Recht",
+      "pos": "noun",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "Recht",
+        "Rechte",
+        "Rechten"
+      ],
+      "freq_rank": 227,
+      "definition": "was ein Mensch machen darf, weil es gut und richtig ist."
+    },
+    {
+      "id": "schule",
+      "lemma": "Schule",
+      "pos": "noun",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "Schule",
+        "Schulen"
+      ],
+      "freq_rank": 397,
+      "definition": "ein Haus, in dem Kinder lernen."
+    },
+    {
+      "id": "sollen",
+      "lemma": "sollen",
+      "pos": "verb",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "sollen",
+        "soll",
+        "sollst",
+        "sollt",
+        "sollte",
+        "sollten",
+        "gesollt"
+      ],
+      "freq_rank": 121,
+      "definition": "wie müssen, aber leichter: ein anderer Mensch oder eine Regel will, dass du etwas machst."
+    },
+    {
+      "id": "spass",
+      "lemma": "Spaß",
+      "pos": "noun",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "Spaß",
+        "Spass"
+      ],
+      "definition": "viel Freude beim Spielen oder Lachen."
+    },
+    {
+      "id": "suchen",
+      "lemma": "suchen",
+      "pos": "verb",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "suchen",
+        "suche",
+        "suchst",
+        "sucht",
+        "suchte",
+        "gesucht"
+      ],
+      "definition": "etwas, das weg ist, wieder sehen und haben wollen: du siehst überall nach und fragst, wo es ist."
+    },
+    {
+      "id": "traurig",
+      "lemma": "traurig",
+      "pos": "adj",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "traurig",
+        "traurige",
+        "traurigen"
+      ],
+      "definition": "nicht glücklich; du willst weinen."
+    },
+    {
       "id": "wert",
       "lemma": "Wert",
       "pos": "noun",
-      "layer": 4,
+      "layer": 9,
       "kind": "defined",
       "forms": [
         "Wert",
@@ -6200,6 +6047,240 @@
         "Werten"
       ],
       "definition": "wie wichtig etwas ist; wie viel Geld es kostet."
+    },
+    {
+      "id": "ziehen",
+      "lemma": "ziehen",
+      "pos": "verb",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "ziehen",
+        "ziehe",
+        "ziehst",
+        "zieht",
+        "zog",
+        "gezogen"
+      ],
+      "definition": "etwas mit der Hand zu dir bewegen."
+    },
+    {
+      "id": "zurueck",
+      "lemma": "zurück",
+      "pos": "adv",
+      "layer": 9,
+      "kind": "defined",
+      "forms": [
+        "zurück"
+      ],
+      "freq_rank": 254,
+      "definition": "wieder zu dem Ort, wo du warst."
+    },
+    {
+      "id": "echt",
+      "lemma": "echt",
+      "pos": "adj",
+      "layer": 10,
+      "kind": "defined",
+      "forms": [
+        "echt",
+        "echte",
+        "echten",
+        "echter",
+        "echtes"
+      ],
+      "freq_rank": 394,
+      "definition": "wirklich so und nicht falsch."
+    },
+    {
+      "id": "fehler",
+      "lemma": "Fehler",
+      "pos": "noun",
+      "layer": 10,
+      "kind": "defined",
+      "forms": [
+        "Fehler",
+        "Fehlern"
+      ],
+      "definition": "etwas, das falsch gemacht wird."
+    },
+    {
+      "id": "finden",
+      "lemma": "finden",
+      "pos": "verb",
+      "layer": 10,
+      "kind": "defined",
+      "forms": [
+        "finden",
+        "finde",
+        "findest",
+        "findet",
+        "fand",
+        "fanden",
+        "gefunden"
+      ],
+      "freq_rank": 228,
+      "definition": "etwas suchen und es dann sehen oder bekommen."
+    },
+    {
+      "id": "frei",
+      "lemma": "frei",
+      "pos": "adj",
+      "layer": 10,
+      "kind": "defined",
+      "forms": [
+        "frei",
+        "freie",
+        "freien",
+        "freier",
+        "freies"
+      ],
+      "definition": "nicht in einem Raum geschlossen; niemand hält dich fest, du kannst gehen und tun, was du willst."
+    },
+    {
+      "id": "hoffen",
+      "lemma": "hoffen",
+      "pos": "verb",
+      "layer": 10,
+      "kind": "defined",
+      "forms": [
+        "hoffen",
+        "hoffe",
+        "hoffst",
+        "hofft",
+        "hoffte",
+        "gehofft"
+      ],
+      "definition": "etwas Gutes für die Zukunft wollen und glauben, dass es passiert."
+    },
+    {
+      "id": "meinung",
+      "lemma": "Meinung",
+      "pos": "noun",
+      "layer": 10,
+      "kind": "defined",
+      "forms": [
+        "Meinung",
+        "Meinungen"
+      ],
+      "definition": "was ein Mensch über etwas denkt und glaubt."
+    },
+    {
+      "id": "sicher",
+      "lemma": "sicher",
+      "pos": "adj",
+      "layer": 10,
+      "kind": "defined",
+      "forms": [
+        "sicher",
+        "sichere",
+        "sicheren",
+        "sicherer",
+        "sicheres"
+      ],
+      "freq_rank": 270,
+      "definition": "du weißt es gut, es ist nicht falsch."
+    },
+    {
+      "id": "spielen",
+      "lemma": "spielen",
+      "pos": "verb",
+      "layer": 10,
+      "kind": "defined",
+      "forms": [
+        "spielen",
+        "spiele",
+        "spielst",
+        "spielt",
+        "spielte",
+        "gespielt"
+      ],
+      "freq_rank": 341,
+      "definition": "etwas nur aus Spaß und Freude machen, nicht als Arbeit — wie Kinder zusammen oder mit Musik."
+    },
+    {
+      "id": "wahr",
+      "lemma": "wahr",
+      "pos": "adj",
+      "layer": 10,
+      "kind": "defined",
+      "forms": [
+        "wahr",
+        "wahre",
+        "wahren",
+        "wahres"
+      ],
+      "definition": "wirklich so, nicht falsch."
+    },
+    {
+      "id": "bestimmt",
+      "lemma": "bestimmt",
+      "pos": "adj",
+      "layer": 11,
+      "kind": "defined",
+      "forms": [
+        "bestimmt",
+        "bestimmte",
+        "bestimmten"
+      ],
+      "freq_rank": 485,
+      "definition": "ganz sicher; dieses hier und nicht ein anderes."
+    },
+    {
+      "id": "genau",
+      "lemma": "genau",
+      "pos": "adv",
+      "layer": 11,
+      "kind": "defined",
+      "forms": [
+        "genau",
+        "genaue",
+        "genaues"
+      ],
+      "freq_rank": 211,
+      "definition": "auf den Punkt richtig, mit keinem Fehler: nicht nur fast oder ein bisschen anders."
+    },
+    {
+      "id": "moegen",
+      "lemma": "mögen",
+      "pos": "verb",
+      "layer": 11,
+      "kind": "defined",
+      "forms": [
+        "mögen",
+        "mag",
+        "magst",
+        "möchte",
+        "möchten",
+        "mochte",
+        "gemocht"
+      ],
+      "freq_rank": 301,
+      "definition": "du findest etwas gut und willst es."
+    },
+    {
+      "id": "natuerlich",
+      "lemma": "natürlich",
+      "pos": "adv",
+      "layer": 11,
+      "kind": "defined",
+      "forms": [
+        "natürlich",
+        "natürliche"
+      ],
+      "freq_rank": 222,
+      "definition": "ja, ganz klar und sicher: so wie es in der Welt der Bäume, Tiere und Menschen immer ist und nicht anders."
+    },
+    {
+      "id": "mitte",
+      "lemma": "Mitte",
+      "pos": "noun",
+      "layer": 12,
+      "kind": "defined",
+      "forms": [
+        "Mitte"
+      ],
+      "definition": "der Ort genau zwischen links und rechts oder zwischen zwei Dingen."
     }
   ]
 }

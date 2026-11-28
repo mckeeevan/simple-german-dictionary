@@ -793,8 +793,8 @@ entries:
 - id: alle
   lemma: alle
   pos: det
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 80
   forms:
   - alle
@@ -802,7 +802,9 @@ entries:
   - allen
   - allem
   - alles
-  definition: du, ich, er, sie, wir, Mann, Frau und Kind; nicht ein kleines.
+  emoji: 👥
+  diagram: diagrams/alle.svg
+  example: Alle Menschen sind hier.
 - id: viel
   lemma: viel
   pos: det
@@ -820,8 +822,8 @@ entries:
 - id: wenig
   lemma: wenig
   pos: det
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 305
   forms:
   - wenig
@@ -829,16 +831,20 @@ entries:
   - wenigen
   - weniger
   - wenigem
-  definition: klein; nicht groß in der Hand.
+  emoji: ➖
+  diagram: diagrams/wenig.svg
+  example: Er hat wenig Wasser.
 - id: mehr
   lemma: mehr
   pos: det
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 61
   forms:
   - mehr
-  definition: groß und groß; ein Haus und ein Haus.
+  emoji: ➕
+  diagram: diagrams/mehr.svg
+  example: Sie hat mehr Geld.
 - id: andere
   lemma: andere
   pos: det
@@ -865,12 +871,13 @@ entries:
 - id: sich
   lemma: sich
   pos: pron
-  layer: 1
+  layer: 3
   kind: defined
   freq_rank: 20
   forms:
   - sich
-  definition: ein Mensch macht es für den Menschen.
+  definition: 'ein kleines Wort für er, sie oder es: eine Person macht etwas selbst für diese eine Person — nicht für einen
+    anderen Menschen.'
 - id: man
   lemma: man
   pos: pron
@@ -951,12 +958,14 @@ entries:
 - id: ueber
   lemma: über
   pos: prep
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 54
   forms:
   - über
-  definition: auf dem Haus, nicht an dem Haus.
+  emoji: ☁️
+  diagram: diagrams/ueber.svg
+  example: Die Sonne ist über dem Haus.
 - id: unter
   lemma: unter
   pos: prep
@@ -996,12 +1005,14 @@ entries:
 - id: gegen
   lemma: gegen
   pos: prep
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 95
   forms:
   - gegen
-  definition: Hand an Hand, nicht mit.
+  emoji: ↔️
+  diagram: diagrams/gegen.svg
+  example: Hand gegen Hand.
 - id: aber
   lemma: aber
   pos: conj
@@ -1014,12 +1025,12 @@ entries:
 - id: wenn
   lemma: wenn
   pos: conj
-  layer: 1
+  layer: 6
   kind: defined
   freq_rank: 41
   forms:
   - wenn
-  definition: 'mit dem, was da ist: der Tag ist da und die Sonne ist da.'
+  definition: zu der Zeit, in der etwas passiert, oder für den Fall, dass etwas so ist — dann folgt das andere.
 - id: weil
   lemma: weil
   pos: conj
@@ -1032,66 +1043,74 @@ entries:
 - id: denn
   lemma: denn
   pos: conj
-  layer: 1
+  layer: 6
   kind: defined
   freq_rank: 105
   forms:
   - denn
-  definition: es ist für das, das macht es.
+  definition: 'ein Wort wie weil: es zeigt den Grund, warum etwas so ist.'
 - id: wie
   lemma: wie
   pos: conj
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 30
   forms:
   - wie
-  definition: ein Baum und ein Baum; ein Baum ist gut und ein Baum ist gut.
+  emoji: 🟰
+  diagram: diagrams/wie.svg
+  example: Groß wie ein Haus.
 - id: als
   lemma: als
   pos: conj
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 24
   forms:
   - als
-  definition: das ist groß, und das ist klein.
+  emoji: ⚖️
+  diagram: diagrams/als.svg
+  example: Der Baum ist groß, nicht klein als das Kind.
 - id: um
   lemma: um
   pos: prep
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 49
   forms:
   - um
-  definition: an dem Haus und an dem Haus.
+  emoji: 🔄
+  diagram: diagrams/um.svg
+  example: Wir gehen um das Haus.
 - id: durch
   lemma: durch
   pos: prep
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 67
   forms:
   - durch
-  definition: in ein Haus gehen und von ihm gehen.
+  emoji: ➡️
+  diagram: diagrams/durch.svg
+  example: Ich gehe durch das Haus.
 - id: auch
   lemma: auch
   pos: adv
-  layer: 1
+  layer: 4
   kind: defined
   freq_rank: 21
   forms:
   - auch
-  definition: und das da mit dem hier.
+  definition: 'nicht nur das eine, sondern das andere noch dazu: du hast Brot, und ich habe Brot.'
 - id: so
   lemma: so
   pos: adv
-  layer: 1
+  layer: 3
   kind: defined
   freq_rank: 28
   forms:
   - so
-  definition: in dem hier, das du siehst.
+  definition: auf diese Art, wie ich es dir jetzt mit der Hand zeige oder spreche.
 - id: noch
   lemma: noch
   pos: adv
@@ -1104,39 +1123,41 @@ entries:
 - id: nur
   lemma: nur
   pos: adv
-  layer: 1
+  layer: 3
   kind: defined
   freq_rank: 40
   forms:
   - nur
-  definition: ein Haus und nicht ein Baum.
+  definition: 'nicht mehr als das eine: kein anderes Ding, keine andere Person und nichts dazu.'
 - id: dann
   lemma: dann
   pos: adv
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 56
   forms:
   - dann
-  definition: das ist da, und das geht.
+  emoji: ➡️
+  diagram: diagrams/dann.svg
+  example: Erst Tag, dann Nacht.
 - id: schon
   lemma: schon
   pos: adv
-  layer: 1
+  layer: 7
   kind: defined
   freq_rank: 58
   forms:
   - schon
-  definition: es ist da und war da, nicht nein.
+  definition: früher als du denkst; nicht mehr warten, denn es ist jetzt da.
 - id: immer
   lemma: immer
   pos: adv
-  layer: 1
+  layer: 2
   kind: defined
   freq_rank: 73
   forms:
   - immer
-  definition: an dem Tag und in der Nacht, nicht nicht da.
+  definition: an dem Tag und in der Nacht; alle Tage da, nicht weg.
 - id: jetzt
   lemma: jetzt
   pos: adv
@@ -1149,25 +1170,25 @@ entries:
 - id: wieder
   lemma: wieder
   pos: adv
-  layer: 1
+  layer: 8
   kind: defined
   freq_rank: 78
   forms:
   - wieder
-  definition: es war da, es geht, und es ist da.
+  definition: 'noch einmal: etwas war früher schon da, war weg und kommt oder passiert jetzt neu.'
 - id: sehr
   lemma: sehr
   pos: adv
-  layer: 1
+  layer: 3
   kind: defined
   freq_rank: 81
   forms:
   - sehr
-  definition: groß und groß; gut und gut.
+  definition: 'viel mehr als wenig oder etwas: vor einem Wort (wie gut, groß oder schnell) zeigt es noch viel mehr davon.'
 - id: ganz
   lemma: ganz
   pos: adv
-  layer: 1
+  layer: 5
   kind: defined
   freq_rank: 103
   forms:
@@ -1176,7 +1197,7 @@ entries:
   - ganzen
   - ganzer
   - ganzes
-  definition: mit dem, was groß ist, und dem, was klein ist.
+  definition: mit allen Teilen zusammen, nicht nur ein Stück oder ein wenig; vor einem Wort auch wie sehr.
 - id: oft
   lemma: oft
   pos: adv
@@ -1189,12 +1210,12 @@ entries:
 - id: nie
   lemma: nie
   pos: adv
-  layer: 1
+  layer: 5
   kind: defined
   freq_rank: 199
   forms:
   - nie
-  definition: nicht an dem Tag und nicht in der Nacht.
+  definition: 'zu keiner Zeit, an keinem Tag und in keiner Nacht: nicht einmal.'
 - id: heute
   lemma: heute
   pos: adv
@@ -1225,7 +1246,7 @@ entries:
 - id: einfach
   lemma: einfach
   pos: adv
-  layer: 1
+  layer: 4
   kind: defined
   freq_rank: 110
   forms:
@@ -1234,7 +1255,7 @@ entries:
   - einfachen
   - einfacher
   - einfaches
-  definition: ein kleines Kind macht es mit der Hand.
+  definition: nicht schwer; ohne viele Teile und so leicht zu machen, wie ein kleines Kind es gut macht.
 - id: manchmal
   lemma: manchmal
   pos: adv
@@ -1256,39 +1277,47 @@ entries:
 - id: oben
   lemma: oben
   pos: adv
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 459
   forms:
   - oben
-  definition: da, wo die Sonne ist.
+  emoji: ⬆️
+  diagram: diagrams/oben.svg
+  example: Die Sonne ist oben.
 - id: unten
   lemma: unten
   pos: adv
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - unten
-  definition: nicht da, wo die Sonne ist; da, wo das Haus ist.
+  emoji: ⬇️
+  diagram: diagrams/unten.svg
+  example: Das Wasser ist unten.
 - id: links
   lemma: links
   pos: adv
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - links
-  definition: an der einen Hand.
+  emoji: ⬅️
+  diagram: diagrams/links.svg
+  example: Das Haus ist links.
 - id: rechts
   lemma: rechts
   pos: adv
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - rechts
-  definition: an der Hand, nicht an der einen Hand.
+  emoji: ➡️
+  diagram: diagrams/rechts.svg
+  example: Der Baum ist rechts.
 - id: warum
   lemma: warum
   pos: adv
@@ -1361,7 +1390,7 @@ entries:
 - id: sagen
   lemma: sagen
   pos: verb
-  layer: 1
+  layer: 3
   kind: defined
   freq_rank: 193
   forms:
@@ -1373,11 +1402,11 @@ entries:
   - sagten
   - gesagt
   - sag
-  definition: 'ein Mensch zu einem Menschen: ja oder nein.'
+  definition: mit dem Mund ein Wort oder viele Wörter zu jemandem sprechen.
 - id: finden
   lemma: finden
   pos: verb
-  layer: 1
+  layer: 10
   kind: defined
   freq_rank: 228
   forms:
@@ -1388,11 +1417,11 @@ entries:
   - fand
   - fanden
   - gefunden
-  definition: du siehst etwas, was nicht da war.
+  definition: etwas suchen und es dann sehen oder bekommen.
 - id: wissen
   lemma: wissen
   pos: verb
-  layer: 1
+  layer: 5
   kind: defined
   freq_rank: 167
   forms:
@@ -1403,7 +1432,7 @@ entries:
   - wisst
   - wusste
   - gewusst
-  definition: du siehst es in dir, und es ist ja, nicht nein.
+  definition: 'im Kopf haben, dass etwas wirklich so ist: man hat es selbst gesehen oder gehört — nicht nur denken.'
 - id: denken
   lemma: denken
   pos: verb
@@ -1421,7 +1450,7 @@ entries:
 - id: wollen
   lemma: wollen
   pos: verb
-  layer: 1
+  layer: 6
   kind: defined
   freq_rank: 109
   forms:
@@ -1432,11 +1461,11 @@ entries:
   - wollte
   - wollten
   - gewollt
-  definition: du machst ja in dir zu etwas.
+  definition: 'du hast den starken Gedanken in deinem Kopf und Herzen: du tust viel, um etwas zu bekommen oder zu machen.'
 - id: koennen
   lemma: können
   pos: verb
-  layer: 1
+  layer: 6
   kind: defined
   freq_rank: 53
   forms:
@@ -1449,7 +1478,7 @@ entries:
   - könnte
   - könnten
   - gekonnt
-  definition: du machst es mit der Hand oder mit dem Auge, es geht.
+  definition: 'es geht für dich, etwas zu machen: du hast die Kraft, den Weg oder das Wissen dafür.'
 - id: helfen
   lemma: helfen
   pos: verb
@@ -1467,7 +1496,7 @@ entries:
 - id: suchen
   lemma: suchen
   pos: verb
-  layer: 1
+  layer: 9
   kind: defined
   freq_rank: null
   forms:
@@ -1477,7 +1506,7 @@ entries:
   - sucht
   - suchte
   - gesucht
-  definition: mit den Augen gehen und etwas nicht sehen, und gehen.
+  definition: 'etwas, das weg ist, wieder sehen und haben wollen: du siehst überall nach und fragst, wo es ist.'
 - id: kaufen
   lemma: kaufen
   pos: verb
@@ -1509,7 +1538,7 @@ entries:
 - id: spielen
   lemma: spielen
   pos: verb
-  layer: 1
+  layer: 10
   kind: defined
   freq_rank: 341
   forms:
@@ -1519,7 +1548,7 @@ entries:
   - spielt
   - spielte
   - gespielt
-  definition: ein Kind macht etwas Gutes mit einem Tier oder mit der Hand.
+  definition: etwas nur aus Spaß und Freude machen, nicht als Arbeit — wie Kinder zusammen oder mit Musik.
 - id: stehen
   lemma: stehen
   pos: verb
@@ -1538,8 +1567,8 @@ entries:
 - id: liegen
   lemma: liegen
   pos: verb
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 261
   forms:
   - liegen
@@ -1549,7 +1578,9 @@ entries:
   - lag
   - lagen
   - gelegen
-  definition: auf dem Haus oder auf etwas sein und nicht gehen.
+  emoji: 🛌
+  diagram: diagrams/liegen.svg
+  example: Das Buch liegt auf dem Stuhl.
 - id: halten
   lemma: halten
   pos: verb
@@ -1567,8 +1598,8 @@ entries:
 - id: zeigen
   lemma: zeigen
   pos: verb
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 399
   forms:
   - zeigen
@@ -1577,7 +1608,8 @@ entries:
   - zeigt
   - zeigte
   - gezeigt
-  definition: mit der Hand zu etwas gehen, und du siehst es.
+  emoji: 👉
+  example: Sie zeigt auf den Baum.
 - id: bringen
   lemma: bringen
   pos: verb
@@ -1650,8 +1682,8 @@ entries:
 - id: lachen
   lemma: lachen
   pos: verb
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - lachen
@@ -1660,7 +1692,8 @@ entries:
   - lacht
   - lachte
   - gelacht
-  definition: ein Mensch hat Gutes in ihm und gibt es.
+  emoji: 😄
+  example: Das Kind lacht.
 - id: weinen
   lemma: weinen
   pos: verb
@@ -1678,8 +1711,8 @@ entries:
 - id: hoeren
   lemma: hören
   pos: verb
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - hören
@@ -1688,13 +1721,14 @@ entries:
   - hört
   - hörte
   - gehört
-  definition: nicht mit dem Auge sehen; ein Mensch oder ein Tier macht etwas und du
-    hast es in dir.
+  emoji: 👂
+  diagram: diagrams/hoeren.svg
+  example: Ich höre mit dem Ohr.
 - id: sprechen
   lemma: sprechen
   pos: verb
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - sprechen
@@ -1703,7 +1737,9 @@ entries:
   - spricht
   - sprach
   - gesprochen
-  definition: 'ein Mensch zu einem Menschen: ja, nein, was.'
+  emoji: 🗣️
+  diagram: diagrams/sprechen.svg
+  example: Wir sprechen mit dem Mund.
 - id: fragen_verb
   lemma: fragen
   pos: verb
@@ -1721,14 +1757,14 @@ entries:
 - id: passieren
   lemma: passieren
   pos: verb
-  layer: 1
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
   - passieren
   - passiert
   - passierte
-  definition: etwas geht und ist da.
+  definition: 'etwas Neues kommt in der Zeit und ist dann da: man sieht es und fragt, was da ist.'
 - id: lieben
   lemma: lieben
   pos: verb
@@ -1774,7 +1810,7 @@ entries:
 - id: oeffnen
   lemma: öffnen
   pos: verb
-  layer: 1
+  layer: 2
   kind: defined
   freq_rank: null
   forms:
@@ -1784,11 +1820,11 @@ entries:
   - öffnet
   - öffnete
   - geöffnet
-  definition: etwas an dem Haus machen, und du gehst in das Haus.
+  definition: etwas offen machen, wie eine Tür, ein Fenster oder ein Buch.
 - id: schliessen
   lemma: schließen
   pos: verb
-  layer: 1
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -1797,7 +1833,7 @@ entries:
   - schließt
   - schloss
   - geschlossen
-  definition: etwas an dem Haus machen, und du gehst nicht in das Haus.
+  definition: eine Tür, ein Fenster oder ein Buch zu machen, so dass es nicht mehr offen ist.
 - id: bezahlen
   lemma: bezahlen
   pos: verb
@@ -1828,7 +1864,7 @@ entries:
 - id: lernen
   lemma: lernen
   pos: verb
-  layer: 1
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -1838,11 +1874,11 @@ entries:
   - lernt
   - lernte
   - gelernt
-  definition: sehen und machen und in dir haben.
+  definition: etwas Neues hören, sehen oder lesen, bis du es im Kopf hast und weißt oder kannst.
 - id: lesen
   lemma: lesen
   pos: verb
-  layer: 1
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -1851,7 +1887,7 @@ entries:
   - liest
   - las
   - gelesen
-  definition: mit den Augen auf etwas gehen und es in dir sehen.
+  definition: mit den Augen auf Wörter in einem Buch sehen und ihren Sinn im Kopf haben.
 - id: schreiben
   lemma: schreiben
   pos: verb
@@ -1869,7 +1905,7 @@ entries:
 - id: fahren
   lemma: fahren
   pos: verb
-  layer: 1
+  layer: 2
   kind: defined
   freq_rank: null
   forms:
@@ -1879,7 +1915,7 @@ entries:
   - fährt
   - fuhr
   - gefahren
-  definition: nicht zu dem Haus gehen, mit einem großen Etwas gehen.
+  definition: mit einem Auto schnell von hier zu einem anderen Ort gehen, nicht zu Fuß.
 - id: schoen
   lemma: schön
   pos: adj
@@ -1966,8 +2002,8 @@ entries:
 - id: schnell
   lemma: schnell
   pos: adj
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 290
   forms:
   - schnell
@@ -1975,19 +2011,23 @@ entries:
   - schnellen
   - schneller
   - schnelles
-  definition: 'in kleinem Tag? Nein: von hier zu da gehen, nicht klein.'
+  emoji: ⚡
+  diagram: diagrams/schnell.svg
+  example: Das Auto geht schnell.
 - id: langsam
   lemma: langsam
   pos: adj
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - langsam
   - langsame
   - langsamen
   - langsamer
-  definition: gehen und gehen und nicht da sein.
+  emoji: 🐢
+  diagram: diagrams/langsam.svg
+  example: Das Kind geht langsam.
 - id: hell
   lemma: hell
   pos: adj
@@ -2004,8 +2044,8 @@ entries:
 - id: warm
   lemma: warm
   pos: adj
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - warm
@@ -2013,12 +2053,14 @@ entries:
   - warmen
   - warmer
   - warmes
-  definition: gut und mit der Sonne auf der Hand.
+  emoji: 🔥
+  diagram: diagrams/warm.svg
+  example: Die Sonne ist warm.
 - id: kalt
   lemma: kalt
   pos: adj
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - kalt
@@ -2026,12 +2068,14 @@ entries:
   - kalten
   - kalter
   - kaltes
-  definition: nicht mit der Sonne; Wasser in der Nacht.
+  emoji: ❄️
+  diagram: diagrams/kalt.svg
+  example: Das Wasser in der Nacht ist kalt.
 - id: offen
   lemma: offen
   pos: adj
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - offen
@@ -2039,11 +2083,13 @@ entries:
   - offenen
   - offener
   - offenes
-  definition: du gehst in das Haus, nicht nicht in das Haus.
+  emoji: 🚪
+  diagram: diagrams/offen.svg
+  example: Das Haus ist offen.
 - id: richtig
   lemma: richtig
   pos: adj
-  layer: 1
+  layer: 8
   kind: defined
   freq_rank: 244
   forms:
@@ -2052,11 +2098,11 @@ entries:
   - richtigen
   - richtiger
   - richtiges
-  definition: gut und ja.
+  definition: so wie es wirklich ist oder wie eine gute Antwort auf eine Frage ist; ja, nicht anders.
 - id: falsch
   lemma: falsch
   pos: adj
-  layer: 1
+  layer: 9
   kind: defined
   freq_rank: null
   forms:
@@ -2065,12 +2111,12 @@ entries:
   - falschen
   - falscher
   - falsches
-  definition: nicht gut und nein.
+  definition: 'nicht richtig: eine Antwort oder eine Sache, die nicht so ist, wie sie wirklich ist.'
 - id: leicht
   lemma: leicht
   pos: adj
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 491
   forms:
   - leicht
@@ -2078,12 +2124,14 @@ entries:
   - leichten
   - leichter
   - leichtes
-  definition: ein kleines Kind nimmt es in die Hand.
+  emoji: 🪶
+  diagram: diagrams/leicht.svg
+  example: Das Buch ist leicht.
 - id: schwer
   lemma: schwer
   pos: adj
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 446
   forms:
   - schwer
@@ -2091,7 +2139,9 @@ entries:
   - schweren
   - schwerer
   - schweres
-  definition: ein kleines Kind nimmt es nicht in die Hand.
+  emoji: 🏋️
+  diagram: diagrams/schwer.svg
+  example: Der Baum ist schwer.
 - id: hoch
   lemma: hoch
   pos: adj
@@ -2108,8 +2158,8 @@ entries:
 - id: tief
   lemma: tief
   pos: adj
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - tief
@@ -2117,11 +2167,13 @@ entries:
   - tiefen
   - tiefer
   - tiefes
-  definition: groß nicht zu der Sonne.
+  emoji: ⬇️
+  diagram: diagrams/tief.svg
+  example: Das Wasser ist tief.
 - id: stark
   lemma: stark
   pos: adj
-  layer: 1
+  layer: 5
   kind: defined
   freq_rank: 454
   forms:
@@ -2130,11 +2182,11 @@ entries:
   - starken
   - starker
   - starkes
-  definition: ein Mann nimmt etwas Großes in die Hand.
+  definition: 'mit viel Kraft: jemand nimmt oder trägt etwas Schweres leicht.'
 - id: frei
   lemma: frei
   pos: adj
-  layer: 1
+  layer: 10
   kind: defined
   freq_rank: null
   forms:
@@ -2143,7 +2195,7 @@ entries:
   - freien
   - freier
   - freies
-  definition: 'gehen, wo du gehen? Nein: gehen zu dem Haus oder zu dem Baum.'
+  definition: nicht in einem Raum geschlossen; niemand hält dich fest, du kannst gehen und tun, was du willst.
 - id: ding
   lemma: Ding
   pos: noun
@@ -2170,13 +2222,13 @@ entries:
 - id: zeit
   lemma: Zeit
   pos: noun
-  layer: 1
+  layer: 3
   kind: defined
   freq_rank: 101
   forms:
   - Zeit
   - Zeiten
-  definition: Tag und Nacht, und Tag und Nacht.
+  definition: 'was die Uhr zeigt und was immer geht: Tag und Nacht, heute, gestern und morgen.'
 - id: welt
   lemma: Welt
   pos: noun
@@ -2213,7 +2265,7 @@ entries:
 - id: land
   lemma: Land
   pos: noun
-  layer: 1
+  layer: 3
   kind: defined
   freq_rank: 313
   forms:
@@ -2221,7 +2273,7 @@ entries:
   - Länder
   - Ländern
   - Landes
-  definition: Baum und Baum, Haus und Haus, und Wasser.
+  definition: ein großer Raum auf der Welt, wie Deutschland, mit Städten, Menschen, Bäumen und Wasser.
 - id: teil
   lemma: Teil
   pos: noun
@@ -2237,28 +2289,28 @@ entries:
 - id: freude
   lemma: Freude
   pos: noun
-  layer: 1
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
   - Freude
   - Freuden
-  definition: das Gute in dir.
+  definition: das Gute und Warme in dir und im Herzen, wenn etwas Schönes passiert und du lachen willst.
 - id: name
   lemma: Name
   pos: noun
-  layer: 1
+  layer: 4
   kind: defined
   freq_rank: 380
   forms:
   - Name
   - Namen
   - Namens
-  definition: 'was ein Mensch oder ein Tier ist: wer ist da?'
+  definition: ein Wort für einen Menschen, ein Tier oder ein Land (wie Deutschland); jeder Mensch hat es.
 - id: wort
   lemma: Wort
   pos: noun
-  layer: 1
+  layer: 2
   kind: defined
   freq_rank: null
   forms:
@@ -2267,19 +2319,20 @@ entries:
   - Worte
   - Worten
   - Wortes
-  definition: das, was ein Mensch zu einem Menschen gibt.
+  definition: ein kleines Teil von dem, was ein Mensch spricht oder schreibt — wie Haus, Baum oder gut.
 - id: buch
   lemma: Buch
   pos: noun
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - Buch
   - Bücher
   - Büchern
   - Buchs
-  definition: etwas in der Hand zu dem Sehen.
+  emoji: 📖
+  example: Das Kind sieht in ein Buch.
 - id: tisch
   lemma: Tisch
   pos: noun
@@ -2294,13 +2347,14 @@ entries:
 - id: stuhl
   lemma: Stuhl
   pos: noun
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - Stuhl
   - Stühle
-  definition: 'etwas in dem Haus: ein Mensch ist auf ihm.'
+  emoji: 🪑
+  example: Der Stuhl ist in dem Haus.
 - id: tuer
   lemma: Tür
   pos: noun
@@ -2334,13 +2388,13 @@ entries:
 - id: zimmer
   lemma: Zimmer
   pos: noun
-  layer: 1
+  layer: 3
   kind: defined
   freq_rank: null
   forms:
   - Zimmer
   - Zimmern
-  definition: 'in dem Haus: da ist ein Mensch.'
+  definition: ein Teil in einem Haus mit Wand an jeder Seite, einer Tür und oft einem Fenster, einem Tisch oder einem Bett.
 - id: kopf
   lemma: Kopf
   pos: noun
@@ -2356,14 +2410,15 @@ entries:
 - id: herz
   lemma: Herz
   pos: noun
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - Herz
   - Herzen
   - Herzens
-  definition: in dem Menschen; es ist gut und gibt dem Menschen das Sein.
+  emoji: ❤️
+  example: Das Herz in dem Menschen.
 - id: koerper
   lemma: Körper
   pos: noun
@@ -2377,23 +2432,25 @@ entries:
 - id: mund
   lemma: Mund
   pos: noun
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - Mund
   - Münder
-  definition: 'in dem Menschen: Essen und Wasser gehen in ihn.'
+  emoji: 👄
+  example: Das Essen geht in den Mund.
 - id: ohr
   lemma: Ohr
   pos: noun
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - Ohr
   - Ohren
-  definition: an dem Menschen, nicht das Auge.
+  emoji: 👂
+  example: Ich höre mit dem Ohr.
 - id: fuss
   lemma: Fuß
   pos: noun
@@ -2418,22 +2475,22 @@ entries:
 - id: luft
   lemma: Luft
   pos: noun
-  layer: 1
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
   - Luft
-  definition: das, was an dir und auf dir ist; du siehst es nicht.
+  definition: das um uns und über dem Land, das man nicht sieht, aber im Körper und im Mund braucht, um zu leben.
 - id: kraft
   lemma: Kraft
   pos: noun
-  layer: 1
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
   - Kraft
   - Kräfte
-  definition: das in der Hand und in dem Menschen, das groß macht.
+  definition: 'das im Körper und in den Händen: ein Mensch nimmt oder hält so etwas Schweres leicht.'
 - id: ruhe
   lemma: Ruhe
   pos: noun
@@ -2446,7 +2503,7 @@ entries:
 - id: sinn
   lemma: Sinn
   pos: noun
-  layer: 1
+  layer: 6
   kind: defined
   freq_rank: null
   forms:
@@ -2454,7 +2511,8 @@ entries:
   - Sinne
   - Sinnen
   - Sinns
-  definition: was etwas für dich ist und macht.
+  definition: der Grund und das, was ein Wort oder eine Sache sagt — auch wie das Sehen mit dem Auge oder das Hören mit dem
+    Ohr.
 - id: freund
   lemma: Freund
   pos: noun
@@ -2552,13 +2610,13 @@ entries:
 - id: boden
   lemma: Boden
   pos: noun
-  layer: 1
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
   - Boden
   - Böden
-  definition: da, wo das Haus und der Baum sind.
+  definition: 'unten in einem Zimmer oder unter den Bäumen: darauf gehst und stehst du.'
 - id: bett
   lemma: Bett
   pos: noun
@@ -2572,13 +2630,14 @@ entries:
 - id: brot
   lemma: Brot
   pos: noun
-  layer: 1
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: null
   forms:
   - Brot
   - Brote
-  definition: ein gutes Essen.
+  emoji: 🍞
+  example: Ich nehme ein Brot zum Essen.
 - id: farbe
   lemma: Farbe
   pos: noun
@@ -2628,7 +2687,7 @@ entries:
 - id: solcher
   lemma: solcher
   pos: det
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 398
   forms:
@@ -2653,7 +2712,7 @@ entries:
 - id: mehrere
   lemma: mehrere
   pos: det
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 492
   forms:
@@ -2683,7 +2742,7 @@ entries:
 - id: wegen
   lemma: wegen
   pos: prep
-  layer: 2
+  layer: 5
   kind: defined
   freq_rank: 202
   forms:
@@ -2701,7 +2760,7 @@ entries:
 - id: dass
   lemma: dass
   pos: conj
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 27
   forms:
@@ -2710,7 +2769,7 @@ entries:
 - id: ob
   lemma: ob
   pos: conj
-  layer: 2
+  layer: 6
   kind: defined
   freq_rank: 139
   forms:
@@ -2728,7 +2787,7 @@ entries:
 - id: doch
   lemma: doch
   pos: part
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 71
   forms:
@@ -2737,16 +2796,16 @@ entries:
 - id: mal
   lemma: mal
   pos: part
-  layer: 2
+  layer: 8
   kind: defined
   freq_rank: 65
   forms:
   - mal
-  definition: ein Teil in der Zeit, wenn etwas passiert.
+  definition: 'als kleines Wort in einer Bitte (wie: gib mir das doch!), oder um mit einer Zahl zu sagen, wie oft etwas passiert.'
 - id: bitte
   lemma: bitte
   pos: part
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 183
   forms:
@@ -2755,7 +2814,7 @@ entries:
 - id: danke
   lemma: danke
   pos: part
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 212
   forms:
@@ -2777,16 +2836,16 @@ entries:
 - id: also
   lemma: also
   pos: adv
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 98
   forms:
   - also
-  definition: weil das so war, ist es jetzt so.
+  definition: 'wie deshalb oder nun: man denkt kurz nach und sagt dann, was folgt oder was man will.'
 - id: damit
   lemma: damit
   pos: adv
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 107
   forms:
@@ -2804,7 +2863,7 @@ entries:
 - id: dabei
   lemma: dabei
   pos: adv
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 151
   forms:
@@ -2813,7 +2872,7 @@ entries:
 - id: gerade
   lemma: gerade
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 155
   forms:
@@ -2835,7 +2894,7 @@ entries:
 - id: wirklich
   lemma: wirklich
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 169
   forms:
@@ -2845,7 +2904,7 @@ entries:
 - id: wohl
   lemma: wohl
   pos: adv
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 174
   forms:
@@ -2854,7 +2913,7 @@ entries:
 - id: vielleicht
   lemma: vielleicht
   pos: adv
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 177
   forms:
@@ -2872,7 +2931,7 @@ entries:
 - id: dafuer
   lemma: dafür
   pos: adv
-  layer: 2
+  layer: 1
   kind: defined
   freq_rank: 191
   forms:
@@ -2881,7 +2940,7 @@ entries:
 - id: einmal
   lemma: einmal
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 204
   forms:
@@ -2890,14 +2949,14 @@ entries:
 - id: genau
   lemma: genau
   pos: adv
-  layer: 2
+  layer: 11
   kind: defined
   freq_rank: 211
   forms:
   - genau
   - genaue
   - genaues
-  definition: ganz richtig, nicht nur ein wenig.
+  definition: 'auf den Punkt richtig, mit keinem Fehler: nicht nur fast oder ein bisschen anders.'
 - id: davon
   lemma: davon
   pos: adv
@@ -2910,7 +2969,7 @@ entries:
 - id: zurueck
   lemma: zurück
   pos: adv
-  layer: 2
+  layer: 9
   kind: defined
   freq_rank: 254
   forms:
@@ -2937,7 +2996,7 @@ entries:
 - id: spaeter
   lemma: später
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 296
   forms:
@@ -2947,7 +3006,7 @@ entries:
 - id: gerne
   lemma: gerne
   pos: adv
-  layer: 2
+  layer: 8
   kind: defined
   freq_rank: 300
   forms:
@@ -2957,7 +3016,7 @@ entries:
 - id: besonders
   lemma: besonders
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 320
   forms:
@@ -2985,7 +3044,7 @@ entries:
 - id: sonst
   lemma: sonst
   pos: adv
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 334
   forms:
@@ -2994,7 +3053,7 @@ entries:
 - id: deshalb
   lemma: deshalb
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 356
   forms:
@@ -3003,7 +3062,7 @@ entries:
 - id: leider
   lemma: leider
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 367
   forms:
@@ -3012,7 +3071,7 @@ entries:
 - id: daran
   lemma: daran
   pos: adv
-  layer: 2
+  layer: 1
   kind: defined
   freq_rank: 382
   forms:
@@ -3021,7 +3080,7 @@ entries:
 - id: allein
   lemma: allein
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 391
   forms:
@@ -3041,7 +3100,7 @@ entries:
 - id: anders
   lemma: anders
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 401
   forms:
@@ -3050,7 +3109,7 @@ entries:
 - id: bald
   lemma: bald
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 417
   forms:
@@ -3059,7 +3118,7 @@ entries:
 - id: lieber
   lemma: lieber
   pos: adv
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 420
   forms:
@@ -3068,7 +3127,7 @@ entries:
 - id: sofort
   lemma: sofort
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 423
   forms:
@@ -3077,7 +3136,7 @@ entries:
 - id: danach
   lemma: danach
   pos: adv
-  layer: 2
+  layer: 5
   kind: defined
   freq_rank: 428
   forms:
@@ -3086,7 +3145,7 @@ entries:
 - id: endlich
   lemma: endlich
   pos: adv
-  layer: 2
+  layer: 5
   kind: defined
   freq_rank: 440
   forms:
@@ -3095,12 +3154,12 @@ entries:
 - id: bisschen
   lemma: bisschen
   pos: adv
-  layer: 2
+  layer: 6
   kind: defined
   freq_rank: 500
   forms:
   - bisschen
-  definition: sehr wenig; ein kleiner Teil.
+  definition: 'nur ein ganz kleiner Teil oder ein kleines Stück von etwas: wenig, aber mehr als nichts.'
 - id: gestern
   lemma: gestern
   pos: adv
@@ -3113,7 +3172,7 @@ entries:
 - id: frueher
   lemma: früher
   pos: adv
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
@@ -3123,7 +3182,7 @@ entries:
 - id: werden
   lemma: werden
   pos: verb
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 43
   forms:
@@ -3141,7 +3200,7 @@ entries:
 - id: muessen
   lemma: müssen
   pos: verb
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 83
   forms:
@@ -3157,7 +3216,7 @@ entries:
 - id: sollen
   lemma: sollen
   pos: verb
-  layer: 2
+  layer: 9
   kind: defined
   freq_rank: 121
   forms:
@@ -3168,11 +3227,11 @@ entries:
   - sollte
   - sollten
   - gesollt
-  definition: 'ein Mensch sagt zu dir: mach das.'
+  definition: 'wie müssen, aber leichter: ein anderer Mensch oder eine Regel will, dass du etwas machst.'
 - id: lassen
   lemma: lassen
   pos: verb
-  layer: 2
+  layer: 5
   kind: defined
   freq_rank: 162
   forms:
@@ -3187,7 +3246,7 @@ entries:
 - id: duerfen
   lemma: dürfen
   pos: verb
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 293
   forms:
@@ -3197,11 +3256,11 @@ entries:
   - dürft
   - durfte
   - gedurft
-  definition: ein Mensch sagt ja zu dir; du kannst es machen.
+  definition: 'wie können, aber weil jemand ja sagt und nicht nein: ein Mensch lässt dich es machen.'
 - id: moegen
   lemma: mögen
   pos: verb
-  layer: 2
+  layer: 11
   kind: defined
   freq_rank: 301
   forms:
@@ -3216,7 +3275,7 @@ entries:
 - id: heissen
   lemma: heißen
   pos: verb
-  layer: 2
+  layer: 5
   kind: defined
   freq_rank: 308
   forms:
@@ -3243,7 +3302,7 @@ entries:
 - id: glauben
   lemma: glauben
   pos: verb
-  layer: 2
+  layer: 9
   kind: defined
   freq_rank: 359
   forms:
@@ -3257,7 +3316,7 @@ entries:
 - id: brauchen
   lemma: brauchen
   pos: verb
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 474
   forms:
@@ -3285,7 +3344,7 @@ entries:
 - id: verstehen
   lemma: verstehen
   pos: verb
-  layer: 2
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -3299,7 +3358,7 @@ entries:
 - id: laufen
   lemma: laufen
   pos: verb
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
@@ -3313,7 +3372,7 @@ entries:
 - id: reden
   lemma: reden
   pos: verb
-  layer: 2
+  layer: 1
   kind: defined
   freq_rank: null
   forms:
@@ -3327,7 +3386,7 @@ entries:
 - id: setzen
   lemma: setzen
   pos: verb
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
@@ -3340,7 +3399,7 @@ entries:
 - id: bewegen
   lemma: bewegen
   pos: verb
-  layer: 2
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -3349,7 +3408,7 @@ entries:
   - bewegst
   - bewegt
   - bewegte
-  definition: nicht stehen bleiben; von hier nach da gehen.
+  definition: nicht ruhig an einem Ort bleiben; die Hand, den Fuß oder ein Ding nach links, rechts, oben oder unten bringen.
 - id: folgen_verb
   lemma: folgen
   pos: verb
@@ -3380,7 +3439,7 @@ entries:
 - id: deutsch
   lemma: deutsch
   pos: adj
-  layer: 2
+  layer: 5
   kind: defined
   freq_rank: 197
   forms:
@@ -3389,11 +3448,11 @@ entries:
   - deutschen
   - deutscher
   - deutsches
-  definition: wie die Menschen in einem Land sprechen und leben.
+  definition: aus Deutschland; wie das Land, die Menschen und die Sprache in Deutschland.
 - id: gleich
   lemma: gleich
   pos: adj
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 234
   forms:
@@ -3406,7 +3465,7 @@ entries:
 - id: sicher
   lemma: sicher
   pos: adj
-  layer: 2
+  layer: 10
   kind: defined
   freq_rank: 270
   forms:
@@ -3432,7 +3491,7 @@ entries:
 - id: moeglich
   lemma: möglich
   pos: adj
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 353
   forms:
@@ -3445,7 +3504,7 @@ entries:
 - id: weit
   lemma: weit
   pos: adj
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: 355
   forms:
@@ -3457,7 +3516,7 @@ entries:
 - id: laut_adj
   lemma: laut
   pos: adj
-  layer: 2
+  layer: 6
   kind: defined
   freq_rank: null
   forms:
@@ -3469,7 +3528,7 @@ entries:
 - id: voll
   lemma: voll
   pos: adj
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
@@ -3508,7 +3567,7 @@ entries:
 - id: geschlossen
   lemma: geschlossen
   pos: adj
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -3532,7 +3591,7 @@ entries:
 - id: blau
   lemma: blau
   pos: adj
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -3545,7 +3604,7 @@ entries:
 - id: weiss_adj
   lemma: weiß
   pos: adj
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -3584,7 +3643,7 @@ entries:
 - id: hart
   lemma: hart
   pos: adj
-  layer: 2
+  layer: 1
   kind: defined
   freq_rank: null
   forms:
@@ -3597,7 +3656,7 @@ entries:
 - id: gesund
   lemma: gesund
   pos: adj
-  layer: 2
+  layer: 6
   kind: defined
   freq_rank: null
   forms:
@@ -3609,7 +3668,7 @@ entries:
 - id: gluecklich
   lemma: glücklich
   pos: adj
-  layer: 2
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -3620,7 +3679,7 @@ entries:
 - id: muede
   lemma: müde
   pos: adj
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -3663,7 +3722,7 @@ entries:
 - id: arbeit
   lemma: Arbeit
   pos: noun
-  layer: 2
+  layer: 8
   kind: defined
   freq_rank: 246
   forms:
@@ -3673,7 +3732,7 @@ entries:
 - id: frage
   lemma: Frage
   pos: noun
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 251
   forms:
@@ -3715,7 +3774,7 @@ entries:
 - id: grund
   lemma: Grund
   pos: noun
-  layer: 2
+  layer: 5
   kind: defined
   freq_rank: 378
   forms:
@@ -3727,18 +3786,19 @@ entries:
 - id: beispiel
   lemma: Beispiel
   pos: noun
-  layer: 2
+  layer: 8
   kind: defined
   freq_rank: 389
   forms:
   - Beispiel
   - Beispiele
   - Beispielen
-  definition: ein Ding, das dir zeigt, wie etwas ist.
+  definition: ein Fall, der dir deutlich zeigt, wie etwas ist oder was ein Wort bedeutet — wie Haus für ein großes Ding oder
+    Deutschland für ein Land.
 - id: schule
   lemma: Schule
   pos: noun
-  layer: 2
+  layer: 9
   kind: defined
   freq_rank: 397
   forms:
@@ -3748,7 +3808,7 @@ entries:
 - id: musik
   lemma: Musik
   pos: noun
-  layer: 2
+  layer: 8
   kind: defined
   freq_rank: 412
   forms:
@@ -3757,13 +3817,14 @@ entries:
 - id: auto
   lemma: Auto
   pos: noun
-  layer: 2
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 426
   forms:
   - Auto
   - Autos
-  definition: ein großes Ding, mit dem Menschen schnell fahren.
+  emoji: 🚗
+  example: Das Auto geht schnell.
 - id: strasse
   lemma: Straße
   pos: noun
@@ -3778,7 +3839,7 @@ entries:
 - id: hilfe
   lemma: Hilfe
   pos: noun
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: 490
   forms:
@@ -3808,7 +3869,7 @@ entries:
 - id: spass
   lemma: Spaß
   pos: noun
-  layer: 2
+  layer: 9
   kind: defined
   freq_rank: null
   forms:
@@ -3838,7 +3899,7 @@ entries:
 - id: ziel
   lemma: Ziel
   pos: noun
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -3849,7 +3910,7 @@ entries:
 - id: blick
   lemma: Blick
   pos: noun
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -3859,7 +3920,7 @@ entries:
 - id: moment
   lemma: Moment
   pos: noun
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
@@ -3890,7 +3951,7 @@ entries:
 - id: sorge
   lemma: Sorge
   pos: noun
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -3900,17 +3961,17 @@ entries:
 - id: sprache
   lemma: Sprache
   pos: noun
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
   - Sprache
   - Sprachen
-  definition: die Wörter, die Menschen sprechen.
+  definition: wie die Menschen in einem Land sprechen und schreiben, wie in Deutschland.
 - id: gefuehl
   lemma: Gefühl
   pos: noun
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -3918,12 +3979,11 @@ entries:
   - Gefühle
   - Gefühlen
   - Gefühls
-  definition: Das, was in dir passiert, wenn du etwas siehst. Es kommt einfach. Manchmal
-    ist es gut. Manchmal ist es schlecht.
+  definition: Das, was in dir passiert, wenn du etwas siehst. Es kommt einfach. Manchmal ist es gut. Manchmal ist es schlecht.
 - id: antwort
   lemma: Antwort
   pos: noun
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -3954,7 +4014,7 @@ entries:
 - id: stimme
   lemma: Stimme
   pos: noun
-  layer: 2
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -3974,7 +4034,7 @@ entries:
 - id: punkt
   lemma: Punkt
   pos: noun
-  layer: 2
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
@@ -4009,7 +4069,7 @@ entries:
 - id: meist
   lemma: meist
   pos: det
-  layer: 3
+  layer: 4
   kind: defined
   freq_rank: 479
   forms:
@@ -4020,7 +4080,7 @@ entries:
 - id: bis
   lemma: bis
   pos: prep
-  layer: 3
+  layer: 4
   kind: defined
   freq_rank: 70
   forms:
@@ -4059,7 +4119,7 @@ entries:
 - id: zehn
   lemma: zehn
   pos: num
-  layer: 3
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
@@ -4069,7 +4129,7 @@ entries:
 - id: fast
   lemma: fast
   pos: adv
-  layer: 3
+  layer: 4
   kind: defined
   freq_rank: 243
   forms:
@@ -4078,7 +4138,7 @@ entries:
 - id: kaum
   lemma: kaum
   pos: adv
-  layer: 3
+  layer: 4
   kind: defined
   freq_rank: 379
   forms:
@@ -4087,7 +4147,7 @@ entries:
 - id: genug
   lemma: genug
   pos: adv
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: 390
   forms:
@@ -4096,17 +4156,17 @@ entries:
 - id: natuerlich
   lemma: natürlich
   pos: adv
-  layer: 3
+  layer: 11
   kind: defined
   freq_rank: 222
   forms:
   - natürlich
   - natürliche
-  definition: so wie es immer ist, nicht anders.
+  definition: 'ja, ganz klar und sicher: so wie es in der Welt der Bäume, Tiere und Menschen immer ist und nicht anders.'
 - id: eigentlich
   lemma: eigentlich
   pos: adv
-  layer: 3
+  layer: 6
   kind: defined
   freq_rank: 242
   forms:
@@ -4125,7 +4185,7 @@ entries:
 - id: naehe
   lemma: Nähe
   pos: noun
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4134,7 +4194,7 @@ entries:
 - id: stellen
   lemma: stellen
   pos: verb
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: 370
   forms:
@@ -4162,7 +4222,7 @@ entries:
 - id: enden
   lemma: enden
   pos: verb
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4176,7 +4236,7 @@ entries:
 - id: aendern
   lemma: ändern
   pos: verb
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4190,7 +4250,7 @@ entries:
 - id: wachsen
   lemma: wachsen
   pos: verb
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4203,7 +4263,7 @@ entries:
 - id: kosten_verb
   lemma: kosten
   pos: verb
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -4215,7 +4275,7 @@ entries:
 - id: klar
   lemma: klar
   pos: adj
-  layer: 3
+  layer: 9
   kind: defined
   freq_rank: 257
   forms:
@@ -4228,7 +4288,7 @@ entries:
 - id: echt
   lemma: echt
   pos: adj
-  layer: 3
+  layer: 10
   kind: defined
   freq_rank: 394
   forms:
@@ -4241,7 +4301,7 @@ entries:
 - id: deutlich
   lemma: deutlich
   pos: adj
-  layer: 3
+  layer: 7
   kind: defined
   freq_rank: 429
   forms:
@@ -4253,7 +4313,7 @@ entries:
 - id: naechst
   lemma: nächste
   pos: adj
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: 436
   forms:
@@ -4265,7 +4325,7 @@ entries:
 - id: wichtig
   lemma: wichtig
   pos: adj
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: 447
   forms:
@@ -4278,7 +4338,7 @@ entries:
 - id: bekannt
   lemma: bekannt
   pos: adj
-  layer: 3
+  layer: 6
   kind: defined
   freq_rank: 463
   forms:
@@ -4290,7 +4350,7 @@ entries:
 - id: bestimmt
   lemma: bestimmt
   pos: adj
-  layer: 3
+  layer: 11
   kind: defined
   freq_rank: 485
   forms:
@@ -4301,7 +4361,7 @@ entries:
 - id: fest
   lemma: fest
   pos: adj
-  layer: 3
+  layer: 9
   kind: defined
   freq_rank: null
   forms:
@@ -4314,7 +4374,7 @@ entries:
 - id: verschieden
   lemma: verschieden
   pos: adj
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4326,7 +4386,7 @@ entries:
 - id: fertig
   lemma: fertig
   pos: adj
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -4337,7 +4397,7 @@ entries:
 - id: rot
   lemma: rot
   pos: adj
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -4350,7 +4410,7 @@ entries:
 - id: leise
   lemma: leise
   pos: adj
-  layer: 3
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -4361,7 +4421,7 @@ entries:
 - id: weich
   lemma: weich
   pos: adj
-  layer: 3
+  layer: 2
   kind: defined
   freq_rank: null
   forms:
@@ -4374,7 +4434,7 @@ entries:
 - id: krank
   lemma: krank
   pos: adj
-  layer: 3
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -4386,7 +4446,7 @@ entries:
 - id: traurig
   lemma: traurig
   pos: adj
-  layer: 3
+  layer: 9
   kind: defined
   freq_rank: null
   forms:
@@ -4397,7 +4457,7 @@ entries:
 - id: ruhig
   lemma: ruhig
   pos: adj
-  layer: 3
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -4408,7 +4468,7 @@ entries:
 - id: wahr
   lemma: wahr
   pos: adj
-  layer: 3
+  layer: 10
   kind: defined
   freq_rank: null
   forms:
@@ -4420,17 +4480,18 @@ entries:
 - id: uhr
   lemma: Uhr
   pos: noun
-  layer: 3
-  kind: defined
+  layer: 0
+  kind: seed
   freq_rank: 200
   forms:
   - Uhr
   - Uhren
-  definition: ein Ding, das dir zeigt, wie viel Zeit am Tag ist.
+  emoji: 🕒
+  example: Die Uhr an dem Haus.
 - id: recht_noun
   lemma: Recht
   pos: noun
-  layer: 3
+  layer: 9
   kind: defined
   freq_rank: 227
   forms:
@@ -4451,7 +4512,7 @@ entries:
 - id: fall
   lemma: Fall
   pos: noun
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: 266
   forms:
@@ -4463,7 +4524,7 @@ entries:
 - id: spiel
   lemma: Spiel
   pos: noun
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: 303
   forms:
@@ -4475,7 +4536,7 @@ entries:
 - id: liebe
   lemma: Liebe
   pos: noun
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: 309
   forms:
@@ -4484,7 +4545,7 @@ entries:
 - id: problem
   lemma: Problem
   pos: noun
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: 381
   forms:
@@ -4496,16 +4557,16 @@ entries:
 - id: dank
   lemma: Dank
   pos: noun
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: 406
   forms:
   - Dank
-  definition: gute Wörter für Hilfe oder für etwas Gutes.
+  definition: die guten Wörter und das Gefühl, wenn jemand dir Hilfe gibt und du danke sagst.
 - id: alter
   lemma: Alter
   pos: noun
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: 455
   forms:
@@ -4544,7 +4605,7 @@ entries:
 - id: glueck
   lemma: Glück
   pos: noun
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: 488
   forms:
@@ -4554,7 +4615,7 @@ entries:
 - id: maedchen
   lemma: Mädchen
   pos: noun
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4564,7 +4625,7 @@ entries:
 - id: zukunft
   lemma: Zukunft
   pos: noun
-  layer: 3
+  layer: 4
   kind: defined
   freq_rank: null
   forms:
@@ -4573,7 +4634,7 @@ entries:
 - id: form
   lemma: Form
   pos: noun
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4583,7 +4644,7 @@ entries:
 - id: angst
   lemma: Angst
   pos: noun
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -4593,7 +4654,7 @@ entries:
 - id: preis
   lemma: Preis
   pos: noun
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -4613,7 +4674,7 @@ entries:
 - id: fehler
   lemma: Fehler
   pos: noun
-  layer: 3
+  layer: 10
   kind: defined
   freq_rank: null
   forms:
@@ -4623,7 +4684,7 @@ entries:
 - id: regel
   lemma: Regel
   pos: noun
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -4633,7 +4694,7 @@ entries:
 - id: morgen_noun
   lemma: Morgen
   pos: noun
-  layer: 3
+  layer: 7
   kind: defined
   freq_rank: 333
   forms:
@@ -4647,12 +4708,11 @@ entries:
   freq_rank: 457
   forms:
   - gegenüber
-  definition: auf der anderen Seite von dem Weg oder dem Tisch, mit dem Gesicht zu
-    dir.
+  definition: auf der anderen Seite von dem Weg oder dem Tisch, mit dem Gesicht zu dir.
 - id: waehrend
   lemma: während
   pos: conj
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: 195
   forms:
@@ -4661,7 +4721,7 @@ entries:
 - id: nachdem
   lemma: nachdem
   pos: conj
-  layer: 3
+  layer: 6
   kind: defined
   freq_rank: 421
   forms:
@@ -4670,7 +4730,7 @@ entries:
 - id: bevor
   lemma: bevor
   pos: conj
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4679,7 +4739,7 @@ entries:
 - id: obwohl
   lemma: obwohl
   pos: conj
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4688,7 +4748,7 @@ entries:
 - id: erklaeren
   lemma: erklären
   pos: verb
-  layer: 3
+  layer: 9
   kind: defined
   freq_rank: null
   forms:
@@ -4701,7 +4761,7 @@ entries:
 - id: erzaehlen
   lemma: erzählen
   pos: verb
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4714,7 +4774,7 @@ entries:
 - id: versuchen
   lemma: versuchen
   pos: verb
-  layer: 3
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -4727,7 +4787,7 @@ entries:
 - id: bedeuten
   lemma: bedeuten
   pos: verb
-  layer: 3
+  layer: 7
   kind: defined
   freq_rank: null
   forms:
@@ -4739,7 +4799,7 @@ entries:
 - id: kennen
   lemma: kennen
   pos: verb
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -4753,7 +4813,7 @@ entries:
 - id: fallen
   lemma: fallen
   pos: verb
-  layer: 3
+  layer: 2
   kind: defined
   freq_rank: null
   forms:
@@ -4767,7 +4827,7 @@ entries:
 - id: ziehen
   lemma: ziehen
   pos: verb
-  layer: 3
+  layer: 9
   kind: defined
   freq_rank: null
   forms:
@@ -4781,7 +4841,7 @@ entries:
 - id: tragen
   lemma: tragen
   pos: verb
-  layer: 3
+  layer: 2
   kind: defined
   freq_rank: null
   forms:
@@ -4795,7 +4855,7 @@ entries:
 - id: nutzen
   lemma: nutzen
   pos: verb
-  layer: 3
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -4808,7 +4868,7 @@ entries:
 - id: minute
   lemma: Minute
   pos: noun
-  layer: 3
+  layer: 4
   kind: defined
   freq_rank: 360
   forms:
@@ -4828,7 +4888,7 @@ entries:
 - id: meinung
   lemma: Meinung
   pos: noun
-  layer: 3
+  layer: 10
   kind: defined
   freq_rank: null
   forms:
@@ -4838,7 +4898,7 @@ entries:
 - id: wohnung
   lemma: Wohnung
   pos: noun
-  layer: 3
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4848,7 +4908,7 @@ entries:
 - id: abend
   lemma: Abend
   pos: noun
-  layer: 3
+  layer: 7
   kind: defined
   freq_rank: 405
   forms:
@@ -4869,7 +4929,7 @@ entries:
 - id: seit
   lemma: seit
   pos: prep
-  layer: 4
+  layer: 5
   kind: defined
   freq_rank: 120
   forms:
@@ -4878,16 +4938,17 @@ entries:
 - id: erst
   lemma: erst
   pos: adv
-  layer: 4
+  layer: 8
   kind: defined
   freq_rank: 159
   forms:
   - erst
-  definition: nicht vor jetzt; hier und jetzt am Anfang.
+  definition: nicht schon früher, sondern nicht vor dieser Zeit (wie nicht vor jetzt oder nicht vor morgen); auch ganz am
+    Anfang.
 - id: rund
   lemma: rund
   pos: adj
-  layer: 4
+  layer: 6
   kind: defined
   freq_rank: 460
   forms:
@@ -4900,7 +4961,7 @@ entries:
 - id: wert
   lemma: Wert
   pos: noun
-  layer: 4
+  layer: 9
   kind: defined
   freq_rank: null
   forms:
@@ -4911,7 +4972,7 @@ entries:
 - id: warten
   lemma: warten
   pos: verb
-  layer: 4
+  layer: 5
   kind: defined
   freq_rank: null
   forms:
@@ -4925,7 +4986,7 @@ entries:
 - id: gewinnen
   lemma: gewinnen
   pos: verb
-  layer: 4
+  layer: 9
   kind: defined
   freq_rank: null
   forms:
@@ -4939,7 +5000,7 @@ entries:
 - id: verlieren
   lemma: verlieren
   pos: verb
-  layer: 4
+  layer: 2
   kind: defined
   freq_rank: null
   forms:
@@ -4953,7 +5014,7 @@ entries:
 - id: hoffen
   lemma: hoffen
   pos: verb
-  layer: 4
+  layer: 10
   kind: defined
   freq_rank: null
   forms:
@@ -4967,7 +5028,7 @@ entries:
 - id: fehlen
   lemma: fehlen
   pos: verb
-  layer: 4
+  layer: 8
   kind: defined
   freq_rank: null
   forms:
@@ -4981,7 +5042,7 @@ entries:
 - id: trotzdem
   lemma: trotzdem
   pos: adv
-  layer: 4
+  layer: 6
   kind: defined
   freq_rank: 483
   forms:
@@ -4990,7 +5051,7 @@ entries:
 - id: stunde
   lemma: Stunde
   pos: noun
-  layer: 4
+  layer: 5
   kind: defined
   freq_rank: 387
   forms:
@@ -5000,7 +5061,7 @@ entries:
 - id: geschichte
   lemma: Geschichte
   pos: noun
-  layer: 4
+  layer: 6
   kind: defined
   freq_rank: 321
   forms:
@@ -5010,7 +5071,7 @@ entries:
 - id: mitte
   lemma: Mitte
   pos: noun
-  layer: 4
+  layer: 12
   kind: defined
   freq_rank: null
   forms:
@@ -5019,7 +5080,7 @@ entries:
 - id: tod
   lemma: Tod
   pos: noun
-  layer: 4
+  layer: 3
   kind: defined
   freq_rank: null
   forms:
@@ -5029,10 +5090,21 @@ entries:
 - id: kreis
   lemma: Kreis
   pos: noun
-  layer: 4
+  layer: 6
   kind: defined
   freq_rank: null
   forms:
   - Kreis
   - Kreise
   definition: eine Form wie die Sonne, ohne Ende.
+- id: deutschland
+  lemma: Deutschland
+  pos: noun
+  layer: 0
+  kind: seed
+  freq_rank: null
+  forms:
+  - Deutschland
+  - Deutschlands
+  emoji: 🇩🇪
+  example: Das Haus ist in Deutschland.

@@ -456,3 +456,4 @@ entries:
   - { id: leben_noun, lemma: Leben, pos: noun, freq_rank: 132, forms: [Leben, Lebens] }
   - { id: ruhe, lemma: Ruhe, pos: noun, freq_rank: null, forms: [Ruhe] }
   - { id: morgen_noun, lemma: Morgen, pos: noun, freq_rank: 333, forms: [Morgen] }
+  - { id: deutschland, lemma: Deutschland, pos: noun, freq_rank: null, forms: [Deutschland, Deutschlands] }
