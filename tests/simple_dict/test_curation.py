@@ -34,7 +34,7 @@ def test_source_top500_exists_and_has_expected_shape() -> None:
 
 def test_core_wordlist_count_schema_and_essential_words() -> None:
     entries = curate_wordlist.load_wordlist(DATA_DIR / "core_wordlist.yaml")
-    assert 420 <= len(entries) <= 450
+    assert 600 <= len(entries) <= 660
 
     seen_ids: set[str] = set()
     lemmas: set[str] = set()

@@ -21,7 +21,7 @@ import curate_wordlist  # noqa: E402
 def test_dictionary_completeness_layers_and_dag() -> None:
     entries = load_entries(DATA_DIR / "dictionary.yaml")
     report = validate_dictionary(entries, check_examples=False, static_dir=STATIC_DIR)
-    assert 420 <= report.entry_count <= 450
+    assert 600 <= report.entry_count <= 660
     assert 80 <= report.seed_count <= 95
     assert report.max_layer >= 2
 

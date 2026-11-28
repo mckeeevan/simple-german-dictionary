@@ -1,0 +1,5002 @@
+[
+  {
+    "rank": 1,
+    "token": "die",
+    "zipf": 7.48
+  },
+  {
+    "rank": 2,
+    "token": "der",
+    "zipf": 7.46
+  },
+  {
+    "rank": 3,
+    "token": "und",
+    "zipf": 7.42
+  },
+  {
+    "rank": 4,
+    "token": "in",
+    "zipf": 7.24
+  },
+  {
+    "rank": 5,
+    "token": "das",
+    "zipf": 7.16
+  },
+  {
+    "rank": 6,
+    "token": "ich",
+    "zipf": 7.08
+  },
+  {
+    "rank": 7,
+    "token": "ist",
+    "zipf": 7.08
+  },
+  {
+    "rank": 8,
+    "token": "nicht",
+    "zipf": 7.01
+  },
+  {
+    "rank": 9,
+    "token": "zu",
+    "zipf": 7.01
+  },
+  {
+    "rank": 10,
+    "token": "den",
+    "zipf": 7.0
+  },
+  {
+    "rank": 11,
+    "token": "von",
+    "zipf": 6.99
+  },
+  {
+    "rank": 12,
+    "token": "mit",
+    "zipf": 6.98
+  },
+  {
+    "rank": 13,
+    "token": "es",
+    "zipf": 6.94
+  },
+  {
+    "rank": 14,
+    "token": "ein",
+    "zipf": 6.91
+  },
+  {
+    "rank": 15,
+    "token": "auf",
+    "zipf": 6.89
+  },
+  {
+    "rank": 16,
+    "token": "für",
+    "zipf": 6.88
+  },
+  {
+    "rank": 17,
+    "token": "im",
+    "zipf": 6.86
+  },
+  {
+    "rank": 18,
+    "token": "sie",
+    "zipf": 6.82
+  },
+  {
+    "rank": 19,
+    "token": "eine",
+    "zipf": 6.8
+  },
+  {
+    "rank": 20,
+    "token": "sich",
+    "zipf": 6.79
+  },
+  {
+    "rank": 21,
+    "token": "auch",
+    "zipf": 6.78
+  },
+  {
+    "rank": 22,
+    "token": "dem",
+    "zipf": 6.76
+  },
+  {
+    "rank": 23,
+    "token": "des",
+    "zipf": 6.74
+  },
+  {
+    "rank": 24,
+    "token": "als",
+    "zipf": 6.71
+  },
+  {
+    "rank": 25,
+    "token": "er",
+    "zipf": 6.71
+  },
+  {
+    "rank": 26,
+    "token": "an",
+    "zipf": 6.69
+  },
+  {
+    "rank": 27,
+    "token": "dass",
+    "zipf": 6.69
+  },
+  {
+    "rank": 28,
+    "token": "so",
+    "zipf": 6.69
+  },
+  {
+    "rank": 29,
+    "token": "bei",
+    "zipf": 6.66
+  },
+  {
+    "rank": 30,
+    "token": "wie",
+    "zipf": 6.65
+  },
+  {
+    "rank": 31,
+    "token": "aber",
+    "zipf": 6.63
+  },
+  {
+    "rank": 32,
+    "token": "aus",
+    "zipf": 6.6
+  },
+  {
+    "rank": 33,
+    "token": "hat",
+    "zipf": 6.6
+  },
+  {
+    "rank": 34,
+    "token": "sind",
+    "zipf": 6.6
+  },
+  {
+    "rank": 35,
+    "token": "nach",
+    "zipf": 6.56
+  },
+  {
+    "rank": 36,
+    "token": "noch",
+    "zipf": 6.55
+  },
+  {
+    "rank": 37,
+    "token": "wir",
+    "zipf": 6.54
+  },
+  {
+    "rank": 38,
+    "token": "du",
+    "zipf": 6.53
+  },
+  {
+    "rank": 39,
+    "token": "war",
+    "zipf": 6.53
+  },
+  {
+    "rank": 40,
+    "token": "nur",
+    "zipf": 6.52
+  },
+  {
+    "rank": 41,
+    "token": "wenn",
+    "zipf": 6.51
+  },
+  {
+    "rank": 42,
+    "token": "oder",
+    "zipf": 6.5
+  },
+  {
+    "rank": 43,
+    "token": "wird",
+    "zipf": 6.5
+  },
+  {
+    "rank": 44,
+    "token": "was",
+    "zipf": 6.49
+  },
+  {
+    "rank": 45,
+    "token": "werden",
+    "zipf": 6.49
+  },
+  {
+    "rank": 46,
+    "token": "einen",
+    "zipf": 6.48
+  },
+  {
+    "rank": 47,
+    "token": "am",
+    "zipf": 6.46
+  },
+  {
+    "rank": 48,
+    "token": "man",
+    "zipf": 6.46
+  },
+  {
+    "rank": 49,
+    "token": "um",
+    "zipf": 6.46
+  },
+  {
+    "rank": 50,
+    "token": "haben",
+    "zipf": 6.45
+  },
+  {
+    "rank": 51,
+    "token": "einer",
+    "zipf": 6.42
+  },
+  {
+    "rank": 52,
+    "token": "zum",
+    "zipf": 6.41
+  },
+  {
+    "rank": 53,
+    "token": "kann",
+    "zipf": 6.4
+  },
+  {
+    "rank": 54,
+    "token": "über",
+    "zipf": 6.39
+  },
+  {
+    "rank": 55,
+    "token": "da",
+    "zipf": 6.37
+  },
+  {
+    "rank": 56,
+    "token": "dann",
+    "zipf": 6.35
+  },
+  {
+    "rank": 57,
+    "token": "einem",
+    "zipf": 6.35
+  },
+  {
+    "rank": 58,
+    "token": "schon",
+    "zipf": 6.34
+  },
+  {
+    "rank": 59,
+    "token": "habe",
+    "zipf": 6.33
+  },
+  {
+    "rank": 60,
+    "token": "ja",
+    "zipf": 6.33
+  },
+  {
+    "rank": 61,
+    "token": "mehr",
+    "zipf": 6.33
+  },
+  {
+    "rank": 62,
+    "token": "mir",
+    "zipf": 6.32
+  },
+  {
+    "rank": 63,
+    "token": "sein",
+    "zipf": 6.32
+  },
+  {
+    "rank": 64,
+    "token": "vor",
+    "zipf": 6.31
+  },
+  {
+    "rank": 65,
+    "token": "mal",
+    "zipf": 6.28
+  },
+  {
+    "rank": 66,
+    "token": "zur",
+    "zipf": 6.27
+  },
+  {
+    "rank": 67,
+    "token": "durch",
+    "zipf": 6.26
+  },
+  {
+    "rank": 68,
+    "token": "hier",
+    "zipf": 6.26
+  },
+  {
+    "rank": 69,
+    "token": "mich",
+    "zipf": 6.26
+  },
+  {
+    "rank": 70,
+    "token": "bis",
+    "zipf": 6.23
+  },
+  {
+    "rank": 71,
+    "token": "doch",
+    "zipf": 6.22
+  },
+  {
+    "rank": 72,
+    "token": "ihr",
+    "zipf": 6.22
+  },
+  {
+    "rank": 73,
+    "token": "immer",
+    "zipf": 6.21
+  },
+  {
+    "rank": 74,
+    "token": "jetzt",
+    "zipf": 6.21
+  },
+  {
+    "rank": 75,
+    "token": "diese",
+    "zipf": 6.2
+  },
+  {
+    "rank": 76,
+    "token": "wurde",
+    "zipf": 6.19
+  },
+  {
+    "rank": 77,
+    "token": "1",
+    "zipf": 6.18
+  },
+  {
+    "rank": 78,
+    "token": "wieder",
+    "zipf": 6.18
+  },
+  {
+    "rank": 79,
+    "token": "keine",
+    "zipf": 6.16
+  },
+  {
+    "rank": 80,
+    "token": "alle",
+    "zipf": 6.15
+  },
+  {
+    "rank": 81,
+    "token": "sehr",
+    "zipf": 6.14
+  },
+  {
+    "rank": 82,
+    "token": "können",
+    "zipf": 6.12
+  },
+  {
+    "rank": 83,
+    "token": "muss",
+    "zipf": 6.12
+  },
+  {
+    "rank": 84,
+    "token": "2",
+    "zipf": 6.11
+  },
+  {
+    "rank": 85,
+    "token": "uns",
+    "zipf": 6.11
+  },
+  {
+    "rank": 86,
+    "token": "bin",
+    "zipf": 6.1
+  },
+  {
+    "rank": 87,
+    "token": "unter",
+    "zipf": 6.1
+  },
+  {
+    "rank": 88,
+    "token": "vom",
+    "zipf": 6.1
+  },
+  {
+    "rank": 89,
+    "token": "gut",
+    "zipf": 6.09
+  },
+  {
+    "rank": 90,
+    "token": "gibt",
+    "zipf": 6.06
+  },
+  {
+    "rank": 91,
+    "token": "hatte",
+    "zipf": 6.06
+  },
+  {
+    "rank": 92,
+    "token": "ihre",
+    "zipf": 6.06
+  },
+  {
+    "rank": 93,
+    "token": "3",
+    "zipf": 6.05
+  },
+  {
+    "rank": 94,
+    "token": "dieser",
+    "zipf": 6.04
+  },
+  {
+    "rank": 95,
+    "token": "gegen",
+    "zipf": 6.03
+  },
+  {
+    "rank": 96,
+    "token": "seine",
+    "zipf": 6.03
+  },
+  {
+    "rank": 97,
+    "token": "alles",
+    "zipf": 6.02
+  },
+  {
+    "rank": 98,
+    "token": "also",
+    "zipf": 6.0
+  },
+  {
+    "rank": 99,
+    "token": "geht",
+    "zipf": 6.0
+  },
+  {
+    "rank": 100,
+    "token": "viel",
+    "zipf": 6.0
+  },
+  {
+    "rank": 101,
+    "token": "zeit",
+    "zipf": 5.99
+  },
+  {
+    "rank": 102,
+    "token": "ab",
+    "zipf": 5.98
+  },
+  {
+    "rank": 103,
+    "token": "ganz",
+    "zipf": 5.98
+  },
+  {
+    "rank": 104,
+    "token": "machen",
+    "zipf": 5.98
+  },
+  {
+    "rank": 105,
+    "token": "denn",
+    "zipf": 5.97
+  },
+  {
+    "rank": 106,
+    "token": "meine",
+    "zipf": 5.97
+  },
+  {
+    "rank": 107,
+    "token": "damit",
+    "zipf": 5.96
+  },
+  {
+    "rank": 108,
+    "token": "dir",
+    "zipf": 5.96
+  },
+  {
+    "rank": 109,
+    "token": "will",
+    "zipf": 5.96
+  },
+  {
+    "rank": 110,
+    "token": "einfach",
+    "zipf": 5.95
+  },
+  {
+    "rank": 111,
+    "token": "ohne",
+    "zipf": 5.95
+  },
+  {
+    "rank": 112,
+    "token": "weil",
+    "zipf": 5.95
+  },
+  {
+    "rank": 113,
+    "token": "beim",
+    "zipf": 5.94
+  },
+  {
+    "rank": 114,
+    "token": "etwas",
+    "zipf": 5.94
+  },
+  {
+    "rank": 115,
+    "token": "waren",
+    "zipf": 5.94
+  },
+  {
+    "rank": 116,
+    "token": "zwei",
+    "zipf": 5.94
+  },
+  {
+    "rank": 117,
+    "token": "mein",
+    "zipf": 5.92
+  },
+  {
+    "rank": 118,
+    "token": "eines",
+    "zipf": 5.91
+  },
+  {
+    "rank": 119,
+    "token": "kein",
+    "zipf": 5.91
+  },
+  {
+    "rank": 120,
+    "token": "seit",
+    "zipf": 5.91
+  },
+  {
+    "rank": 121,
+    "token": "soll",
+    "zipf": 5.91
+  },
+  {
+    "rank": 122,
+    "token": "selbst",
+    "zipf": 5.9
+  },
+  {
+    "rank": 123,
+    "token": "wo",
+    "zipf": 5.9
+  },
+  {
+    "rank": 124,
+    "token": "dich",
+    "zipf": 5.89
+  },
+  {
+    "rank": 125,
+    "token": "menschen",
+    "zipf": 5.89
+  },
+  {
+    "rank": 126,
+    "token": "hab",
+    "zipf": 5.88
+  },
+  {
+    "rank": 127,
+    "token": "heute",
+    "zipf": 5.88
+  },
+  {
+    "rank": 128,
+    "token": "kommt",
+    "zipf": 5.88
+  },
+  {
+    "rank": 129,
+    "token": "nichts",
+    "zipf": 5.88
+  },
+  {
+    "rank": 130,
+    "token": "nun",
+    "zipf": 5.88
+  },
+  {
+    "rank": 131,
+    "token": "würde",
+    "zipf": 5.87
+  },
+  {
+    "rank": 132,
+    "token": "leben",
+    "zipf": 5.86
+  },
+  {
+    "rank": 133,
+    "token": "wer",
+    "zipf": 5.86
+  },
+  {
+    "rank": 134,
+    "token": "macht",
+    "zipf": 5.85
+  },
+  {
+    "rank": 135,
+    "token": "anderen",
+    "zipf": 5.84
+  },
+  {
+    "rank": 136,
+    "token": "deutschland",
+    "zipf": 5.84
+  },
+  {
+    "rank": 137,
+    "token": "ihm",
+    "zipf": 5.84
+  },
+  {
+    "rank": 138,
+    "token": "jahr",
+    "zipf": 5.84
+  },
+  {
+    "rank": 139,
+    "token": "ob",
+    "zipf": 5.84
+  },
+  {
+    "rank": 140,
+    "token": "ihn",
+    "zipf": 5.83
+  },
+  {
+    "rank": 141,
+    "token": "jahren",
+    "zipf": 5.83
+  },
+  {
+    "rank": 142,
+    "token": "seiner",
+    "zipf": 5.83
+  },
+  {
+    "rank": 143,
+    "token": "viele",
+    "zipf": 5.83
+  },
+  {
+    "rank": 144,
+    "token": "zwischen",
+    "zipf": 5.83
+  },
+  {
+    "rank": 145,
+    "token": "jahre",
+    "zipf": 5.82
+  },
+  {
+    "rank": 146,
+    "token": "wäre",
+    "zipf": 5.82
+  },
+  {
+    "rank": 147,
+    "token": "diesem",
+    "zipf": 5.81
+  },
+  {
+    "rank": 148,
+    "token": "dieses",
+    "zipf": 5.81
+  },
+  {
+    "rank": 149,
+    "token": "wurden",
+    "zipf": 5.81
+  },
+  {
+    "rank": 150,
+    "token": "4",
+    "zipf": 5.8
+  },
+  {
+    "rank": 151,
+    "token": "dabei",
+    "zipf": 5.8
+  },
+  {
+    "rank": 152,
+    "token": "a",
+    "zipf": 5.78
+  },
+  {
+    "rank": 153,
+    "token": "dort",
+    "zipf": 5.78
+  },
+  {
+    "rank": 154,
+    "token": "müssen",
+    "zipf": 5.78
+  },
+  {
+    "rank": 155,
+    "token": "gerade",
+    "zipf": 5.77
+  },
+  {
+    "rank": 156,
+    "token": "neue",
+    "zipf": 5.77
+  },
+  {
+    "rank": 157,
+    "token": "sondern",
+    "zipf": 5.77
+  },
+  {
+    "rank": 158,
+    "token": "5",
+    "zipf": 5.76
+  },
+  {
+    "rank": 159,
+    "token": "erst",
+    "zipf": 5.76
+  },
+  {
+    "rank": 160,
+    "token": "ersten",
+    "zipf": 5.76
+  },
+  {
+    "rank": 161,
+    "token": "ihrer",
+    "zipf": 5.76
+  },
+  {
+    "rank": 162,
+    "token": "lassen",
+    "zipf": 5.76
+  },
+  {
+    "rank": 163,
+    "token": "sollte",
+    "zipf": 5.76
+  },
+  {
+    "rank": 164,
+    "token": "andere",
+    "zipf": 5.75
+  },
+  {
+    "rank": 165,
+    "token": "hast",
+    "zipf": 5.75
+  },
+  {
+    "rank": 166,
+    "token": "warum",
+    "zipf": 5.75
+  },
+  {
+    "rank": 167,
+    "token": "weiss",
+    "zipf": 5.75
+  },
+  {
+    "rank": 168,
+    "token": "weiter",
+    "zipf": 5.75
+  },
+  {
+    "rank": 169,
+    "token": "wirklich",
+    "zipf": 5.75
+  },
+  {
+    "rank": 170,
+    "token": "ihnen",
+    "zipf": 5.74
+  },
+  {
+    "rank": 171,
+    "token": "ihren",
+    "zipf": 5.74
+  },
+  {
+    "rank": 172,
+    "token": "s",
+    "zipf": 5.74
+  },
+  {
+    "rank": 173,
+    "token": "mann",
+    "zipf": 5.73
+  },
+  {
+    "rank": 174,
+    "token": "wohl",
+    "zipf": 5.73
+  },
+  {
+    "rank": 175,
+    "token": "drei",
+    "zipf": 5.72
+  },
+  {
+    "rank": 176,
+    "token": "seinen",
+    "zipf": 5.72
+  },
+  {
+    "rank": 177,
+    "token": "vielleicht",
+    "zipf": 5.72
+  },
+  {
+    "rank": 178,
+    "token": "dazu",
+    "zipf": 5.71
+  },
+  {
+    "rank": 179,
+    "token": "diesen",
+    "zipf": 5.71
+  },
+  {
+    "rank": 180,
+    "token": "euch",
+    "zipf": 5.71
+  },
+  {
+    "rank": 181,
+    "token": "kommen",
+    "zipf": 5.71
+  },
+  {
+    "rank": 182,
+    "token": "wollen",
+    "zipf": 5.71
+  },
+  {
+    "rank": 183,
+    "token": "bitte",
+    "zipf": 5.7
+  },
+  {
+    "rank": 184,
+    "token": "hätte",
+    "zipf": 5.7
+  },
+  {
+    "rank": 185,
+    "token": "sei",
+    "zipf": 5.7
+  },
+  {
+    "rank": 186,
+    "token": "könnte",
+    "zipf": 5.69
+  },
+  {
+    "rank": 187,
+    "token": "sehen",
+    "zipf": 5.69
+  },
+  {
+    "rank": 188,
+    "token": "sowie",
+    "zipf": 5.69
+  },
+  {
+    "rank": 189,
+    "token": "tag",
+    "zipf": 5.69
+  },
+  {
+    "rank": 190,
+    "token": "berlin",
+    "zipf": 5.68
+  },
+  {
+    "rank": 191,
+    "token": "dafür",
+    "zipf": 5.68
+  },
+  {
+    "rank": 192,
+    "token": "ins",
+    "zipf": 5.68
+  },
+  {
+    "rank": 193,
+    "token": "sagen",
+    "zipf": 5.68
+  },
+  {
+    "rank": 194,
+    "token": "steht",
+    "zipf": 5.68
+  },
+  {
+    "rank": 195,
+    "token": "während",
+    "zipf": 5.68
+  },
+  {
+    "rank": 196,
+    "token": "bereits",
+    "zipf": 5.67
+  },
+  {
+    "rank": 197,
+    "token": "deutschen",
+    "zipf": 5.67
+  },
+  {
+    "rank": 198,
+    "token": "ende",
+    "zipf": 5.67
+  },
+  {
+    "rank": 199,
+    "token": "nie",
+    "zipf": 5.67
+  },
+  {
+    "rank": 200,
+    "token": "uhr",
+    "zipf": 5.67
+  },
+  {
+    "rank": 201,
+    "token": "weg",
+    "zipf": 5.67
+  },
+  {
+    "rank": 202,
+    "token": "wegen",
+    "zipf": 5.67
+  },
+  {
+    "rank": 203,
+    "token": "besser",
+    "zipf": 5.66
+  },
+  {
+    "rank": 204,
+    "token": "einmal",
+    "zipf": 5.66
+  },
+  {
+    "rank": 205,
+    "token": "frau",
+    "zipf": 5.66
+  },
+  {
+    "rank": 206,
+    "token": "stadt",
+    "zipf": 5.66
+  },
+  {
+    "rank": 207,
+    "token": "welt",
+    "zipf": 5.66
+  },
+  {
+    "rank": 208,
+    "token": "d",
+    "zipf": 5.65
+  },
+  {
+    "rank": 209,
+    "token": "gehen",
+    "zipf": 5.65
+  },
+  {
+    "rank": 210,
+    "token": "gemacht",
+    "zipf": 5.65
+  },
+  {
+    "rank": 211,
+    "token": "genau",
+    "zipf": 5.65
+  },
+  {
+    "rank": 212,
+    "token": "danke",
+    "zipf": 5.64
+  },
+  {
+    "rank": 213,
+    "token": "gar",
+    "zipf": 5.64
+  },
+  {
+    "rank": 214,
+    "token": "konnte",
+    "zipf": 5.64
+  },
+  {
+    "rank": 215,
+    "token": "leute",
+    "zipf": 5.63
+  },
+  {
+    "rank": 216,
+    "token": "neuen",
+    "zipf": 5.63
+  },
+  {
+    "rank": 217,
+    "token": "seinem",
+    "zipf": 5.63
+  },
+  {
+    "rank": 218,
+    "token": "unsere",
+    "zipf": 5.63
+  },
+  {
+    "rank": 219,
+    "token": "dies",
+    "zipf": 5.62
+  },
+  {
+    "rank": 220,
+    "token": "etwa",
+    "zipf": 5.62
+  },
+  {
+    "rank": 221,
+    "token": "jeder",
+    "zipf": 5.62
+  },
+  {
+    "rank": 222,
+    "token": "natürlich",
+    "zipf": 5.62
+  },
+  {
+    "rank": 223,
+    "token": "the",
+    "zipf": 5.62
+  },
+  {
+    "rank": 224,
+    "token": "6",
+    "zipf": 5.61
+  },
+  {
+    "rank": 225,
+    "token": "bist",
+    "zipf": 5.61
+  },
+  {
+    "rank": 226,
+    "token": "gute",
+    "zipf": 5.61
+  },
+  {
+    "rank": 227,
+    "token": "recht",
+    "zipf": 5.61
+  },
+  {
+    "rank": 228,
+    "token": "finden",
+    "zipf": 5.6
+  },
+  {
+    "rank": 229,
+    "token": "geben",
+    "zipf": 5.6
+  },
+  {
+    "rank": 230,
+    "token": "kinder",
+    "zipf": 5.6
+  },
+  {
+    "rank": 231,
+    "token": "m",
+    "zipf": 5.6
+  },
+  {
+    "rank": 232,
+    "token": "werde",
+    "zipf": 5.6
+  },
+  {
+    "rank": 233,
+    "token": "geld",
+    "zipf": 5.59
+  },
+  {
+    "rank": 234,
+    "token": "gleich",
+    "zipf": 5.59
+  },
+  {
+    "rank": 235,
+    "token": "keinen",
+    "zipf": 5.59
+  },
+  {
+    "rank": 236,
+    "token": "lange",
+    "zipf": 5.59
+  },
+  {
+    "rank": 237,
+    "token": "sagt",
+    "zipf": 5.59
+  },
+  {
+    "rank": 238,
+    "token": "teil",
+    "zipf": 5.59
+  },
+  {
+    "rank": 239,
+    "token": "allem",
+    "zipf": 5.58
+  },
+  {
+    "rank": 240,
+    "token": "beiden",
+    "zipf": 5.58
+  },
+  {
+    "rank": 241,
+    "token": "davon",
+    "zipf": 5.58
+  },
+  {
+    "rank": 242,
+    "token": "eigentlich",
+    "zipf": 5.58
+  },
+  {
+    "rank": 243,
+    "token": "fast",
+    "zipf": 5.58
+  },
+  {
+    "rank": 244,
+    "token": "richtig",
+    "zipf": 5.58
+  },
+  {
+    "rank": 245,
+    "token": "tun",
+    "zipf": 5.58
+  },
+  {
+    "rank": 246,
+    "token": "arbeit",
+    "zipf": 5.57
+  },
+  {
+    "rank": 247,
+    "token": "de",
+    "zipf": 5.57
+  },
+  {
+    "rank": 248,
+    "token": "denen",
+    "zipf": 5.57
+  },
+  {
+    "rank": 249,
+    "token": "deutsche",
+    "zipf": 5.57
+  },
+  {
+    "rank": 250,
+    "token": "erste",
+    "zipf": 5.57
+  },
+  {
+    "rank": 251,
+    "token": "frage",
+    "zipf": 5.57
+  },
+  {
+    "rank": 252,
+    "token": "meiner",
+    "zipf": 5.57
+  },
+  {
+    "rank": 253,
+    "token": "sieht",
+    "zipf": 5.57
+  },
+  {
+    "rank": 254,
+    "token": "zurück",
+    "zipf": 5.57
+  },
+  {
+    "rank": 255,
+    "token": "deine",
+    "zipf": 5.56
+  },
+  {
+    "rank": 256,
+    "token": "jedoch",
+    "zipf": 5.56
+  },
+  {
+    "rank": 257,
+    "token": "klar",
+    "zipf": 5.56
+  },
+  {
+    "rank": 258,
+    "token": "paar",
+    "zipf": 5.56
+  },
+  {
+    "rank": 259,
+    "token": "grosse",
+    "zipf": 5.55
+  },
+  {
+    "rank": 260,
+    "token": "grossen",
+    "zipf": 5.55
+  },
+  {
+    "rank": 261,
+    "token": "liegt",
+    "zipf": 5.55
+  },
+  {
+    "rank": 262,
+    "token": "welche",
+    "zipf": 5.55
+  },
+  {
+    "rank": 263,
+    "token": "wissen",
+    "zipf": 5.55
+  },
+  {
+    "rank": 264,
+    "token": "zusammen",
+    "zipf": 5.55
+  },
+  {
+    "rank": 265,
+    "token": "einige",
+    "zipf": 5.54
+  },
+  {
+    "rank": 266,
+    "token": "fall",
+    "zipf": 5.54
+  },
+  {
+    "rank": 267,
+    "token": "gab",
+    "zipf": 5.54
+  },
+  {
+    "rank": 268,
+    "token": "i",
+    "zipf": 5.54
+  },
+  {
+    "rank": 269,
+    "token": "kannst",
+    "zipf": 5.54
+  },
+  {
+    "rank": 270,
+    "token": "sicher",
+    "zipf": 5.54
+  },
+  {
+    "rank": 271,
+    "token": "e",
+    "zipf": 5.53
+  },
+  {
+    "rank": 272,
+    "token": "frauen",
+    "zipf": 5.53
+  },
+  {
+    "rank": 273,
+    "token": "ihrem",
+    "zipf": 5.53
+  },
+  {
+    "rank": 274,
+    "token": "kam",
+    "zipf": 5.53
+  },
+  {
+    "rank": 275,
+    "token": "7",
+    "zipf": 5.52
+  },
+  {
+    "rank": 276,
+    "token": "allen",
+    "zipf": 5.52
+  },
+  {
+    "rank": 277,
+    "token": "darauf",
+    "zipf": 5.52
+  },
+  {
+    "rank": 278,
+    "token": "hatten",
+    "zipf": 5.52
+  },
+  {
+    "rank": 279,
+    "token": "letzten",
+    "zipf": 5.52
+  },
+  {
+    "rank": 280,
+    "token": "meinen",
+    "zipf": 5.52
+  },
+  {
+    "rank": 281,
+    "token": "nein",
+    "zipf": 5.52
+  },
+  {
+    "rank": 282,
+    "token": "schön",
+    "zipf": 5.52
+  },
+  {
+    "rank": 283,
+    "token": "sogar",
+    "zipf": 5.52
+  },
+  {
+    "rank": 284,
+    "token": "vielen",
+    "zipf": 5.52
+  },
+  {
+    "rank": 285,
+    "token": "worden",
+    "zipf": 5.52
+  },
+  {
+    "rank": 286,
+    "token": "zwar",
+    "zipf": 5.52
+  },
+  {
+    "rank": 287,
+    "token": "8",
+    "zipf": 5.51
+  },
+  {
+    "rank": 288,
+    "token": "allerdings",
+    "zipf": 5.51
+  },
+  {
+    "rank": 289,
+    "token": "art",
+    "zipf": 5.51
+  },
+  {
+    "rank": 290,
+    "token": "schnell",
+    "zipf": 5.51
+  },
+  {
+    "rank": 291,
+    "token": "sollen",
+    "zipf": 5.51
+  },
+  {
+    "rank": 292,
+    "token": "u",
+    "zipf": 5.51
+  },
+  {
+    "rank": 293,
+    "token": "darf",
+    "zipf": 5.5
+  },
+  {
+    "rank": 294,
+    "token": "jeden",
+    "zipf": 5.5
+  },
+  {
+    "rank": 295,
+    "token": "jemand",
+    "zipf": 5.5
+  },
+  {
+    "rank": 296,
+    "token": "später",
+    "zipf": 5.5
+  },
+  {
+    "rank": 297,
+    "token": "stehen",
+    "zipf": 5.5
+  },
+  {
+    "rank": 298,
+    "token": "wollte",
+    "zipf": 5.5
+  },
+  {
+    "rank": 299,
+    "token": "ganze",
+    "zipf": 5.49
+  },
+  {
+    "rank": 300,
+    "token": "gerne",
+    "zipf": 5.49
+  },
+  {
+    "rank": 301,
+    "token": "möchte",
+    "zipf": 5.49
+  },
+  {
+    "rank": 302,
+    "token": "seite",
+    "zipf": 5.49
+  },
+  {
+    "rank": 303,
+    "token": "spiel",
+    "zipf": 5.49
+  },
+  {
+    "rank": 304,
+    "token": "weitere",
+    "zipf": 5.49
+  },
+  {
+    "rank": 305,
+    "token": "wenig",
+    "zipf": 5.49
+  },
+  {
+    "rank": 306,
+    "token": "0",
+    "zipf": 5.48
+  },
+  {
+    "rank": 307,
+    "token": "b",
+    "zipf": 5.48
+  },
+  {
+    "rank": 308,
+    "token": "heisst",
+    "zipf": 5.48
+  },
+  {
+    "rank": 309,
+    "token": "liebe",
+    "zipf": 5.48
+  },
+  {
+    "rank": 310,
+    "token": "oft",
+    "zipf": 5.48
+  },
+  {
+    "rank": 311,
+    "token": "sagte",
+    "zipf": 5.48
+  },
+  {
+    "rank": 312,
+    "token": "fragen",
+    "zipf": 5.47
+  },
+  {
+    "rank": 313,
+    "token": "land",
+    "zipf": 5.47
+  },
+  {
+    "rank": 314,
+    "token": "neben",
+    "zipf": 5.47
+  },
+  {
+    "rank": 315,
+    "token": "statt",
+    "zipf": 5.47
+  },
+  {
+    "rank": 316,
+    "token": "dein",
+    "zipf": 5.46
+  },
+  {
+    "rank": 317,
+    "token": "gehört",
+    "zipf": 5.46
+  },
+  {
+    "rank": 318,
+    "token": "lässt",
+    "zipf": 5.46
+  },
+  {
+    "rank": 319,
+    "token": "platz",
+    "zipf": 5.46
+  },
+  {
+    "rank": 320,
+    "token": "besonders",
+    "zipf": 5.45
+  },
+  {
+    "rank": 321,
+    "token": "geschichte",
+    "zipf": 5.45
+  },
+  {
+    "rank": 322,
+    "token": "ne",
+    "zipf": 5.45
+  },
+  {
+    "rank": 323,
+    "token": "nehmen",
+    "zipf": 5.45
+  },
+  {
+    "rank": 324,
+    "token": "of",
+    "zipf": 5.45
+  },
+  {
+    "rank": 325,
+    "token": "darüber",
+    "zipf": 5.44
+  },
+  {
+    "rank": 326,
+    "token": "deren",
+    "zipf": 5.44
+  },
+  {
+    "rank": 327,
+    "token": "hin",
+    "zipf": 5.44
+  },
+  {
+    "rank": 328,
+    "token": "vier",
+    "zipf": 5.44
+  },
+  {
+    "rank": 329,
+    "token": "gesagt",
+    "zipf": 5.43
+  },
+  {
+    "rank": 330,
+    "token": "guten",
+    "zipf": 5.43
+  },
+  {
+    "rank": 331,
+    "token": "kurz",
+    "zipf": 5.43
+  },
+  {
+    "rank": 332,
+    "token": "meinem",
+    "zipf": 5.43
+  },
+  {
+    "rank": 333,
+    "token": "morgen",
+    "zipf": 5.43
+  },
+  {
+    "rank": 334,
+    "token": "sonst",
+    "zipf": 5.43
+  },
+  {
+    "rank": 335,
+    "token": "unser",
+    "zipf": 5.43
+  },
+  {
+    "rank": 336,
+    "token": "bekommen",
+    "zipf": 5.42
+  },
+  {
+    "rank": 337,
+    "token": "bzw",
+    "zipf": 5.42
+  },
+  {
+    "rank": 338,
+    "token": "euro",
+    "zipf": 5.42
+  },
+  {
+    "rank": 339,
+    "token": "gesehen",
+    "zipf": 5.42
+  },
+  {
+    "rank": 340,
+    "token": "kleine",
+    "zipf": 5.42
+  },
+  {
+    "rank": 341,
+    "token": "spielen",
+    "zipf": 5.42
+  },
+  {
+    "rank": 342,
+    "token": "weniger",
+    "zipf": 5.42
+  },
+  {
+    "rank": 343,
+    "token": "c",
+    "zipf": 5.41
+  },
+  {
+    "rank": 344,
+    "token": "familie",
+    "zipf": 5.41
+  },
+  {
+    "rank": 345,
+    "token": "ging",
+    "zipf": 5.41
+  },
+  {
+    "rank": 346,
+    "token": "haus",
+    "zipf": 5.41
+  },
+  {
+    "rank": 347,
+    "token": "sollten",
+    "zipf": 5.41
+  },
+  {
+    "rank": 348,
+    "token": "arbeiten",
+    "zipf": 5.4
+  },
+  {
+    "rank": 349,
+    "token": "bild",
+    "zipf": 5.4
+  },
+  {
+    "rank": 350,
+    "token": "bleibt",
+    "zipf": 5.4
+  },
+  {
+    "rank": 351,
+    "token": "eigenen",
+    "zipf": 5.4
+  },
+  {
+    "rank": 352,
+    "token": "je",
+    "zipf": 5.4
+  },
+  {
+    "rank": 353,
+    "token": "möglich",
+    "zipf": 5.4
+  },
+  {
+    "rank": 354,
+    "token": "n",
+    "zipf": 5.4
+  },
+  {
+    "rank": 355,
+    "token": "weit",
+    "zipf": 5.4
+  },
+  {
+    "rank": 356,
+    "token": "deshalb",
+    "zipf": 5.39
+  },
+  {
+    "rank": 357,
+    "token": "eben",
+    "zipf": 5.39
+  },
+  {
+    "rank": 358,
+    "token": "gewesen",
+    "zipf": 5.39
+  },
+  {
+    "rank": 359,
+    "token": "glaube",
+    "zipf": 5.39
+  },
+  {
+    "rank": 360,
+    "token": "minuten",
+    "zipf": 5.39
+  },
+  {
+    "rank": 361,
+    "token": "polizei",
+    "zipf": 5.39
+  },
+  {
+    "rank": 362,
+    "token": "9",
+    "zipf": 5.38
+  },
+  {
+    "rank": 363,
+    "token": "ausserdem",
+    "zipf": 5.38
+  },
+  {
+    "rank": 364,
+    "token": "beide",
+    "zipf": 5.38
+  },
+  {
+    "rank": 365,
+    "token": "findet",
+    "zipf": 5.38
+  },
+  {
+    "rank": 366,
+    "token": "ganzen",
+    "zipf": 5.38
+  },
+  {
+    "rank": 367,
+    "token": "leider",
+    "zipf": 5.38
+  },
+  {
+    "rank": 368,
+    "token": "musste",
+    "zipf": 5.38
+  },
+  {
+    "rank": 369,
+    "token": "online",
+    "zipf": 5.38
+  },
+  {
+    "rank": 370,
+    "token": "stellen",
+    "zipf": 5.38
+  },
+  {
+    "rank": 371,
+    "token": "tage",
+    "zipf": 5.38
+  },
+  {
+    "rank": 372,
+    "token": "unternehmen",
+    "zipf": 5.38
+  },
+  {
+    "rank": 373,
+    "token": "woche",
+    "zipf": 5.38
+  },
+  {
+    "rank": 374,
+    "token": "würden",
+    "zipf": 5.38
+  },
+  {
+    "rank": 375,
+    "token": "besten",
+    "zipf": 5.37
+  },
+  {
+    "rank": 376,
+    "token": "bleiben",
+    "zipf": 5.37
+  },
+  {
+    "rank": 377,
+    "token": "daher",
+    "zipf": 5.37
+  },
+  {
+    "rank": 378,
+    "token": "grund",
+    "zipf": 5.37
+  },
+  {
+    "rank": 379,
+    "token": "kaum",
+    "zipf": 5.37
+  },
+  {
+    "rank": 380,
+    "token": "namen",
+    "zipf": 5.37
+  },
+  {
+    "rank": 381,
+    "token": "problem",
+    "zipf": 5.37
+  },
+  {
+    "rank": 382,
+    "token": "daran",
+    "zipf": 5.36
+  },
+  {
+    "rank": 383,
+    "token": "halt",
+    "zipf": 5.36
+  },
+  {
+    "rank": 384,
+    "token": "nacht",
+    "zipf": 5.36
+  },
+  {
+    "rank": 385,
+    "token": "neu",
+    "zipf": 5.36
+  },
+  {
+    "rank": 386,
+    "token": "stand",
+    "zipf": 5.36
+  },
+  {
+    "rank": 387,
+    "token": "stunden",
+    "zipf": 5.36
+  },
+  {
+    "rank": 388,
+    "token": "thema",
+    "zipf": 5.36
+  },
+  {
+    "rank": 389,
+    "token": "beispiel",
+    "zipf": 5.35
+  },
+  {
+    "rank": 390,
+    "token": "genug",
+    "zipf": 5.35
+  },
+  {
+    "rank": 391,
+    "token": "allein",
+    "zipf": 5.34
+  },
+  {
+    "rank": 392,
+    "token": "dessen",
+    "zipf": 5.34
+  },
+  {
+    "rank": 393,
+    "token": "direkt",
+    "zipf": 5.34
+  },
+  {
+    "rank": 394,
+    "token": "echt",
+    "zipf": 5.34
+  },
+  {
+    "rank": 395,
+    "token": "halten",
+    "zipf": 5.34
+  },
+  {
+    "rank": 396,
+    "token": "kleinen",
+    "zipf": 5.34
+  },
+  {
+    "rank": 397,
+    "token": "schule",
+    "zipf": 5.34
+  },
+  {
+    "rank": 398,
+    "token": "solche",
+    "zipf": 5.34
+  },
+  {
+    "rank": 399,
+    "token": "zeigt",
+    "zipf": 5.34
+  },
+  {
+    "rank": 400,
+    "token": "überhaupt",
+    "zipf": 5.34
+  },
+  {
+    "rank": 401,
+    "token": "anders",
+    "zipf": 5.33
+  },
+  {
+    "rank": 402,
+    "token": "essen",
+    "zipf": 5.33
+  },
+  {
+    "rank": 403,
+    "token": "lang",
+    "zipf": 5.33
+  },
+  {
+    "rank": 404,
+    "token": "usa",
+    "zipf": 5.33
+  },
+  {
+    "rank": 405,
+    "token": "abend",
+    "zipf": 5.32
+  },
+  {
+    "rank": 406,
+    "token": "dank",
+    "zipf": 5.32
+  },
+  {
+    "rank": 407,
+    "token": "ebenfalls",
+    "zipf": 5.32
+  },
+  {
+    "rank": 408,
+    "token": "eher",
+    "zipf": 5.32
+  },
+  {
+    "rank": 409,
+    "token": "h",
+    "zipf": 5.32
+  },
+  {
+    "rank": 410,
+    "token": "hinter",
+    "zipf": 5.32
+  },
+  {
+    "rank": 411,
+    "token": "mag",
+    "zipf": 5.32
+  },
+  {
+    "rank": 412,
+    "token": "musik",
+    "zipf": 5.32
+  },
+  {
+    "rank": 413,
+    "token": "münchen",
+    "zipf": 5.32
+  },
+  {
+    "rank": 414,
+    "token": "pro",
+    "zipf": 5.32
+  },
+  {
+    "rank": 415,
+    "token": "wasser",
+    "zipf": 5.32
+  },
+  {
+    "rank": 416,
+    "token": "alten",
+    "zipf": 5.31
+  },
+  {
+    "rank": 417,
+    "token": "bald",
+    "zipf": 5.31
+  },
+  {
+    "rank": 418,
+    "token": "erhalten",
+    "zipf": 5.31
+  },
+  {
+    "rank": 419,
+    "token": "junge",
+    "zipf": 5.31
+  },
+  {
+    "rank": 420,
+    "token": "lieber",
+    "zipf": 5.31
+  },
+  {
+    "rank": 421,
+    "token": "nachdem",
+    "zipf": 5.31
+  },
+  {
+    "rank": 422,
+    "token": "ort",
+    "zipf": 5.31
+  },
+  {
+    "rank": 423,
+    "token": "sofort",
+    "zipf": 5.31
+  },
+  {
+    "rank": 424,
+    "token": "zweiten",
+    "zipf": 5.31
+  },
+  {
+    "rank": 425,
+    "token": "aller",
+    "zipf": 5.3
+  },
+  {
+    "rank": 426,
+    "token": "auto",
+    "zipf": 5.3
+  },
+  {
+    "rank": 427,
+    "token": "bringen",
+    "zipf": 5.3
+  },
+  {
+    "rank": 428,
+    "token": "danach",
+    "zipf": 5.3
+  },
+  {
+    "rank": 429,
+    "token": "deutlich",
+    "zipf": 5.3
+  },
+  {
+    "rank": 430,
+    "token": "dr",
+    "zipf": 5.3
+  },
+  {
+    "rank": 431,
+    "token": "finde",
+    "zipf": 5.3
+  },
+  {
+    "rank": 432,
+    "token": "hand",
+    "zipf": 5.3
+  },
+  {
+    "rank": 433,
+    "token": "jede",
+    "zipf": 5.3
+  },
+  {
+    "rank": 434,
+    "token": "kopf",
+    "zipf": 5.3
+  },
+  {
+    "rank": 435,
+    "token": "männer",
+    "zipf": 5.3
+  },
+  {
+    "rank": 436,
+    "token": "nächsten",
+    "zipf": 5.3
+  },
+  {
+    "rank": 437,
+    "token": "unserer",
+    "zipf": 5.3
+  },
+  {
+    "rank": 438,
+    "token": "us",
+    "zipf": 5.3
+  },
+  {
+    "rank": 439,
+    "token": "damals",
+    "zipf": 5.29
+  },
+  {
+    "rank": 440,
+    "token": "endlich",
+    "zipf": 5.29
+  },
+  {
+    "rank": 441,
+    "token": "eu",
+    "zipf": 5.29
+  },
+  {
+    "rank": 442,
+    "token": "fünf",
+    "zipf": 5.29
+  },
+  {
+    "rank": 443,
+    "token": "gefunden",
+    "zipf": 5.29
+  },
+  {
+    "rank": 444,
+    "token": "gilt",
+    "zipf": 5.29
+  },
+  {
+    "rank": 445,
+    "token": "person",
+    "zipf": 5.29
+  },
+  {
+    "rank": 446,
+    "token": "schwer",
+    "zipf": 5.29
+  },
+  {
+    "rank": 447,
+    "token": "wichtig",
+    "zipf": 5.29
+  },
+  {
+    "rank": 448,
+    "token": "zeigen",
+    "zipf": 5.29
+  },
+  {
+    "rank": 449,
+    "token": "egal",
+    "zipf": 5.28
+  },
+  {
+    "rank": 450,
+    "token": "gesellschaft",
+    "zipf": 5.28
+  },
+  {
+    "rank": 451,
+    "token": "hoch",
+    "zipf": 5.28
+  },
+  {
+    "rank": 452,
+    "token": "letzte",
+    "zipf": 5.28
+  },
+  {
+    "rank": 453,
+    "token": "r",
+    "zipf": 5.28
+  },
+  {
+    "rank": 454,
+    "token": "stark",
+    "zipf": 5.28
+  },
+  {
+    "rank": 455,
+    "token": "alter",
+    "zipf": 5.27
+  },
+  {
+    "rank": 456,
+    "token": "anfang",
+    "zipf": 5.27
+  },
+  {
+    "rank": 457,
+    "token": "gegenüber",
+    "zipf": 5.27
+  },
+  {
+    "rank": 458,
+    "token": "kind",
+    "zipf": 5.27
+  },
+  {
+    "rank": 459,
+    "token": "oben",
+    "zipf": 5.27
+  },
+  {
+    "rank": 460,
+    "token": "rund",
+    "zipf": 5.27
+  },
+  {
+    "rank": 461,
+    "token": "spd",
+    "zipf": 5.27
+  },
+  {
+    "rank": 462,
+    "token": "strasse",
+    "zipf": 5.27
+  },
+  {
+    "rank": 463,
+    "token": "bekannt",
+    "zipf": 5.26
+  },
+  {
+    "rank": 464,
+    "token": "bisher",
+    "zipf": 5.26
+  },
+  {
+    "rank": 465,
+    "token": "eltern",
+    "zipf": 5.26
+  },
+  {
+    "rank": 466,
+    "token": "europa",
+    "zipf": 5.26
+  },
+  {
+    "rank": 467,
+    "token": "gott",
+    "zipf": 5.26
+  },
+  {
+    "rank": 468,
+    "token": "hätten",
+    "zipf": 5.26
+  },
+  {
+    "rank": 469,
+    "token": "los",
+    "zipf": 5.26
+  },
+  {
+    "rank": 470,
+    "token": "mutter",
+    "zipf": 5.26
+  },
+  {
+    "rank": 471,
+    "token": "wochen",
+    "zipf": 5.26
+  },
+  {
+    "rank": 472,
+    "token": "augen",
+    "zipf": 5.25
+  },
+  {
+    "rank": 473,
+    "token": "beste",
+    "zipf": 5.25
+  },
+  {
+    "rank": 474,
+    "token": "braucht",
+    "zipf": 5.25
+  },
+  {
+    "rank": 475,
+    "token": "denke",
+    "zipf": 5.25
+  },
+  {
+    "rank": 476,
+    "token": "gruppe",
+    "zipf": 5.25
+  },
+  {
+    "rank": 477,
+    "token": "her",
+    "zipf": 5.25
+  },
+  {
+    "rank": 478,
+    "token": "is",
+    "zipf": 5.25
+  },
+  {
+    "rank": 479,
+    "token": "meisten",
+    "zipf": 5.25
+  },
+  {
+    "rank": 480,
+    "token": "millionen",
+    "zipf": 5.25
+  },
+  {
+    "rank": 481,
+    "token": "schreiben",
+    "zipf": 5.25
+  },
+  {
+    "rank": 482,
+    "token": "treffen",
+    "zipf": 5.25
+  },
+  {
+    "rank": 483,
+    "token": "trotzdem",
+    "zipf": 5.25
+  },
+  {
+    "rank": 484,
+    "token": "artikel",
+    "zipf": 5.24
+  },
+  {
+    "rank": 485,
+    "token": "bestimmt",
+    "zipf": 5.24
+  },
+  {
+    "rank": 486,
+    "token": "deutsch",
+    "zipf": 5.24
+  },
+  {
+    "rank": 487,
+    "token": "folge",
+    "zipf": 5.24
+  },
+  {
+    "rank": 488,
+    "token": "glück",
+    "zipf": 5.24
+  },
+  {
+    "rank": 489,
+    "token": "herr",
+    "zipf": 5.24
+  },
+  {
+    "rank": 490,
+    "token": "hilfe",
+    "zipf": 5.24
+  },
+  {
+    "rank": 491,
+    "token": "leicht",
+    "zipf": 5.24
+  },
+  {
+    "rank": 492,
+    "token": "mehrere",
+    "zipf": 5.24
+  },
+  {
+    "rank": 493,
+    "token": "niemand",
+    "zipf": 5.24
+  },
+  {
+    "rank": 494,
+    "token": "politik",
+    "zipf": 5.24
+  },
+  {
+    "rank": 495,
+    "token": "sache",
+    "zipf": 5.24
+  },
+  {
+    "rank": 496,
+    "token": "scheint",
+    "zipf": 5.24
+  },
+  {
+    "rank": 497,
+    "token": "zunächst",
+    "zipf": 5.24
+  },
+  {
+    "rank": 498,
+    "token": "alte",
+    "zipf": 5.23
+  },
+  {
+    "rank": 499,
+    "token": "bayern",
+    "zipf": 5.23
+  },
+  {
+    "rank": 500,
+    "token": "bisschen",
+    "zipf": 5.23
+  },
+  {
+    "rank": 501,
+    "token": "denken",
+    "zipf": 5.23
+  },
+  {
+    "rank": 502,
+    "token": "fand",
+    "zipf": 5.23
+  },
+  {
+    "rank": 503,
+    "token": "film",
+    "zipf": 5.23
+  },
+  {
+    "rank": 504,
+    "token": "internet",
+    "zipf": 5.23
+  },
+  {
+    "rank": 505,
+    "token": "laut",
+    "zipf": 5.23
+  },
+  {
+    "rank": 506,
+    "token": "lesen",
+    "zipf": 5.23
+  },
+  {
+    "rank": 507,
+    "token": "oh",
+    "zipf": 5.23
+  },
+  {
+    "rank": 508,
+    "token": "personen",
+    "zipf": 5.23
+  },
+  {
+    "rank": 509,
+    "token": "regierung",
+    "zipf": 5.23
+  },
+  {
+    "rank": 510,
+    "token": "richtung",
+    "zipf": 5.23
+  },
+  {
+    "rank": 511,
+    "token": "schliesslich",
+    "zipf": 5.23
+  },
+  {
+    "rank": 512,
+    "token": "stellt",
+    "zipf": 5.23
+  },
+  {
+    "rank": 513,
+    "token": "team",
+    "zipf": 5.23
+  },
+  {
+    "rank": 514,
+    "token": "and",
+    "zipf": 5.22
+  },
+  {
+    "rank": 515,
+    "token": "buch",
+    "zipf": 5.22
+  },
+  {
+    "rank": 516,
+    "token": "dinge",
+    "zipf": 5.22
+  },
+  {
+    "rank": 517,
+    "token": "dürfen",
+    "zipf": 5.22
+  },
+  {
+    "rank": 518,
+    "token": "früher",
+    "zipf": 5.22
+  },
+  {
+    "rank": 519,
+    "token": "geworden",
+    "zipf": 5.22
+  },
+  {
+    "rank": 520,
+    "token": "ii",
+    "zipf": 5.22
+  },
+  {
+    "rank": 521,
+    "token": "l",
+    "zipf": 5.22
+  },
+  {
+    "rank": 522,
+    "token": "prozent",
+    "zipf": 5.22
+  },
+  {
+    "rank": 523,
+    "token": "sohn",
+    "zipf": 5.22
+  },
+  {
+    "rank": 524,
+    "token": "spass",
+    "zipf": 5.22
+  },
+  {
+    "rank": 525,
+    "token": "stelle",
+    "zipf": 5.22
+  },
+  {
+    "rank": 526,
+    "token": "v",
+    "zipf": 5.22
+  },
+  {
+    "rank": 527,
+    "token": "wort",
+    "zipf": 5.22
+  },
+  {
+    "rank": 528,
+    "token": "bereich",
+    "zipf": 5.21
+  },
+  {
+    "rank": 529,
+    "token": "besteht",
+    "zipf": 5.21
+  },
+  {
+    "rank": 530,
+    "token": "bringt",
+    "zipf": 5.21
+  },
+  {
+    "rank": 531,
+    "token": "ernst",
+    "zipf": 5.21
+  },
+  {
+    "rank": 532,
+    "token": "gross",
+    "zipf": 5.21
+  },
+  {
+    "rank": 533,
+    "token": "mensch",
+    "zipf": 5.21
+  },
+  {
+    "rank": 534,
+    "token": "mädchen",
+    "zipf": 5.21
+  },
+  {
+    "rank": 535,
+    "token": "o",
+    "zipf": 5.21
+  },
+  {
+    "rank": 536,
+    "token": "vater",
+    "zipf": 5.21
+  },
+  {
+    "rank": 537,
+    "token": "zukunft",
+    "zipf": 5.21
+  },
+  {
+    "rank": 538,
+    "token": "all",
+    "zipf": 5.2
+  },
+  {
+    "rank": 539,
+    "token": "darum",
+    "zipf": 5.2
+  },
+  {
+    "rank": 540,
+    "token": "eigene",
+    "zipf": 5.2
+  },
+  {
+    "rank": 541,
+    "token": "fahren",
+    "zipf": 5.2
+  },
+  {
+    "rank": 542,
+    "token": "fest",
+    "zipf": 5.2
+  },
+  {
+    "rank": 543,
+    "token": "form",
+    "zipf": 5.2
+  },
+  {
+    "rank": 544,
+    "token": "frei",
+    "zipf": 5.2
+  },
+  {
+    "rank": 545,
+    "token": "idee",
+    "zipf": 5.2
+  },
+  {
+    "rank": 546,
+    "token": "jedes",
+    "zipf": 5.2
+  },
+  {
+    "rank": 547,
+    "token": "keiner",
+    "zipf": 5.2
+  },
+  {
+    "rank": 548,
+    "token": "liegen",
+    "zipf": 5.2
+  },
+  {
+    "rank": 549,
+    "token": "neues",
+    "zipf": 5.2
+  },
+  {
+    "rank": 550,
+    "token": "passiert",
+    "zipf": 5.2
+  },
+  {
+    "rank": 551,
+    "token": "österreich",
+    "zipf": 5.2
+  },
+  {
+    "rank": 552,
+    "token": "bevor",
+    "zipf": 5.19
+  },
+  {
+    "rank": 553,
+    "token": "gegeben",
+    "zipf": 5.19
+  },
+  {
+    "rank": 554,
+    "token": "hamburg",
+    "zipf": 5.19
+  },
+  {
+    "rank": 555,
+    "token": "jedem",
+    "zipf": 5.19
+  },
+  {
+    "rank": 556,
+    "token": "manchmal",
+    "zipf": 5.19
+  },
+  {
+    "rank": 557,
+    "token": "raus",
+    "zipf": 5.19
+  },
+  {
+    "rank": 558,
+    "token": "super",
+    "zipf": 5.19
+  },
+  {
+    "rank": 559,
+    "token": "t",
+    "zipf": 5.19
+  },
+  {
+    "rank": 560,
+    "token": "tut",
+    "zipf": 5.19
+  },
+  {
+    "rank": 561,
+    "token": "wahl",
+    "zipf": 5.19
+  },
+  {
+    "rank": 562,
+    "token": "wert",
+    "zipf": 5.19
+  },
+  {
+    "rank": 563,
+    "token": "wien",
+    "zipf": 5.19
+  },
+  {
+    "rank": 564,
+    "token": "einzige",
+    "zipf": 5.18
+  },
+  {
+    "rank": 565,
+    "token": "entwicklung",
+    "zipf": 5.18
+  },
+  {
+    "rank": 566,
+    "token": "folgen",
+    "zipf": 5.18
+  },
+  {
+    "rank": 567,
+    "token": "freunde",
+    "zipf": 5.18
+  },
+  {
+    "rank": 568,
+    "token": "führt",
+    "zipf": 5.18
+  },
+  {
+    "rank": 569,
+    "token": "helfen",
+    "zipf": 5.18
+  },
+  {
+    "rank": 570,
+    "token": "kosten",
+    "zipf": 5.18
+  },
+  {
+    "rank": 571,
+    "token": "könnten",
+    "zipf": 5.18
+  },
+  {
+    "rank": 572,
+    "token": "obwohl",
+    "zipf": 5.18
+  },
+  {
+    "rank": 573,
+    "token": "sehe",
+    "zipf": 5.18
+  },
+  {
+    "rank": 574,
+    "token": "suchen",
+    "zipf": 5.18
+  },
+  {
+    "rank": 575,
+    "token": "weiteren",
+    "zipf": 5.18
+  },
+  {
+    "rank": 576,
+    "token": "ziel",
+    "zipf": 5.18
+  },
+  {
+    "rank": 577,
+    "token": "ziemlich",
+    "zipf": 5.18
+  },
+  {
+    "rank": 578,
+    "token": "angst",
+    "zipf": 5.17
+  },
+  {
+    "rank": 579,
+    "token": "ca",
+    "zipf": 5.17
+  },
+  {
+    "rank": 580,
+    "token": "dadurch",
+    "zipf": 5.17
+  },
+  {
+    "rank": 581,
+    "token": "erfolg",
+    "zipf": 5.17
+  },
+  {
+    "rank": 582,
+    "token": "hause",
+    "zipf": 5.17
+  },
+  {
+    "rank": 583,
+    "token": "krieg",
+    "zipf": 5.17
+  },
+  {
+    "rank": 584,
+    "token": "lage",
+    "zipf": 5.17
+  },
+  {
+    "rank": 585,
+    "token": "läuft",
+    "zipf": 5.17
+  },
+  {
+    "rank": 586,
+    "token": "mai",
+    "zipf": 5.17
+  },
+  {
+    "rank": 587,
+    "token": "probleme",
+    "zipf": 5.17
+  },
+  {
+    "rank": 588,
+    "token": "september",
+    "zipf": 5.17
+  },
+  {
+    "rank": 589,
+    "token": "to",
+    "zipf": 5.17
+  },
+  {
+    "rank": 590,
+    "token": "verstehen",
+    "zipf": 5.17
+  },
+  {
+    "rank": 591,
+    "token": "voll",
+    "zipf": 5.17
+  },
+  {
+    "rank": 592,
+    "token": "wann",
+    "zipf": 5.17
+  },
+  {
+    "rank": 593,
+    "token": "wieso",
+    "zipf": 5.17
+  },
+  {
+    "rank": 594,
+    "token": "afd",
+    "zipf": 5.16
+  },
+  {
+    "rank": 595,
+    "token": "alt",
+    "zipf": 5.16
+  },
+  {
+    "rank": 596,
+    "token": "aufgrund",
+    "zipf": 5.16
+  },
+  {
+    "rank": 597,
+    "token": "brauchen",
+    "zipf": 5.16
+  },
+  {
+    "rank": 598,
+    "token": "innerhalb",
+    "zipf": 5.16
+  },
+  {
+    "rank": 599,
+    "token": "insgesamt",
+    "zipf": 5.16
+  },
+  {
+    "rank": 600,
+    "token": "klasse",
+    "zipf": 5.16
+  },
+  {
+    "rank": 601,
+    "token": "konnten",
+    "zipf": 5.16
+  },
+  {
+    "rank": 602,
+    "token": "nimmt",
+    "zipf": 5.16
+  },
+  {
+    "rank": 603,
+    "token": "ok",
+    "zipf": 5.16
+  },
+  {
+    "rank": 604,
+    "token": "preis",
+    "zipf": 5.16
+  },
+  {
+    "rank": 605,
+    "token": "rein",
+    "zipf": 5.16
+  },
+  {
+    "rank": 606,
+    "token": "rolle",
+    "zipf": 5.16
+  },
+  {
+    "rank": 607,
+    "token": "stimmt",
+    "zipf": 5.16
+  },
+  {
+    "rank": 608,
+    "token": "tagen",
+    "zipf": 5.16
+  },
+  {
+    "rank": 609,
+    "token": "tod",
+    "zipf": 5.16
+  },
+  {
+    "rank": 610,
+    "token": "völlig",
+    "zipf": 5.16
+  },
+  {
+    "rank": 611,
+    "token": "zudem",
+    "zipf": 5.16
+  },
+  {
+    "rank": 612,
+    "token": "ach",
+    "zipf": 5.15
+  },
+  {
+    "rank": 613,
+    "token": "ausser",
+    "zipf": 5.15
+  },
+  {
+    "rank": 614,
+    "token": "cdu",
+    "zipf": 5.15
+  },
+  {
+    "rank": 615,
+    "token": "gekommen",
+    "zipf": 5.15
+  },
+  {
+    "rank": 616,
+    "token": "gern",
+    "zipf": 5.15
+  },
+  {
+    "rank": 617,
+    "token": "gestern",
+    "zipf": 5.15
+  },
+  {
+    "rank": 618,
+    "token": "irgendwie",
+    "zipf": 5.15
+  },
+  {
+    "rank": 619,
+    "token": "kirche",
+    "zipf": 5.15
+  },
+  {
+    "rank": 620,
+    "token": "meist",
+    "zipf": 5.15
+  },
+  {
+    "rank": 621,
+    "token": "märz",
+    "zipf": 5.15
+  },
+  {
+    "rank": 622,
+    "token": "na",
+    "zipf": 5.15
+  },
+  {
+    "rank": 623,
+    "token": "seines",
+    "zipf": 5.15
+  },
+  {
+    "rank": 624,
+    "token": "trotz",
+    "zipf": 5.15
+  },
+  {
+    "rank": 625,
+    "token": "vergessen",
+    "zipf": 5.15
+  },
+  {
+    "rank": 626,
+    "token": "verschiedenen",
+    "zipf": 5.15
+  },
+  {
+    "rank": 627,
+    "token": "vorbei",
+    "zipf": 5.15
+  },
+  {
+    "rank": 628,
+    "token": "zahlen",
+    "zipf": 5.15
+  },
+  {
+    "rank": 629,
+    "token": "anderes",
+    "zipf": 5.14
+  },
+  {
+    "rank": 630,
+    "token": "blick",
+    "zipf": 5.14
+  },
+  {
+    "rank": 631,
+    "token": "dagegen",
+    "zipf": 5.14
+  },
+  {
+    "rank": 632,
+    "token": "deinen",
+    "zipf": 5.14
+  },
+  {
+    "rank": 633,
+    "token": "ebenso",
+    "zipf": 5.14
+  },
+  {
+    "rank": 634,
+    "token": "führen",
+    "zipf": 5.14
+  },
+  {
+    "rank": 635,
+    "token": "kaufen",
+    "zipf": 5.14
+  },
+  {
+    "rank": 636,
+    "token": "lernen",
+    "zipf": 5.14
+  },
+  {
+    "rank": 637,
+    "token": "meinung",
+    "zipf": 5.14
+  },
+  {
+    "rank": 638,
+    "token": "name",
+    "zipf": 5.14
+  },
+  {
+    "rank": 639,
+    "token": "partei",
+    "zipf": 5.14
+  },
+  {
+    "rank": 640,
+    "token": "reden",
+    "zipf": 5.14
+  },
+  {
+    "rank": 641,
+    "token": "seiten",
+    "zipf": 5.14
+  },
+  {
+    "rank": 642,
+    "token": "w",
+    "zipf": 5.14
+  },
+  {
+    "rank": 643,
+    "token": "willst",
+    "zipf": 5.14
+  },
+  {
+    "rank": 644,
+    "token": "wobei",
+    "zipf": 5.14
+  },
+  {
+    "rank": 645,
+    "token": "zweite",
+    "zipf": 5.14
+  },
+  {
+    "rank": 646,
+    "token": "hält",
+    "zipf": 5.13
+  },
+  {
+    "rank": 647,
+    "token": "jungen",
+    "zipf": 5.13
+  },
+  {
+    "rank": 648,
+    "token": "moment",
+    "zipf": 5.13
+  },
+  {
+    "rank": 649,
+    "token": "schlecht",
+    "zipf": 5.13
+  },
+  {
+    "rank": 650,
+    "token": "sechs",
+    "zipf": 5.13
+  },
+  {
+    "rank": 651,
+    "token": "spiele",
+    "zipf": 5.13
+  },
+  {
+    "rank": 652,
+    "token": "spielt",
+    "zipf": 5.13
+  },
+  {
+    "rank": 653,
+    "token": "sprechen",
+    "zipf": 5.13
+  },
+  {
+    "rank": 654,
+    "token": "video",
+    "zipf": 5.13
+  },
+  {
+    "rank": 655,
+    "token": "x",
+    "zipf": 5.13
+  },
+  {
+    "rank": 656,
+    "token": "august",
+    "zipf": 5.12
+  },
+  {
+    "rank": 657,
+    "token": "bilder",
+    "zipf": 5.12
+  },
+  {
+    "rank": 658,
+    "token": "dachte",
+    "zipf": 5.12
+  },
+  {
+    "rank": 659,
+    "token": "glauben",
+    "zipf": 5.12
+  },
+  {
+    "rank": 660,
+    "token": "mitte",
+    "zipf": 5.12
+  },
+  {
+    "rank": 661,
+    "token": "november",
+    "zipf": 5.12
+  },
+  {
+    "rank": 662,
+    "token": "scheisse",
+    "zipf": 5.12
+  },
+  {
+    "rank": 663,
+    "token": "sowohl",
+    "zipf": 5.12
+  },
+  {
+    "rank": 664,
+    "token": "st",
+    "zipf": 5.12
+  },
+  {
+    "rank": 665,
+    "token": "wahrscheinlich",
+    "zipf": 5.12
+  },
+  {
+    "rank": 666,
+    "token": "april",
+    "zipf": 5.11
+  },
+  {
+    "rank": 667,
+    "token": "deiner",
+    "zipf": 5.11
+  },
+  {
+    "rank": 668,
+    "token": "einigen",
+    "zipf": 5.11
+  },
+  {
+    "rank": 669,
+    "token": "frankfurt",
+    "zipf": 5.11
+  },
+  {
+    "rank": 670,
+    "token": "freund",
+    "zipf": 5.11
+  },
+  {
+    "rank": 671,
+    "token": "insbesondere",
+    "zipf": 5.11
+  },
+  {
+    "rank": 672,
+    "token": "p",
+    "zipf": 5.11
+  },
+  {
+    "rank": 673,
+    "token": "per",
+    "zipf": 5.11
+  },
+  {
+    "rank": 674,
+    "token": "peter",
+    "zipf": 5.11
+  },
+  {
+    "rank": 675,
+    "token": "raum",
+    "zipf": 5.11
+  },
+  {
+    "rank": 676,
+    "token": "spricht",
+    "zipf": 5.11
+  },
+  {
+    "rank": 677,
+    "token": "system",
+    "zipf": 5.11
+  },
+  {
+    "rank": 678,
+    "token": "tatsächlich",
+    "zipf": 5.11
+  },
+  {
+    "rank": 679,
+    "token": "z",
+    "zipf": 5.11
+  },
+  {
+    "rank": 680,
+    "token": "anderem",
+    "zipf": 5.1
+  },
+  {
+    "rank": 681,
+    "token": "bekommt",
+    "zipf": 5.1
+  },
+  {
+    "rank": 682,
+    "token": "erreicht",
+    "zipf": 5.1
+  },
+  {
+    "rank": 683,
+    "token": "gemeinsam",
+    "zipf": 5.1
+  },
+  {
+    "rank": 684,
+    "token": "juli",
+    "zipf": 5.1
+  },
+  {
+    "rank": 685,
+    "token": "juni",
+    "zipf": 5.1
+  },
+  {
+    "rank": 686,
+    "token": "links",
+    "zipf": 5.1
+  },
+  {
+    "rank": 687,
+    "token": "mach",
+    "zipf": 5.1
+  },
+  {
+    "rank": 688,
+    "token": "new",
+    "zipf": 5.1
+  },
+  {
+    "rank": 689,
+    "token": "nämlich",
+    "zipf": 5.1
+  },
+  {
+    "rank": 690,
+    "token": "oktober",
+    "zipf": 5.1
+  },
+  {
+    "rank": 691,
+    "token": "schaffen",
+    "zipf": 5.1
+  },
+  {
+    "rank": 692,
+    "token": "setzen",
+    "zipf": 5.1
+  },
+  {
+    "rank": 693,
+    "token": "suche",
+    "zipf": 5.1
+  },
+  {
+    "rank": 694,
+    "token": "versucht",
+    "zipf": 5.1
+  },
+  {
+    "rank": 695,
+    "token": "bedeutet",
+    "zipf": 5.09
+  },
+  {
+    "rank": 696,
+    "token": "einsatz",
+    "zipf": 5.09
+  },
+  {
+    "rank": 697,
+    "token": "f",
+    "zipf": 5.09
+  },
+  {
+    "rank": 698,
+    "token": "falls",
+    "zipf": 5.09
+  },
+  {
+    "rank": 699,
+    "token": "gleichzeitig",
+    "zipf": 5.09
+  },
+  {
+    "rank": 700,
+    "token": "grosser",
+    "zipf": 5.09
+  },
+  {
+    "rank": 701,
+    "token": "habt",
+    "zipf": 5.09
+  },
+  {
+    "rank": 702,
+    "token": "hören",
+    "zipf": 5.09
+  },
+  {
+    "rank": 703,
+    "token": "ihres",
+    "zipf": 5.09
+  },
+  {
+    "rank": 704,
+    "token": "köln",
+    "zipf": 5.09
+  },
+  {
+    "rank": 705,
+    "token": "möglichkeit",
+    "zipf": 5.09
+  },
+  {
+    "rank": 706,
+    "token": "nr",
+    "zipf": 5.09
+  },
+  {
+    "rank": 707,
+    "token": "rahmen",
+    "zipf": 5.09
+  },
+  {
+    "rank": 708,
+    "token": "rechts",
+    "zipf": 5.09
+  },
+  {
+    "rank": 709,
+    "token": "sachen",
+    "zipf": 5.09
+  },
+  {
+    "rank": 710,
+    "token": "schweiz",
+    "zipf": 5.09
+  },
+  {
+    "rank": 711,
+    "token": "stück",
+    "zipf": 5.09
+  },
+  {
+    "rank": 712,
+    "token": "welches",
+    "zipf": 5.09
+  },
+  {
+    "rank": 713,
+    "token": "°",
+    "zipf": 5.09
+  },
+  {
+    "rank": 714,
+    "token": "fällt",
+    "zipf": 5.08
+  },
+  {
+    "rank": 715,
+    "token": "genommen",
+    "zipf": 5.08
+  },
+  {
+    "rank": 716,
+    "token": "hoffe",
+    "zipf": 5.08
+  },
+  {
+    "rank": 717,
+    "token": "höhe",
+    "zipf": 5.08
+  },
+  {
+    "rank": 718,
+    "token": "job",
+    "zipf": 5.08
+  },
+  {
+    "rank": 719,
+    "token": "liess",
+    "zipf": 5.08
+  },
+  {
+    "rank": 720,
+    "token": "michael",
+    "zipf": 5.08
+  },
+  {
+    "rank": 721,
+    "token": "nächste",
+    "zipf": 5.08
+  },
+  {
+    "rank": 722,
+    "token": "sex",
+    "zipf": 5.08
+  },
+  {
+    "rank": 723,
+    "token": "sommer",
+    "zipf": 5.08
+  },
+  {
+    "rank": 724,
+    "token": "stunde",
+    "zipf": 5.08
+  },
+  {
+    "rank": 725,
+    "token": "titel",
+    "zipf": 5.08
+  },
+  {
+    "rank": 726,
+    "token": "tochter",
+    "zipf": 5.08
+  },
+  {
+    "rank": 727,
+    "token": "unseren",
+    "zipf": 5.08
+  },
+  {
+    "rank": 728,
+    "token": "wohnung",
+    "zipf": 5.08
+  },
+  {
+    "rank": 729,
+    "token": "wären",
+    "zipf": 5.08
+  },
+  {
+    "rank": 730,
+    "token": "zahl",
+    "zipf": 5.08
+  },
+  {
+    "rank": 731,
+    "token": "zehn",
+    "zipf": 5.08
+  },
+  {
+    "rank": 732,
+    "token": "handelt",
+    "zipf": 5.07
+  },
+  {
+    "rank": 733,
+    "token": "kennen",
+    "zipf": 5.07
+  },
+  {
+    "rank": 734,
+    "token": "kunst",
+    "zipf": 5.07
+  },
+  {
+    "rank": 735,
+    "token": "mitarbeiter",
+    "zipf": 5.07
+  },
+  {
+    "rank": 736,
+    "token": "sah",
+    "zipf": 5.07
+  },
+  {
+    "rank": 737,
+    "token": "sorgen",
+    "zipf": 5.07
+  },
+  {
+    "rank": 738,
+    "token": "sprache",
+    "zipf": 5.07
+  },
+  {
+    "rank": 739,
+    "token": "verloren",
+    "zipf": 5.07
+  },
+  {
+    "rank": 740,
+    "token": "weise",
+    "zipf": 5.07
+  },
+  {
+    "rank": 741,
+    "token": "zumindest",
+    "zipf": 5.07
+  },
+  {
+    "rank": 742,
+    "token": "übrigens",
+    "zipf": 5.07
+  },
+  {
+    "rank": 743,
+    "token": "bad",
+    "zipf": 5.06
+  },
+  {
+    "rank": 744,
+    "token": "band",
+    "zipf": 5.06
+  },
+  {
+    "rank": 745,
+    "token": "chance",
+    "zipf": 5.06
+  },
+  {
+    "rank": 746,
+    "token": "fehler",
+    "zipf": 5.06
+  },
+  {
+    "rank": 747,
+    "token": "g",
+    "zipf": 5.06
+  },
+  {
+    "rank": 748,
+    "token": "gebracht",
+    "zipf": 5.06
+  },
+  {
+    "rank": 749,
+    "token": "hallo",
+    "zipf": 5.06
+  },
+  {
+    "rank": 750,
+    "token": "hinaus",
+    "zipf": 5.06
+  },
+  {
+    "rank": 751,
+    "token": "langsam",
+    "zipf": 5.06
+  },
+  {
+    "rank": 752,
+    "token": "menge",
+    "zipf": 5.06
+  },
+  {
+    "rank": 753,
+    "token": "meter",
+    "zipf": 5.06
+  },
+  {
+    "rank": 754,
+    "token": "mindestens",
+    "zipf": 5.06
+  },
+  {
+    "rank": 755,
+    "token": "musst",
+    "zipf": 5.06
+  },
+  {
+    "rank": 756,
+    "token": "selber",
+    "zipf": 5.06
+  },
+  {
+    "rank": 757,
+    "token": "sicherheit",
+    "zipf": 5.06
+  },
+  {
+    "rank": 758,
+    "token": "spieler",
+    "zipf": 5.06
+  },
+  {
+    "rank": 759,
+    "token": "drauf",
+    "zipf": 5.05
+  },
+  {
+    "rank": 760,
+    "token": "erklärt",
+    "zipf": 5.05
+  },
+  {
+    "rank": 761,
+    "token": "erster",
+    "zipf": 5.05
+  },
+  {
+    "rank": 762,
+    "token": "gefühl",
+    "zipf": 5.05
+  },
+  {
+    "rank": 763,
+    "token": "gleichen",
+    "zipf": 5.05
+  },
+  {
+    "rank": 764,
+    "token": "km",
+    "zipf": 5.05
+  },
+  {
+    "rank": 765,
+    "token": "laufen",
+    "zipf": 5.05
+  },
+  {
+    "rank": 766,
+    "token": "medien",
+    "zipf": 5.05
+  },
+  {
+    "rank": 767,
+    "token": "saison",
+    "zipf": 5.05
+  },
+  {
+    "rank": 768,
+    "token": "tv",
+    "zipf": 5.05
+  },
+  {
+    "rank": 769,
+    "token": "verschiedene",
+    "zipf": 5.05
+  },
+  {
+    "rank": 770,
+    "token": "weiterhin",
+    "zipf": 5.05
+  },
+  {
+    "rank": 771,
+    "token": "ziehen",
+    "zipf": 5.05
+  },
+  {
+    "rank": 772,
+    "token": "überall",
+    "zipf": 5.05
+  },
+  {
+    "rank": 773,
+    "token": "antwort",
+    "zipf": 5.04
+  },
+  {
+    "rank": 774,
+    "token": "bahn",
+    "zipf": 5.04
+  },
+  {
+    "rank": 775,
+    "token": "berliner",
+    "zipf": 5.04
+  },
+  {
+    "rank": 776,
+    "token": "dennoch",
+    "zipf": 5.04
+  },
+  {
+    "rank": 777,
+    "token": "dezember",
+    "zipf": 5.04
+  },
+  {
+    "rank": 778,
+    "token": "gesicht",
+    "zipf": 5.04
+  },
+  {
+    "rank": 779,
+    "token": "guter",
+    "zipf": 5.04
+  },
+  {
+    "rank": 780,
+    "token": "machte",
+    "zipf": 5.04
+  },
+  {
+    "rank": 781,
+    "token": "monate",
+    "zipf": 5.04
+  },
+  {
+    "rank": 782,
+    "token": "seien",
+    "zipf": 5.04
+  },
+  {
+    "rank": 783,
+    "token": "somit",
+    "zipf": 5.04
+  },
+  {
+    "rank": 784,
+    "token": "thomas",
+    "zipf": 5.04
+  },
+  {
+    "rank": 785,
+    "token": "toll",
+    "zipf": 5.04
+  },
+  {
+    "rank": 786,
+    "token": "tragen",
+    "zipf": 5.04
+  },
+  {
+    "rank": 787,
+    "token": "vergleich",
+    "zipf": 5.04
+  },
+  {
+    "rank": 788,
+    "token": "versuchen",
+    "zipf": 5.04
+  },
+  {
+    "rank": 789,
+    "token": "entscheidung",
+    "zipf": 5.03
+  },
+  {
+    "rank": 790,
+    "token": "gedanken",
+    "zipf": 5.03
+  },
+  {
+    "rank": 791,
+    "token": "gehören",
+    "zipf": 5.03
+  },
+  {
+    "rank": 792,
+    "token": "gemeinde",
+    "zipf": 5.03
+  },
+  {
+    "rank": 793,
+    "token": "gutes",
+    "zipf": 5.03
+  },
+  {
+    "rank": 794,
+    "token": "herz",
+    "zipf": 5.03
+  },
+  {
+    "rank": 795,
+    "token": "jahres",
+    "zipf": 5.03
+  },
+  {
+    "rank": 796,
+    "token": "januar",
+    "zipf": 5.03
+  },
+  {
+    "rank": 797,
+    "token": "jeweils",
+    "zipf": 5.03
+  },
+  {
+    "rank": 798,
+    "token": "nutzen",
+    "zipf": 5.03
+  },
+  {
+    "rank": 799,
+    "token": "nähe",
+    "zipf": 5.03
+  },
+  {
+    "rank": 800,
+    "token": "siehe",
+    "zipf": 5.03
+  },
+  {
+    "rank": 801,
+    "token": "sinn",
+    "zipf": 5.03
+  },
+  {
+    "rank": 802,
+    "token": "stuttgart",
+    "zipf": 5.03
+  },
+  {
+    "rank": 803,
+    "token": "sucht",
+    "zipf": 5.03
+  },
+  {
+    "rank": 804,
+    "token": "vorher",
+    "zipf": 5.03
+  },
+  {
+    "rank": 805,
+    "token": "welcher",
+    "zipf": 5.03
+  },
+  {
+    "rank": 806,
+    "token": "z.b",
+    "zipf": 5.03
+  },
+  {
+    "rank": 807,
+    "token": "bereit",
+    "zipf": 5.02
+  },
+  {
+    "rank": 808,
+    "token": "daten",
+    "zipf": 5.02
+  },
+  {
+    "rank": 809,
+    "token": "deinem",
+    "zipf": 5.02
+  },
+  {
+    "rank": 810,
+    "token": "falsch",
+    "zipf": 5.02
+  },
+  {
+    "rank": 811,
+    "token": "fertig",
+    "zipf": 5.02
+  },
+  {
+    "rank": 812,
+    "token": "foto",
+    "zipf": 5.02
+  },
+  {
+    "rank": 813,
+    "token": "häufig",
+    "zipf": 5.02
+  },
+  {
+    "rank": 814,
+    "token": "interesse",
+    "zipf": 5.02
+  },
+  {
+    "rank": 815,
+    "token": "kultur",
+    "zipf": 5.02
+  },
+  {
+    "rank": 816,
+    "token": "könig",
+    "zipf": 5.02
+  },
+  {
+    "rank": 817,
+    "token": "la",
+    "zipf": 5.02
+  },
+  {
+    "rank": 818,
+    "token": "luft",
+    "zipf": 5.02
+  },
+  {
+    "rank": 819,
+    "token": "lösung",
+    "zipf": 5.02
+  },
+  {
+    "rank": 820,
+    "token": "nen",
+    "zipf": 5.02
+  },
+  {
+    "rank": 821,
+    "token": "reihe",
+    "zipf": 5.02
+  },
+  {
+    "rank": 822,
+    "token": "schöne",
+    "zipf": 5.02
+  },
+  {
+    "rank": 823,
+    "token": "stimme",
+    "zipf": 5.02
+  },
+  {
+    "rank": 824,
+    "token": "boden",
+    "zipf": 5.01
+  },
+  {
+    "rank": 825,
+    "token": "bruder",
+    "zipf": 5.01
+  },
+  {
+    "rank": 826,
+    "token": "erreichen",
+    "zipf": 5.01
+  },
+  {
+    "rank": 827,
+    "token": "februar",
+    "zipf": 5.01
+  },
+  {
+    "rank": 828,
+    "token": "frankreich",
+    "zipf": 5.01
+  },
+  {
+    "rank": 829,
+    "token": "fussball",
+    "zipf": 5.01
+  },
+  {
+    "rank": 830,
+    "token": "heraus",
+    "zipf": 5.01
+  },
+  {
+    "rank": 831,
+    "token": "informationen",
+    "zipf": 5.01
+  },
+  {
+    "rank": 832,
+    "token": "kennt",
+    "zipf": 5.01
+  },
+  {
+    "rank": 833,
+    "token": "kritik",
+    "zipf": 5.01
+  },
+  {
+    "rank": 834,
+    "token": "manche",
+    "zipf": 5.01
+  },
+  {
+    "rank": 835,
+    "token": "neuer",
+    "zipf": 5.01
+  },
+  {
+    "rank": 836,
+    "token": "nochmal",
+    "zipf": 5.01
+  },
+  {
+    "rank": 837,
+    "token": "opfer",
+    "zipf": 5.01
+  },
+  {
+    "rank": 838,
+    "token": "passt",
+    "zipf": 5.01
+  },
+  {
+    "rank": 839,
+    "token": "plötzlich",
+    "zipf": 5.01
+  },
+  {
+    "rank": 840,
+    "token": "region",
+    "zipf": 5.01
+  },
+  {
+    "rank": 841,
+    "token": "richtige",
+    "zipf": 5.01
+  },
+  {
+    "rank": 842,
+    "token": "schwarz",
+    "zipf": 5.01
+  },
+  {
+    "rank": 843,
+    "token": "seid",
+    "zipf": 5.01
+  },
+  {
+    "rank": 844,
+    "token": "setzt",
+    "zipf": 5.01
+  },
+  {
+    "rank": 845,
+    "token": "situation",
+    "zipf": 5.01
+  },
+  {
+    "rank": 846,
+    "token": "sonntag",
+    "zipf": 5.01
+  },
+  {
+    "rank": 847,
+    "token": "unten",
+    "zipf": 5.01
+  },
+  {
+    "rank": 848,
+    "token": "warten",
+    "zipf": 5.01
+  },
+  {
+    "rank": 849,
+    "token": "wirtschaft",
+    "zipf": 5.01
+  },
+  {
+    "rank": 850,
+    "token": "anderer",
+    "zipf": 5.0
+  },
+  {
+    "rank": 851,
+    "token": "bevölkerung",
+    "zipf": 5.0
+  },
+  {
+    "rank": 852,
+    "token": "darin",
+    "zipf": 5.0
+  },
+  {
+    "rank": 853,
+    "token": "deutscher",
+    "zipf": 5.0
+  },
+  {
+    "rank": 854,
+    "token": "firma",
+    "zipf": 5.0
+  },
+  {
+    "rank": 855,
+    "token": "gedacht",
+    "zipf": 5.0
+  },
+  {
+    "rank": 856,
+    "token": "geschrieben",
+    "zipf": 5.0
+  },
+  {
+    "rank": 857,
+    "token": "gewinnen",
+    "zipf": 5.0
+  },
+  {
+    "rank": 858,
+    "token": "hohen",
+    "zipf": 5.0
+  },
+  {
+    "rank": 859,
+    "token": "kamen",
+    "zipf": 5.0
+  },
+  {
+    "rank": 860,
+    "token": "kleiner",
+    "zipf": 5.0
+  },
+  {
+    "rank": 861,
+    "token": "kreis",
+    "zipf": 5.0
+  },
+  {
+    "rank": 862,
+    "token": "körper",
+    "zipf": 5.0
+  },
+  {
+    "rank": 863,
+    "token": "lass",
+    "zipf": 5.0
+  },
+  {
+    "rank": 864,
+    "token": "länger",
+    "zipf": 5.0
+  },
+  {
+    "rank": 865,
+    "token": "mitglieder",
+    "zipf": 5.0
+  },
+  {
+    "rank": 866,
+    "token": "nachrichten",
+    "zipf": 5.0
+  },
+  {
+    "rank": 867,
+    "token": "punkt",
+    "zipf": 5.0
+  },
+  {
+    "rank": 868,
+    "token": "rede",
+    "zipf": 5.0
+  },
+  {
+    "rank": 869,
+    "token": "typ",
+    "zipf": 5.0
+  },
+  {
+    "rank": 870,
+    "token": "verein",
+    "zipf": 5.0
+  },
+  {
+    "rank": 871,
+    "token": "verwendet",
+    "zipf": 5.0
+  },
+  {
+    "rank": 872,
+    "token": "zeiten",
+    "zipf": 5.0
+  },
+  {
+    "rank": 873,
+    "token": "ausbildung",
+    "zipf": 4.99
+  },
+  {
+    "rank": 874,
+    "token": "beginn",
+    "zipf": 4.99
+  },
+  {
+    "rank": 875,
+    "token": "beispielsweise",
+    "zipf": 4.99
+  },
+  {
+    "rank": 876,
+    "token": "deswegen",
+    "zipf": 4.99
+  },
+  {
+    "rank": 877,
+    "token": "ergebnis",
+    "zipf": 4.99
+  },
+  {
+    "rank": 878,
+    "token": "eure",
+    "zipf": 4.99
+  },
+  {
+    "rank": 879,
+    "token": "freundin",
+    "zipf": 4.99
+  },
+  {
+    "rank": 880,
+    "token": "gestellt",
+    "zipf": 4.99
+  },
+  {
+    "rank": 881,
+    "token": "grünen",
+    "zipf": 4.99
+  },
+  {
+    "rank": 882,
+    "token": "kenne",
+    "zipf": 4.99
+  },
+  {
+    "rank": 883,
+    "token": "kindern",
+    "zipf": 4.99
+  },
+  {
+    "rank": 884,
+    "token": "licht",
+    "zipf": 4.99
+  },
+  {
+    "rank": 885,
+    "token": "markt",
+    "zipf": 4.99
+  },
+  {
+    "rank": 886,
+    "token": "mittlerweile",
+    "zipf": 4.99
+  },
+  {
+    "rank": 887,
+    "token": "monat",
+    "zipf": 4.99
+  },
+  {
+    "rank": 888,
+    "token": "offen",
+    "zipf": 4.99
+  },
+  {
+    "rank": 889,
+    "token": "politiker",
+    "zipf": 4.99
+  },
+  {
+    "rank": 890,
+    "token": "politische",
+    "zipf": 4.99
+  },
+  {
+    "rank": 891,
+    "token": "rechte",
+    "zipf": 4.99
+  },
+  {
+    "rank": 892,
+    "token": "regel",
+    "zipf": 4.99
+  },
+  {
+    "rank": 893,
+    "token": "russland",
+    "zipf": 4.99
+  },
+  {
+    "rank": 894,
+    "token": "solchen",
+    "zipf": 4.99
+  },
+  {
+    "rank": 895,
+    "token": "staat",
+    "zipf": 4.99
+  },
+  {
+    "rank": 896,
+    "token": "teilweise",
+    "zipf": 4.99
+  },
+  {
+    "rank": 897,
+    "token": "unserem",
+    "zipf": 4.99
+  },
+  {
+    "rank": 898,
+    "token": "weder",
+    "zipf": 4.99
+  },
+  {
+    "rank": 899,
+    "token": "acht",
+    "zipf": 4.98
+  },
+  {
+    "rank": 900,
+    "token": "bedeutung",
+    "zipf": 4.98
+  },
+  {
+    "rank": 901,
+    "token": "europäischen",
+    "zipf": 4.98
+  },
+  {
+    "rank": 902,
+    "token": "fc",
+    "zipf": 4.98
+  },
+  {
+    "rank": 903,
+    "token": "folgenden",
+    "zipf": 4.98
+  },
+  {
+    "rank": 904,
+    "token": "gefallen",
+    "zipf": 4.98
+  },
+  {
+    "rank": 905,
+    "token": "hälfte",
+    "zipf": 4.98
+  },
+  {
+    "rank": 906,
+    "token": "lag",
+    "zipf": 4.98
+  },
+  {
+    "rank": 907,
+    "token": "martin",
+    "zipf": 4.98
+  },
+  {
+    "rank": 908,
+    "token": "programm",
+    "zipf": 4.98
+  },
+  {
+    "rank": 909,
+    "token": "reicht",
+    "zipf": 4.98
+  },
+  {
+    "rank": 910,
+    "token": "schüler",
+    "zipf": 4.98
+  },
+  {
+    "rank": 911,
+    "token": "selten",
+    "zipf": 4.98
+  },
+  {
+    "rank": 912,
+    "token": "sieben",
+    "zipf": 4.98
+  },
+  {
+    "rank": 913,
+    "token": "sowas",
+    "zipf": 4.98
+  },
+  {
+    "rank": 914,
+    "token": "text",
+    "zipf": 4.98
+  },
+  {
+    "rank": 915,
+    "token": "unbedingt",
+    "zipf": 4.98
+  },
+  {
+    "rank": 916,
+    "token": "unterwegs",
+    "zipf": 4.98
+  },
+  {
+    "rank": 917,
+    "token": "verbindung",
+    "zipf": 4.98
+  },
+  {
+    "rank": 918,
+    "token": "wenigstens",
+    "zipf": 4.98
+  },
+  {
+    "rank": 919,
+    "token": "zeitung",
+    "zipf": 4.98
+  },
+  {
+    "rank": 920,
+    "token": "zuvor",
+    "zipf": 4.98
+  },
+  {
+    "rank": 921,
+    "token": "ahnung",
+    "zipf": 4.97
+  },
+  {
+    "rank": 922,
+    "token": "bürger",
+    "zipf": 4.97
+  },
+  {
+    "rank": 923,
+    "token": "eins",
+    "zipf": 4.97
+  },
+  {
+    "rank": 924,
+    "token": "erfahrung",
+    "zipf": 4.97
+  },
+  {
+    "rank": 925,
+    "token": "erklären",
+    "zipf": 4.97
+  },
+  {
+    "rank": 926,
+    "token": "erzählt",
+    "zipf": 4.97
+  },
+  {
+    "rank": 927,
+    "token": "funktioniert",
+    "zipf": 4.97
+  },
+  {
+    "rank": 928,
+    "token": "grad",
+    "zipf": 4.97
+  },
+  {
+    "rank": 929,
+    "token": "grösste",
+    "zipf": 4.97
+  },
+  {
+    "rank": 930,
+    "token": "hohe",
+    "zipf": 4.97
+  },
+  {
+    "rank": 931,
+    "token": "indem",
+    "zipf": 4.97
+  },
+  {
+    "rank": 932,
+    "token": "kampf",
+    "zipf": 4.97
+  },
+  {
+    "rank": 933,
+    "token": "kraft",
+    "zipf": 4.97
+  },
+  {
+    "rank": 934,
+    "token": "mache",
+    "zipf": 4.97
+  },
+  {
+    "rank": 935,
+    "token": "monaten",
+    "zipf": 4.97
+  },
+  {
+    "rank": 936,
+    "token": "nahm",
+    "zipf": 4.97
+  },
+  {
+    "rank": 937,
+    "token": "okay",
+    "zipf": 4.97
+  },
+  {
+    "rank": 938,
+    "token": "politischen",
+    "zipf": 4.97
+  },
+  {
+    "rank": 939,
+    "token": "projekt",
+    "zipf": 4.97
+  },
+  {
+    "rank": 940,
+    "token": "präsident",
+    "zipf": 4.97
+  },
+  {
+    "rank": 941,
+    "token": "punkte",
+    "zipf": 4.97
+  },
+  {
+    "rank": 942,
+    "token": "sport",
+    "zipf": 4.97
+  },
+  {
+    "rank": 943,
+    "token": "tat",
+    "zipf": 4.97
+  },
+  {
+    "rank": 944,
+    "token": "zimmer",
+    "zipf": 4.97
+  },
+  {
+    "rank": 945,
+    "token": "zuerst",
+    "zipf": 4.97
+  },
+  {
+    "rank": 946,
+    "token": "alleine",
+    "zipf": 4.96
+  },
+  {
+    "rank": 947,
+    "token": "druck",
+    "zipf": 4.96
+  },
+  {
+    "rank": 948,
+    "token": "entfernt",
+    "zipf": 4.96
+  },
+  {
+    "rank": 949,
+    "token": "facebook",
+    "zipf": 4.96
+  },
+  {
+    "rank": 950,
+    "token": "fehlt",
+    "zipf": 4.96
+  },
+  {
+    "rank": 951,
+    "token": "genauso",
+    "zipf": 4.96
+  },
+  {
+    "rank": 952,
+    "token": "grössten",
+    "zipf": 4.96
+  },
+  {
+    "rank": 953,
+    "token": "hans",
+    "zipf": 4.96
+  },
+  {
+    "rank": 954,
+    "token": "herren",
+    "zipf": 4.96
+  },
+  {
+    "rank": 955,
+    "token": "hört",
+    "zipf": 4.96
+  },
+  {
+    "rank": 956,
+    "token": "lediglich",
+    "zipf": 4.96
+  },
+  {
+    "rank": 957,
+    "token": "liste",
+    "zipf": 4.96
+  },
+  {
+    "rank": 958,
+    "token": "schauen",
+    "zipf": 4.96
+  },
+  {
+    "rank": 959,
+    "token": "soweit",
+    "zipf": 4.96
+  },
+  {
+    "rank": 960,
+    "token": "stimmen",
+    "zipf": 4.96
+  },
+  {
+    "rank": 961,
+    "token": "wochenende",
+    "zipf": 4.96
+  },
+  {
+    "rank": 962,
+    "token": "beginnt",
+    "zipf": 4.95
+  },
+  {
+    "rank": 963,
+    "token": "bietet",
+    "zipf": 4.95
+  },
+  {
+    "rank": 964,
+    "token": "dran",
+    "zipf": 4.95
+  },
+  {
+    "rank": 965,
+    "token": "dritten",
+    "zipf": 4.95
+  },
+  {
+    "rank": 966,
+    "token": "durchaus",
+    "zipf": 4.95
+  },
+  {
+    "rank": 967,
+    "token": "erwartet",
+    "zipf": 4.95
+  },
+  {
+    "rank": 968,
+    "token": "fallen",
+    "zipf": 4.95
+  },
+  {
+    "rank": 969,
+    "token": "gehe",
+    "zipf": 4.95
+  },
+  {
+    "rank": 970,
+    "token": "inzwischen",
+    "zipf": 4.95
+  },
+  {
+    "rank": 971,
+    "token": "komplett",
+    "zipf": 4.95
+  },
+  {
+    "rank": 972,
+    "token": "kunden",
+    "zipf": 4.95
+  },
+  {
+    "rank": 973,
+    "token": "müsste",
+    "zipf": 4.95
+  },
+  {
+    "rank": 974,
+    "token": "niemals",
+    "zipf": 4.95
+  },
+  {
+    "rank": 975,
+    "token": "on",
+    "zipf": 4.95
+  },
+  {
+    "rank": 976,
+    "token": "schau",
+    "zipf": 4.95
+  },
+  {
+    "rank": 977,
+    "token": "schritt",
+    "zipf": 4.95
+  },
+  {
+    "rank": 978,
+    "token": "staaten",
+    "zipf": 4.95
+  },
+  {
+    "rank": 979,
+    "token": "unterstützung",
+    "zipf": 4.95
+  },
+  {
+    "rank": 980,
+    "token": "verfügung",
+    "zipf": 4.95
+  },
+  {
+    "rank": 981,
+    "token": "verlassen",
+    "zipf": 4.95
+  },
+  {
+    "rank": 982,
+    "token": "wenige",
+    "zipf": 4.95
+  },
+  {
+    "rank": 983,
+    "token": "wirst",
+    "zipf": 4.95
+  },
+  {
+    "rank": 984,
+    "token": "wählen",
+    "zipf": 4.95
+  },
+  {
+    "rank": 985,
+    "token": "angebot",
+    "zipf": 4.94
+  },
+  {
+    "rank": 986,
+    "token": "bett",
+    "zipf": 4.94
+  },
+  {
+    "rank": 987,
+    "token": "blieb",
+    "zipf": 4.94
+  },
+  {
+    "rank": 988,
+    "token": "einzelnen",
+    "zipf": 4.94
+  },
+  {
+    "rank": 989,
+    "token": "erneut",
+    "zipf": 4.94
+  },
+  {
+    "rank": 990,
+    "token": "gefahr",
+    "zipf": 4.94
+  },
+  {
+    "rank": 991,
+    "token": "gefällt",
+    "zipf": 4.94
+  },
+  {
+    "rank": 992,
+    "token": "genannt",
+    "zipf": 4.94
+  },
+  {
+    "rank": 993,
+    "token": "google",
+    "zipf": 4.94
+  },
+  {
+    "rank": 994,
+    "token": "hilft",
+    "zipf": 4.94
+  },
+  {
+    "rank": 995,
+    "token": "klein",
+    "zipf": 4.94
+  },
+  {
+    "rank": 996,
+    "token": "linie",
+    "zipf": 4.94
+  },
+  {
+    "rank": 997,
+    "token": "max",
+    "zipf": 4.94
+  },
+  {
+    "rank": 998,
+    "token": "natur",
+    "zipf": 4.94
+  },
+  {
+    "rank": 999,
+    "token": "schuld",
+    "zipf": 4.94
+  },
+  {
+    "rank": 1000,
+    "token": "top",
+    "zipf": 4.94
+  }
+]

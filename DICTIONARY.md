@@ -8,18 +8,18 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 | :--- | :--- | ---: |
 | Layer 0 | Seeds (emoji, diagram, gesture, example) | 88 |
 | Layer 1 | Defined using Layers 0-0 | 96 |
-| Layer 2 | Defined using Layers 0-1 | 52 |
-| Layer 3 | Defined using Layers 0-2 | 23 |
-| Layer 4 | Defined using Layers 0-3 | 39 |
-| Layer 5 | Defined using Layers 0-4 | 30 |
-| Layer 6 | Defined using Layers 0-5 | 16 |
-| Layer 7 | Defined using Layers 0-6 | 36 |
-| Layer 8 | Defined using Layers 0-7 | 30 |
-| Layer 9 | Defined using Layers 0-8 | 15 |
-| Layer 10 | Defined using Layers 0-9 | 9 |
-| Layer 11 | Defined using Layers 0-10 | 4 |
-| Layer 12 | Defined using Layers 0-11 | 1 |
-| **Total** | **Core vocabulary** | **439** |
+| Layer 2 | Defined using Layers 0-1 | 55 |
+| Layer 3 | Defined using Layers 0-2 | 34 |
+| Layer 4 | Defined using Layers 0-3 | 50 |
+| Layer 5 | Defined using Layers 0-4 | 50 |
+| Layer 6 | Defined using Layers 0-5 | 31 |
+| Layer 7 | Defined using Layers 0-6 | 50 |
+| Layer 8 | Defined using Layers 0-7 | 43 |
+| Layer 9 | Defined using Layers 0-8 | 54 |
+| Layer 10 | Defined using Layers 0-9 | 30 |
+| Layer 11 | Defined using Layers 0-10 | 22 |
+| Layer 12 | Defined using Layers 0-11 | 26 |
+| **Total** | **Core vocabulary** | **629** |
 
 ## Layer 0 — Seed Words
 
@@ -242,6 +242,7 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 - **leer** *(adj)* — nichts ist in dem Ding.
 - **letzte** *(adj)* — nach allen anderen; nichts kommt nach ihm.
 - **morgen** *(adv)* — der Tag nach heute.
+- **Natur** *(noun)* — alles auf der Welt, was nicht von Menschen gemacht ist: Bäume, Wasser, Tiere und die Sonne.
 - **nun** *(adv)* — jetzt, nach dem, was war.
 - **Raum** *(noun)* — ein Teil in einem Haus oder ein großer Platz.
 - **Richtung** *(noun)* — der Weg nach links, rechts, oben, unten oder vor.
@@ -256,6 +257,8 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 - **Stück** *(noun)* — ein Teil von einem Ding, wie ein Teil von einem Brot.
 - **tragen** *(verb)* — etwas nehmen, halten und mit ihm von hier nach dort gehen.
 - **treffen** *(verb)* — zu einem Ort gehen und da einen Menschen sehen.
+- **unterwegs** *(adv)* — auf dem Weg von einem Ort zu einem anderen Ort, nicht zu Hause.
+- **verlassen** *(verb)* — von einem Ort oder von einem Menschen weg gehen und nicht mehr dort bleiben.
 - **verlieren** *(verb)* — etwas nicht mehr haben, weil es weg ist oder weil ein anderer es bekommt.
 - **wach** *(adj)* — nicht schlafen; die Augen sind offen und du hörst.
 - **weich** *(adj)* — nicht hart; die Hand geht leicht in es.
@@ -271,21 +274,32 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 - **Anfang** *(noun)* — der erste Teil; vor allem anderen.
 - **beginnen** *(verb)* — das erste Stück von etwas machen.
 - **beide** *(det)* — der eine und der andere zusammen; zwei Dinge zusammen.
+- **drauf** *(adv)* — nicht unter diesem Ding und nicht in ihm, sondern kurz für auf dieser Sache.
 - **drei** *(num)* — zwei und eins.
+- **eigen** *(adj)* — was zu dir selbst gehört: dein Ding und nicht von einem anderen Menschen.
 - **Eltern** *(noun)* — Mutter und Vater zusammen.
+- **euer** *(det)* — das Wort für Dinge, die zu euch allen gehören: ihr habt es.
 - **gegenüber** *(prep)* — auf der anderen Seite von dem Weg oder dem Tisch, mit dem Gesicht zu dir.
+- **Gemeinde** *(noun)* — eine kleine Stadt oder ein Ort mit den Menschen, die dort zusammen leben.
 - **Gruppe** *(noun)* — einige Menschen oder Dinge zusammen.
 - **Land** *(noun)* — ein großer Raum auf der Welt, wie Deutschland, mit Städten, Menschen, Bäumen und Wasser.
 - **manche** *(det)* — einige Menschen oder einige Dinge, nicht alle.
+- **Markt** *(noun)* — ein offener Platz oder Raum, wo viele Menschen Dinge kaufen und Geld geben.
+- **Mitarbeiter** *(noun)* — ein Mensch, der mit anderen Menschen zusammen für Geld an einem Ort arbeitet.
 - **neben** *(prep)* — hier an der Seite, links oder rechts von dir.
 - **nur** *(adv)* — nicht mehr als das eine: kein anderes Ding, keine andere Person und nichts dazu.
 - **Paar** *(noun)* — zwei Dinge oder zwei Menschen zusammen.
+- **per** *(prep)* — ein kurzes Wort für durch oder mit: auf welchem Weg man etwas gibt oder macht.
+- **raus** *(adv)* — kurz beim Sprechen für aus einem Raum weg auf die offene Straße.
 - **sagen** *(verb)* — mit dem Mund ein Wort oder viele Wörter zu jemandem sprechen.
 - **sehr** *(adv)* — viel mehr als wenig oder etwas: vor einem Wort (wie gut, groß oder schnell) zeigt es noch viel mehr davon.
 - **sich** *(pron)* — ein kleines Wort für er, sie oder es: eine Person macht etwas selbst für diese eine Person — nicht für einen anderen Menschen.
 - **so** *(adv)* — auf diese Art, wie ich es dir jetzt mit der Hand zeige oder spreche.
+- **Text** *(noun)* — viele Wörter zusammen auf einer Seite oder in einem Buch.
 - **Tod** *(noun)* — das Ende von dem Leben; ein Mensch oder Tier lebt nicht mehr.
+- **Verbindung** *(noun)* — ein Weg oder ein Stück, das zwei Dinge, Orte oder Menschen zusammen bringt.
 - **vier** *(num)* — zwei und zwei.
+- **Weise** *(noun)* — wie jemand lebt oder spricht — oft hört man es zusammen mit Art.
 - **Woche** *(noun)* — einige Tage zusammen, mehr als zwei Tage und weniger als ein Jahr.
 - **Zahl** *(noun)* — eins, zwei und mehr; ein Wort für wie viel.
 - **Zeit** *(noun)* — was die Uhr zeigt und was immer geht: Tag und Nacht, heute, gestern und morgen.
@@ -299,6 +313,7 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 - **auch** *(adv)* — nicht nur das eine, sondern das andere noch dazu: du hast Brot, und ich habe Brot.
 - **bald** *(adv)* — nach kleiner Zeit, nicht nach langer Zeit.
 - **besonders** *(adv)* — mehr als bei anderen Dingen; sehr.
+- **Bevölkerung** *(noun)* — alle Menschen zusammen, die in einer Stadt oder in einem Land leben.
 - **bis** *(prep)* — von hier zu einem Ort oder einer Zeit, wo das Ende ist.
 - **Boden** *(noun)* — unten in einem Zimmer oder unter den Bäumen: darauf gehst und stehst du.
 - **dass** *(conj)* — ein Wort vor dem, was du sagst oder denkst.
@@ -306,65 +321,95 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 - **doch** *(part)* — nicht nein, aber ja; gegen das, was ein Mensch sagt.
 - **einfach** *(adv)* — nicht schwer; ohne viele Teile und so leicht zu machen, wie ein kleines Kind es gut macht.
 - **einmal** *(adv)* — nur eins in der Zeit; ein Tag war so.
+- **einzig** *(adj)* — nur eins von dieser Art, und es gibt kein zweites.
 - **fast** *(adv)* — sehr viel, nur ein wenig nicht.
 - **früher** *(adv)* — in der Zeit vor heute.
 - **fünf** *(num)* — vier und eins.
 - **gerade** *(adv)* — jetzt, in diesem kleinen Teil von der Zeit.
 - **gleich** *(adj)* — so wie das andere Ding.
+- **häufig** *(adj)* — sehr oft und viele Zeiten, nicht nur selten.
 - **kaum** *(adv)* — nur sehr wenig.
 - **Kraft** *(noun)* — das im Körper und in den Händen: ein Mensch nimmt oder hält so etwas Schweres leicht.
 - **laufen** *(verb)* — sehr schnell gehen.
+- **lediglich** *(adv)* — nur und nicht mehr als das.
 - **leider** *(adv)* — es ist so, und es ist schlecht für dich.
 - **mehrere** *(det)* — mehr als eins, aber nicht sehr viele.
 - **meist** *(det)* — sehr viele von allen, mehr als die anderen.
+- **Menge** *(noun)* — wie viel von etwas da ist, oft sehr viele Dinge zusammen.
 - **Minute** *(noun)* — ein sehr kleiner Teil von dem Tag.
 - **Moment** *(noun)* — ein sehr kleiner Teil von der Zeit.
+- **Monat** *(noun)* — ein Teil von einem Jahr, der länger als eine Woche ist und viele Tage hat.
 - **Name** *(noun)* — ein Wort für einen Menschen, ein Tier oder ein Land (wie Deutschland); jeder Mensch hat es.
 - **passieren** *(verb)* — etwas Neues kommt in der Zeit und ist dann da: man sieht es und fragt, was da ist.
 - **Punkt** *(noun)* — ein sehr kleiner Ort.
+- **Region** *(noun)* — ein großer Teil von einem Land, mit vielen Städten und Orten zusammen.
+- **schließlich** *(adv)* — am Ende von allem, nach langer Zeit.
 - **setzen** *(verb)* — etwas auf einen Platz geben, so wie auf einen Stuhl.
 - **sofort** *(adv)* — jetzt, ohne Zeit.
 - **solcher** *(det)* — ein Ding oder ein Mensch so wie dieser.
 - **Sprache** *(noun)* — wie die Menschen in einem Land sprechen und schreiben, wie in Deutschland.
 - **später** *(adv)* — nicht jetzt, nach dieser Zeit.
 - **voll** *(adj)* — sehr viel ist in dem Ding; nichts mehr geht in es.
+- **vorbei** *(adv)* — zu Ende in der Zeit, oder kurz neben einem Ding oder Ort weiter.
+- **wann** *(adv)* — eine Frage nach der Zeit: an welchem Tag oder zu welcher Uhr?
 - **weit** *(adj)* — sehr lang von hier nach dort.
 - **werden** *(verb)* — etwas war nicht so, und jetzt ist es so.
 - **wirklich** *(adv)* — so wie es ist; nicht nur im Kopf.
 - **zehn** *(num)* — so viel wie an zwei Händen zusammen.
 - **Zukunft** *(noun)* — die Zeit nach heute und nach morgen.
+- **übrigens** *(adv)* — noch schnell dazu gesagt, ein kleiner neuer Gedanke.
 
 ## Layer 5
 
+- **acht** *(num)* — die Zahl nach vier und vier zusammen, zwei weniger als zehn.
+- **bestehen** *(verb)* — nicht enden und nicht fallen, oder aus mehreren kleinen Teilen zusammen gemacht sein.
 - **bevor** *(conj)* — das eine passiert, und später passiert das andere.
 - **danach** *(adv)* — nach dem, was passiert ist.
 - **deutsch** *(adj)* — aus Deutschland; wie das Land, die Menschen und die Sprache in Deutschland.
+- **einzeln** *(adj)* — nur ein Ding oder ein Mensch allein, nicht in einer großen Gruppe zusammen.
 - **enden** *(verb)* — nicht mehr weiter gehen; zum letzten Stück kommen.
 - **endlich** *(adv)* — nach langer Zeit passiert es jetzt.
+- **entfernen** *(verb)* — etwas weg von einem Ort nehmen, so dass es nicht mehr da ist.
 - **erzählen** *(verb)* — etwas, das passiert ist, anderen Menschen sagen.
+- **europäisch** *(adj)* — aus dem großen Raum der Länder um Deutschland, zu dem auch das Land Deutschland gehört.
 - **Fall** *(noun)* — etwas, das passiert; eine Sache, über die man spricht.
 - **Form** *(noun)* — wie ein Ding für das Auge ist: groß, klein, lang oder gleich.
 - **ganz** *(adv)* — mit allen Teilen zusammen, nicht nur ein Stück oder ein wenig; vor einem Wort auch wie sehr.
+- **gemeinsam** *(adj)* — alle oder mehrere zusammen, nicht allein.
 - **Grund** *(noun)* — warum etwas passiert.
 - **heißen** *(verb)* — einen Namen haben; was ist dein Name?
+- **Herr** *(noun)* — ein Mann; oft ein gutes Wort vor dem Namen von einem Mann.
+- **jeweils** *(adv)* — jeder von drei Menschen bekommt eins: für jeden allein eins.
+- **Lage** *(noun)* — der Ort, wo etwas liegt, oder wie gerade alles an einer Stelle ist.
 - **lassen** *(verb)* — du machst nichts gegen etwas, und es passiert.
+- **Linie** *(noun)* — ein Weg direkt von einem Punkt zu einem anderen Punkt, gerade auf einer Seite oder einem Bild.
+- **Liste** *(noun)* — viele Wörter oder Namen auf einer Seite, ein Wort nach dem anderen.
 - **Mädchen** *(noun)* — ein junges Kind, das eine Frau wird.
+- **Nachricht** *(noun)* — etwas Neues über das, was in der Welt oder bei einem Menschen gerade passiert ist.
 - **nie** *(adv)* — zu keiner Zeit, an keinem Tag und in keiner Nacht: nicht einmal.
 - **nächste** *(adj)* — das, was nach diesem kommt; nicht weit.
 - **Nähe** *(noun)* — ein Ort, der nicht weit von hier ist.
 - **obwohl** *(conj)* — das eine ist so, und doch passiert das andere.
 - **schließen** *(verb)* — eine Tür, ein Fenster oder ein Buch zu machen, so dass es nicht mehr offen ist.
+- **Schritt** *(noun)* — einmal einen Fuß beim Gehen weiter setzen: ein kleines Stück von einem langen Weg.
+- **sechs** *(num)* — die Zahl eins mehr als fünf: fünf und eins zusammen.
 - **seit** *(prep)* — von einer Zeit früher bis jetzt.
+- **sieben** *(num)* — so viele Tage hat eine Woche: zwei und fünf zusammen.
+- **sowohl** *(conj)* — zusammen mit als auch: nicht nur das eine, sondern auch das andere.
 - **stark** *(adj)* — mit viel Kraft: jemand nimmt oder trägt etwas Schweres leicht.
 - **stellen** *(verb)* — etwas nehmen und so machen, dass es steht.
 - **Stunde** *(noun)* — ein Teil von einem Tag; viele Minuten zusammen.
 - **verschieden** *(adj)* — nicht gleich; das eine ist anders als das andere.
+- **vorher** *(adv)* — in der Zeit vor diesem Moment oder vor einer Sache.
 - **wachsen** *(verb)* — von klein zu groß werden.
 - **warten** *(verb)* — an einem Ort bleiben, bis jemand kommt oder etwas passiert.
+- **weder** *(conj)* — nicht das eine und auch nicht das andere.
 - **wegen** *(prep)* — weil etwas passiert; das macht es.
+- **weiterhin** *(adv)* — auch in der Zukunft noch so wie bis jetzt.
 - **wissen** *(verb)* — im Kopf haben, dass etwas wirklich so ist: man hat es selbst gesehen oder gehört — nicht nur denken.
 - **Wohnung** *(noun)* — mehrere Zimmer in einem Haus, wo eine Familie lebt.
 - **während** *(conj)* — in der gleichen Zeit, in der etwas anderes passiert.
+- **Zeitung** *(noun)* — viele große Seiten mit Sprache und Bildern über das, was gerade auf der Welt passiert.
 - **ändern** *(verb)* — etwas anders machen, dass es nicht gleich bleibt.
 
 ## Layer 6
@@ -373,18 +418,33 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 - **bisschen** *(adv)* — nur ein ganz kleiner Teil oder ein kleines Stück von etwas: wenig, aber mehr als nichts.
 - **denn** *(conj)* — ein Wort wie weil: es zeigt den Grund, warum etwas so ist.
 - **eigentlich** *(adv)* — im Grund; so wie es wirklich ist.
+- **Entwicklung** *(noun)* — wie etwas über die Zeit langsam wächst, sich ändert und neu oder groß wird.
+- **Erfahrung** *(noun)* — das Wissen, das man nicht nur aus einem Buch hat, sondern weil man selbst viel gesehen und gemacht hat.
 - **Geschichte** *(noun)* — was früher wirklich passiert ist, oder was ein Mensch für andere erzählt.
 - **gesund** *(adj)* — dem Körper geht es gut; er ist stark.
+- **Höhe** *(noun)* — wie hoch etwas von ganz unten bis ganz nach oben ist.
+- **insbesondere** *(adv)* — ganz besonders und vor allem anderen.
+- **insgesamt** *(adv)* — alles zusammen genommen als eine ganze Zahl.
 - **Kreis** *(noun)* — eine Form wie die Sonne, ohne Ende.
+- **König** *(noun)* — der erste und große Mann über einem ganzen Land in alter Zeit.
 - **können** *(verb)* — es geht für dich, etwas zu machen: du hast die Kraft, den Weg oder das Wissen dafür.
 - **laut** *(adj)* — man hört es sehr stark.
+- **mittlerweile** *(adv)* — über eine lange Zeit bis heute hat sich vieles langsam geändert.
 - **nachdem** *(conj)* — ein Ding passiert, und danach passiert das andere.
+- **niemals** *(adv)* — nie; zu keiner Zeit und an keinem Tag.
 - **ob** *(conj)* — du fragst und weißt noch nicht: ja oder nein?
+- **plötzlich** *(adv)* — ganz schnell in einem Moment, ohne dass man es vor diesem Moment gedacht hat.
+- **Präsident** *(noun)* — der erste und große Mensch ganz oben in einem Land oder einer großen Gruppe.
 - **rund** *(adj)* — wie die Sonne; eine Form ohne Ende.
 - **Sinn** *(noun)* — der Grund und das, was ein Wort oder eine Sache sagt — auch wie das Sehen mit dem Auge oder das Hören mit dem Ohr.
+- **soweit** *(adv)* — bis zu diesem Moment ist alles gut, mehr weiß ich bis jetzt nicht.
+- **teilweise** *(adv)* — nur zum Teil und nicht ganz.
 - **trotzdem** *(adv)* — obwohl etwas gegen es ist, passiert es.
+- **vergessen** *(verb)* — etwas im Kopf verlieren, so dass man es auf einmal nicht mehr weiß.
 - **wenn** *(conj)* — zu der Zeit, in der etwas passiert, oder für den Fall, dass etwas so ist — dann folgt das andere.
 - **wollen** *(verb)* — du hast den starken Gedanken in deinem Kopf und Herzen: du tust viel, um etwas zu bekommen oder zu machen.
+- **zudem** *(adv)* — wie noch dazu: man gibt noch einen neuen Grund oder ein neues Ding dazu.
+- **zuerst** *(adv)* — ganz am Anfang, vor allem anderen.
 
 ## Layer 7
 
@@ -392,6 +452,7 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 - **also** *(adv)* — wie deshalb oder nun: man denkt kurz nach und sagt dann, was folgt oder was man will.
 - **Antwort** *(noun)* — was du sagst, wenn dich ein Mensch fragt.
 - **bedeuten** *(verb)* — einen Sinn haben; sagen, was ein Wort oder ein Ding ist.
+- **Bedeutung** *(noun)* — der Sinn von einem Wort, einem Bild oder einer Sache: was es dir sagen will.
 - **bitte** *(part)* — du sagst es zu einem Menschen, wenn du etwas willst.
 - **blau** *(adj)* — die Farbe von dem Wasser, wenn es tief ist.
 - **Blick** *(noun)* — wenn du mit den Augen zu etwas siehst.
@@ -399,12 +460,15 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 - **dabei** *(adv)* — mit dem und in der Zeit, wenn es passiert.
 - **damit** *(adv)* — mit dem Ding; und für das, was du willst.
 - **danke** *(part)* — du sagst es zu einem Menschen, wenn er dir etwas Gutes gibt.
+- **dennoch** *(adv)* — trotzdem; obwohl das andere war, passiert es doch.
 - **deutlich** *(adj)* — so, dass man es gut sehen oder hören kann.
 - **dürfen** *(verb)* — wie können, aber weil jemand ja sagt und nicht nein: ein Mensch lässt dich es machen.
 - **Frage** *(noun)* — die Wörter, wenn ein Mensch etwas fragt.
 - **Freude** *(noun)* — das Gute und Warme in dir und im Herzen, wenn etwas Schönes passiert und du lachen willst.
 - **Gefühl** *(noun)* — Das, was in dir passiert, wenn du etwas siehst. Es kommt einfach. Manchmal ist es gut. Manchmal ist es schlecht.
 - **geschlossen** *(adj)* — nicht offen; du kannst nicht in das Haus gehen.
+- **Grad** *(noun)* — ein kleines Teil dafür, wie warm oder kalt etwas ist, oder ein kleines Teil von einem Kreis.
+- **hallo** *(part)* — ein gutes Wort, wenn man einen Menschen trifft: guten Tag!
 - **Hilfe** *(noun)* — wenn ein Mensch für einen anderen Menschen etwas Gutes macht.
 - **krank** *(adj)* — dem Körper geht es schlecht; er ist nicht gesund.
 - **leise** *(adj)* — nicht laut; man hört es nicht stark.
@@ -412,27 +476,39 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 - **lieber** *(adv)* — du willst das eine mehr als das andere.
 - **Morgen** *(noun)* — die erste Zeit am Tag, wenn die Sonne kommt.
 - **möglich** *(adj)* — man kann es machen; es kann passieren.
+- **Möglichkeit** *(noun)* — ein offener Weg dafür, dass etwas passieren oder gemacht werden kann.
 - **müde** *(adj)* — du willst schlafen, weil du keine Kraft mehr hast.
 - **müssen** *(verb)* — du kannst nicht nein sagen; du machst es.
+- **nennen** *(verb)* — den Namen von einem Menschen, einem Tier oder einer Sache laut sagen.
 - **ruhig** *(adj)* — mit Ruhe; nicht laut und nicht schnell.
 - **schon** *(adv)* — früher als du denkst; nicht mehr warten, denn es ist jetzt da.
+- **Sommer** *(noun)* — die warme Zeit im Jahr, wenn die Sonne lange am Tag da ist und es nicht kalt ist.
 - **sonst** *(adv)* — wenn das nicht ist, dann das andere.
 - **Sorge** *(noun)* — wenn du viel über etwas Schlechtes denkst.
 - **Stimme** *(noun)* — was du hörst, wenn ein Mensch spricht.
+- **Vergleich** *(noun)* — wenn man auf zwei Dinge sieht, um zu wissen, was gleich und was anders ist.
 - **versuchen** *(verb)* — etwas machen wollen und sehen, ob es geht.
 - **vielleicht** *(adv)* — es kann ja sein, oder es kann nein sein.
+- **Wahl** *(noun)* — wenn man zwischen zwei oder mehr Dingen das nimmt, was man am meisten will.
 - **weiß** *(adj)* — die Farbe von Licht, wenn es sehr hell ist.
+- **wenigstens** *(adv)* — wenn auch nicht alles, so doch ein kleiner Teil.
+- **wobei** *(conj)* — während dieser Zeit oder wenn man bei dieser Sache noch etwas sagt.
 - **wohl** *(adv)* — so denkt man; ja, es kann so sein.
+- **wählen** *(verb)* — zwischen zwei oder mehr Dingen das nehmen, was man am meisten will.
 - **Ziel** *(noun)* — der Ort oder das Ding, zu dem du gehen willst.
+- **ziemlich** *(adv)* — mehr als ein bisschen, aber noch nicht ganz sehr viel.
+- **zumindest** *(adv)* — wenn nicht alles, so doch ein kleiner Teil und nicht weniger.
 
 ## Layer 8
 
 - **Alter** *(noun)* — wie viele Jahre ein Mensch oder ein Baum schon lebt.
 - **Angst** *(noun)* — ein schlechtes Gefühl, wenn etwas Schlechtes passieren kann.
 - **Arbeit** *(noun)* — Das, was du machst, wenn du es nicht aus Freude machst.
+- **außer** *(prep)* — nicht dieses eine Teil mit dabei: alle anderen, aber nicht dieses.
 - **Beispiel** *(noun)* — ein Fall, der dir deutlich zeigt, wie etwas ist oder was ein Wort bedeutet — wie Haus für ein großes Ding oder Deutschland für ein Land.
 - **bewegen** *(verb)* — nicht ruhig an einem Ort bleiben; die Hand, den Fuß oder ein Ding nach links, rechts, oben oder unten bringen.
 - **Dank** *(noun)* — die guten Wörter und das Gefühl, wenn jemand dir Hilfe gibt und du danke sagst.
+- **Erfolg** *(noun)* — wenn eine Sache, an der du lange arbeitest, am Ende sehr gut wird und du dein Ziel hast.
 - **erst** *(adv)* — nicht schon früher, sondern nicht vor dieser Zeit (wie nicht vor jetzt oder nicht vor morgen); auch ganz am Anfang.
 - **fehlen** *(verb)* — nicht da sein, obwohl man es braucht.
 - **fertig** *(adj)* — du hast es gemacht, jetzt musst du nichts mehr machen.
@@ -440,12 +516,17 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 - **gerne** *(adv)* — mit Freude; du willst es.
 - **Glück** *(noun)* — ein sehr gutes Gefühl, wenn etwas Schönes passiert.
 - **glücklich** *(adj)* — viel Freude in dir; es geht dir sehr gut.
+- **heraus** *(adv)* — aus einem geschlossenen Raum oder Haus nach der Straße zu mir.
+- **Internet** *(noun)* — der große Raum aus Wissen, Sprache und Bildern für die Welt, in dem Menschen schnell lesen und schreiben.
 - **kennen** *(verb)* — schon gesehen haben und wissen, wer oder was es ist.
 - **kosten** *(verb)* — so viel Geld muss man dafür geben.
+- **Kunde** *(noun)* — ein Mensch, der in einem Haus etwas für Geld kauft oder Hilfe nimmt.
 - **lernen** *(verb)* — etwas Neues hören, sehen oder lesen, bis du es im Kopf hast und weißt oder kannst.
 - **Liebe** *(noun)* — ein großes gutes Gefühl, wenn ein Mensch einen Menschen liebt.
 - **Luft** *(noun)* — das um uns und über dem Land, das man nicht sieht, aber im Körper und im Mund braucht, um zu leben.
 - **mal** *(part)* — als kleines Wort in einer Bitte (wie: gib mir das doch!), oder um mit einer Zahl zu sagen, wie oft etwas passiert.
+- **Medien** *(noun)* — Bücher, Bilder und Stimmen, durch die viele Menschen alles von der Welt hören und sehen.
+- **mindestens** *(adv)* — nicht weniger als diese Zahl, vielleicht aber noch mehr.
 - **Musik** *(noun)* — was man hört und was Freude macht.
 - **nutzen** *(verb)* — etwas nehmen und damit etwas machen, weil es hilft.
 - **Preis** *(noun)* — wie viel Geld man für etwas geben muss.
@@ -453,48 +534,157 @@ Every defined word uses only simpler words from lower layers, grounded by Layer 
 - **Regel** *(noun)* — etwas, das sagt, was man machen darf und was nicht.
 - **richtig** *(adj)* — so wie es wirklich ist oder wie eine gute Antwort auf eine Frage ist; ja, nicht anders.
 - **rot** *(adj)* — eine warme, starke Farbe, nicht blau und nicht grün.
+- **schauen** *(verb)* — mit den Augen ruhig und lange auf etwas sehen.
+- **somit** *(adv)* — also und deshalb folgt das jetzt.
 - **Spiel** *(noun)* — was Kinder oder Menschen zur Freude zusammen machen.
+- **super** *(adj)* — viel besser als nur gut: ein kurzes Wort voller Freude.
+- **unbedingt** *(adv)* — das musst du auf jeden Fall machen — da gibt es kein Nein!
+- **Unterstützung** *(noun)* — wenn ein Mensch einem anderen Menschen gute Hilfe, Kraft oder Geld gibt.
 - **verstehen** *(verb)* — hören oder lesen und dann in dir wissen.
 - **wichtig** *(adj)* — sehr groß für dich; du brauchst es.
 - **wieder** *(adv)* — noch einmal: etwas war früher schon da, war weg und kommt oder passiert jetzt neu.
+- **zuvor** *(adv)* — in der Zeit vor diesem Moment, also früher als das andere.
 
 ## Layer 9
 
+- **Angebot** *(noun)* — etwas, das ein Mensch dir zu einem Preis zum Kaufen oder Machen zeigt: willst du das?
+- **Band** *(noun)* — eine Gruppe von Menschen, die zusammen Musik machen, oder etwas Langes um eine Sache.
+- **Beginn** *(noun)* — der Anfang von einer Zeit, einer Arbeit oder einer Sache; nicht das Ende.
+- **beispielsweise** *(adv)* — ein langes Wort wie zum Beispiel, wenn man einen Fall aus vielen sagt.
+- **bereit** *(adj)* — fertig und offen dafür, etwas jetzt sofort zu beginnen oder zu machen.
+- **Daten** *(noun)* — viele Zahlen, Wörter oder Antworten, die man schreibt und für das Wissen nutzt.
+- **dran** *(adv)* — kurz beim Sprechen für an diesem Ding, oder jetzt kommt deine Zeit im Spiel.
+- **Druck** *(noun)* — starke Kraft gegen eine Sache, oder das Gefühl, wenn etwas sehr schnell fertig sein muss.
+- **Einsatz** *(noun)* — die Arbeit und Kraft, die ein Mensch für eine Sache gibt, oder Geld in einem Spiel.
+- **Ergebnis** *(noun)* — das, was am Ende einer Arbeit, einer Frage oder eines Spiels kommt.
 - **erklären** *(verb)* — so sagen oder zeigen, dass ein anderer Mensch es versteht.
+- **erneut** *(adv)* — noch einmal und wieder von dem Anfang.
+- **erreichen** *(verb)* — nach einem langen Weg oder nach Arbeit endlich bis zu seinem Ziel kommen.
 - **falsch** *(adj)* — nicht richtig: eine Antwort oder eine Sache, die nicht so ist, wie sie wirklich ist.
 - **fest** *(adj)* — stark, man kann es nicht mit der Hand bewegen.
+- **Film** *(noun)* — eine Geschichte mit Bildern, die sich bewegen, und mit Stimmen zum Sehen und Hören.
+- **Firma** *(noun)* — eine Gruppe für Arbeit und Geld: hier arbeiten viele Menschen und machen Autos oder Brot.
+- **führen** *(verb)* — vor einem Menschen oder einer Gruppe gehen und den richtigen Weg zeigen.
 - **gewinnen** *(verb)* — in einem Spiel der Beste sein und etwas bekommen.
 - **glauben** *(verb)* — etwas in dir für richtig halten, auch wenn du es nicht siehst.
+- **Job** *(noun)* — eine Arbeit, für die ein Mensch Geld bekommt.
 - **klar** *(adj)* — wie Wasser, durch das man alles sieht; leicht zu verstehen.
+- **komplett** *(adj)* — ganz voll mit allen Teilen, nichts fehlt.
+- **Kultur** *(noun)* — Musik, Bücher, Bilder, Sprache und die Art zu leben der Menschen in einem Land.
+- **Kunst** *(noun)* — schöne Bilder, Musik oder Geschichten, die ein Mensch mit seinen Händen und Ideen macht.
+- **Lösung** *(noun)* — die richtige Antwort für ein Problem oder für eine schwere Frage.
+- **nochmal** *(adv)* — kurz beim Sprechen für noch einmal: die gleiche Sache zum zweiten Mal tun.
+- **Partei** *(noun)* — eine große Gruppe von Menschen mit den gleichen Ideen über Regeln und das Land.
+- **Politiker** *(noun)* — ein Mensch, der für ein Land arbeitet und neue Regeln für die Menschen macht.
+- **politisch** *(adj)* — für ein Land, seine Regeln und die Arbeit für die Menschen dort.
+- **Prozent** *(noun)* — ein kleiner Teil von zehn mal zehn gleichen Teilen zusammen.
 - **Recht** *(noun)* — was ein Mensch machen darf, weil es gut und richtig ist.
+- **Regierung** *(noun)* — die wichtige Gruppe von Menschen ganz oben, die für ein Land arbeitet und die Regeln macht.
+- **reichen** *(verb)* — genug da sein, so dass man nicht mehr braucht, oder jemandem etwas mit der Hand geben.
+- **schaffen** *(verb)* — etwas Schweres nach viel Arbeit endlich gut zu Ende machen, oder etwas Neues bauen.
 - **Schule** *(noun)* — ein Haus, in dem Kinder lernen.
 - **sollen** *(verb)* — wie müssen, aber leichter: ein anderer Mensch oder eine Regel will, dass du etwas machst.
 - **Spaß** *(noun)* — viel Freude beim Spielen oder Lachen.
+- **Sport** *(noun)* — wenn Menschen ihren Körper schnell bewegen, laufen oder zusammen spielen, um gesund und stark zu sein.
 - **suchen** *(verb)* — etwas, das weg ist, wieder sehen und haben wollen: du siehst überall nach und fragst, wo es ist.
+- **Team** *(noun)* — eine kleine Gruppe von Menschen, die zusammen arbeiten oder zusammen spielen.
+- **Titel** *(noun)* — der Name von einem Buch, einem Bild, einer Geschichte oder einem wichtigen Menschen.
+- **toll** *(adj)* — ein warmes Wort voller Freude, wenn ein Tag oder ein Spiel sehr schön ist.
 - **traurig** *(adj)* — nicht glücklich; du willst weinen.
+- **trotz** *(prep)* — obwohl etwas Schweres oder ein Problem da ist.
+- **Verein** *(noun)* — eine Gruppe von Menschen, die sich oft treffen, weil sie die gleichen Dinge gern machen oder spielen.
+- **Verfügung** *(noun)* — etwas liegt da für dich: du kannst es nehmen und nutzen, wenn du es brauchst.
+- **verwenden** *(verb)* — etwas für eine Arbeit oder für ein Ziel nutzen.
+- **Video** *(noun)* — eine kurze Geschichte aus Bildern, die sich bewegen, und mit Stimmen zum Sehen und Hören.
+- **völlig** *(adv)* — ganz voll und mit allen Teilen, ohne dass etwas fehlt.
 - **Wert** *(noun)* — wie wichtig etwas ist; wie viel Geld es kostet.
+- **Wirtschaft** *(noun)* — alles in einem Land mit Arbeit, Geld, Kaufen und Bauen von Dingen.
 - **ziehen** *(verb)* — etwas mit der Hand zu dir bewegen.
 - **zurück** *(adv)* — wieder zu dem Ort, wo du warst.
 
 ## Layer 10
 
+- **Ausbildung** *(noun)* — das Lernen für eine feste Arbeit nach der Schule, direkt an einem Ort mit Arbeit.
+- **Bahn** *(noun)* — ein langer, fester Weg, oder das große schnelle Ding darauf, mit dem viele Leute fahren.
+- **Bereich** *(noun)* — ein klarer Teil von einem Haus, einer Arbeit oder von einer Stadt.
+- **Bürger** *(noun)* — ein Mensch, der zu einer Stadt oder zu einem Land wie Deutschland gehört und dort sein Recht hat.
 - **echt** *(adj)* — wirklich so und nicht falsch.
+- **Entscheidung** *(noun)* — am Ende von einem Gedanken das klare Ja oder Nein, was man jetzt nehmen und tun will.
+- **erwarten** *(verb)* — auf etwas warten und denken oder glauben, dass es bald kommt oder passiert.
 - **Fehler** *(noun)* — etwas, das falsch gemacht wird.
 - **finden** *(verb)* — etwas suchen und es dann sehen oder bekommen.
 - **frei** *(adj)* — nicht in einem Raum geschlossen; niemand hält dich fest, du kannst gehen und tun, was du willst.
+- **handeln** *(verb)* — etwas klar tun, oder Dinge für Geld kaufen und an andere geben.
 - **hoffen** *(verb)* — etwas Gutes für die Zukunft wollen und glauben, dass es passiert.
+- **Information** *(noun)* — ein klares Wissen über eine Sache oder eine neue Sache, die man dir sagt.
+- **Kampf** *(noun)* — wenn zwei Menschen oder Gruppen stark gegen andere sind und gewinnen wollen.
+- **Kirche** *(noun)* — ein großes Haus in einem Ort, in dem Menschen ruhig zusammen sind und an das Gute glauben.
+- **Klasse** *(noun)* — eine Gruppe von Kindern zusammen in der Schule, oder eine sehr gute Art von Dingen.
 - **Meinung** *(noun)* — was ein Mensch über etwas denkt und glaubt.
+- **Meter** *(noun)* — wie weit oder lang etwas ist: ein festes Stück, fast so lang wie ein großer Tisch.
+- **Mitglied** *(noun)* — ein Mensch, der fest zu einer Gruppe gehört und mit ihr zusammen etwas macht.
+- **Programm** *(noun)* — nicht ohne Regel, sondern klare Punkte nach der Zeit für den Tag oder Abend.
+- **Projekt** *(noun)* — eine große, neue Arbeit mit einem festen Ziel, an der man eine Zeit lang arbeitet.
+- **Rahmen** *(noun)* — die vier festen Teile ganz um ein Bild oder um ein Fenster.
+- **Schuld** *(noun)* — wenn ein Mensch etwas Schlechtes oder Falsches getan hat, oder wenn er Geld zurück geben muss.
+- **Schüler** *(noun)* — ein Kind oder junger Mensch, der in die Schule geht und dort lernt.
 - **sicher** *(adj)* — du weißt es gut, es ist nicht falsch.
+- **Sicherheit** *(noun)* — wenn man weiß, dass nichts Schlechtes passiert und alles gut und fest bleibt.
 - **spielen** *(verb)* — etwas nur aus Spaß und Freude machen, nicht als Arbeit — wie Kinder zusammen oder mit Musik.
+- **Staat** *(noun)* — ein großes Land wie Deutschland mit seinen Menschen, festen Regeln und seinem Recht.
+- **System** *(noun)* — viele Teile, die nach festen Regeln zusammen gehören und zusammen arbeiten.
 - **wahr** *(adj)* — wirklich so, nicht falsch.
 
 ## Layer 11
 
+- **Ahnung** *(noun)* — ein kleines Gefühl oder ein kurzer Gedanke von etwas, auch ohne sicheres Wissen.
 - **bestimmt** *(adj)* — ganz sicher; dieses hier und nicht ein anderes.
+- **bieten** *(verb)* — jemandem einen Preis für sein Haus sagen, oder gute Hilfe für alle frei haben.
+- **Chance** *(noun)* — kein sicheres Ja, aber ein guter offener Weg, auf dem man Glück haben kann.
+- **dagegen** *(adv)* — gegen diese Sache oder Meinung; auf der anderen Seite.
+- **durchaus** *(adv)* — nicht nur vielleicht, sondern sicher möglich und ganz recht so.
+- **ernst** *(adj)* — nicht zum Lachen und nicht nur ein Spiel, sondern sehr wichtig und wahr.
+- **Fußball** *(noun)* — ein großes Spiel auf einem freien Platz: zwei Gruppen spielen ein rundes Ding nur mit dem Fuß.
+- **Gefahr** *(noun)* — ein Moment oder Ort, in dem leicht etwas sehr Schlechtes passieren kann und man nicht sicher ist.
 - **genau** *(adv)* — auf den Punkt richtig, mit keinem Fehler: nicht nur fast oder ein bisschen anders.
+- **hinaus** *(adv)* — von hier in einem Raum weg auf den freien Platz und weiter.
+- **Interesse** *(noun)* — wenn man etwas sehr gern sieht, hört oder lernen will, weil man es gut und wichtig findet.
+- **Krieg** *(noun)* — eine lange, sehr schlechte Zeit, in der Länder gegen andere Länder gehen und viele Menschen den Tod finden.
+- **Kritik** *(noun)* — Wörter darüber, was an einer Sache nicht gut oder ein Fehler ist und sich ändern muss.
 - **mögen** *(verb)* — du findest etwas gut und willst es.
 - **natürlich** *(adv)* — ja, ganz klar und sicher: so wie es in der Welt der Bäume, Tiere und Menschen immer ist und nicht anders.
+- **Opfer** *(noun)* — ein Mensch oder Tier, dem durch ein Problem oder einen Fehler etwas sehr Schlechtes passiert.
+- **rein** *(adv)* — kurz beim Sprechen für in ein Haus, oder ganz klar und ohne Fehler.
+- **Rolle** *(noun)* — der Teil, den ein Mensch in einem Spiel, einer Geschichte oder im Leben spielt und macht.
+- **Spieler** *(noun)* — ein Mensch, der bei einem Spiel zusammen mit anderen ist und spielt.
+- **wahrscheinlich** *(adv)* — mehr als nur vielleicht, aber noch kein festes Wissen und nicht ganz sicher.
+- **Wochenende** *(noun)* — die letzten zwei Tage von der Woche, oft frei ohne Schule und Arbeit.
 
 ## Layer 12
 
+- **aufgrund** *(prep)* — wegen einer bestimmten Sache oder aus diesem Grund.
+- **dadurch** *(adv)* — durch genau diese Sache oder auf diesem Weg.
+- **darin** *(adv)* — du hast ein Haus oder ein Buch, und etwas ist dort: genau in ihm.
+- **darum** *(adv)* — genau aus diesem Grund und deshalb, oder kurz für um dieses Ding.
+- **deswegen** *(adv)* — aus diesem ganz klaren Grund und genau deshalb.
+- **ebenso** *(adv)* — genau gleich wie das andere, auf die gleiche Art auch.
+- **Foto** *(noun)* — ein genaues Bild von einem Menschen, einem Tier oder einem Ding, das man schnell mit Licht macht.
+- **funktionieren** *(verb)* — etwas arbeitet gut und macht genau das, was es machen soll, ohne Fehler.
+- **gefallen** *(verb)* — etwas ist für deine Augen oder Ohren schön und gut, und du magst es.
+- **genauso** *(adv)* — auf genau die gleiche Art, ganz gleich und nicht anders.
+- **gleichzeitig** *(adv)* — in genau dem gleichen Moment und zu der gleichen Zeit.
+- **Hälfte** *(noun)* — einer von zwei genau gleich großen Teilen von einem Ding.
+- **indem** *(conj)* — während man das eine tut und genau damit das andere macht.
+- **innerhalb** *(prep)* — in einem Raum, einem Haus oder genau in dieser festen Zeit.
+- **inzwischen** *(adv)* — in der Zeit von früher bis genau jetzt, während andere Dinge passiert sind.
+- **irgendwie** *(adv)* — auf eine bestimmte Art, auch wenn man noch nicht genau weiß wie.
 - **Mitte** *(noun)* — der Ort genau zwischen links und rechts oder zwischen zwei Dingen.
+- **nämlich** *(adv)* — weil und denn: hier kommt der genaue Grund dafür.
+- **passen** *(verb)* — genau richtig für eine Sache oder für einen Menschen sein, nicht zu groß und nicht zu klein.
+- **Reihe** *(noun)* — viele Dinge oder Menschen, die genau hinter oder neben anderen stehen, eins nach dem anderen.
+- **Saison** *(noun)* — eine bestimmte Zeit im Jahr, in der oft ein Spiel oder eine besondere Arbeit ist.
+- **Situation** *(noun)* — wie gerade alle Dinge, Menschen und Probleme in einem bestimmten Moment zusammen sind.
+- **stimmen** *(verb)* — genau wahr und richtig sein, oder bei einer Frage sein Ja oder Nein geben.
+- **tatsächlich** *(adv)* — wirklich wahr, genau so wie es ist und nicht nur gedacht.
+- **Typ** *(noun)* — eine bestimmte Art von Ding oder Mensch.
+- **wieso** *(adv)* — eine direkte Frage nach dem Grund, genau wie warum.

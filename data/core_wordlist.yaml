@@ -457,3 +457,194 @@ entries:
   - { id: ruhe, lemma: Ruhe, pos: noun, freq_rank: null, forms: [Ruhe] }
   - { id: morgen_noun, lemma: Morgen, pos: noun, freq_rank: 333, forms: [Morgen] }
   - { id: deutschland, lemma: Deutschland, pos: noun, freq_rank: null, forms: [Deutschland, Deutschlands] }
+  # Curated ranks 501-1000 (190)
+  - { id: ahnung, lemma: Ahnung, pos: noun, freq_rank: 921, forms: [Ahnung, Ahnungen] }
+  - { id: angebot, lemma: Angebot, pos: noun, freq_rank: 985, forms: [Angebot, Angebote, Angeboten] }
+  - { id: ausbildung, lemma: Ausbildung, pos: noun, freq_rank: 873, forms: [Ausbildung, Ausbildungen] }
+  - { id: bahn, lemma: Bahn, pos: noun, freq_rank: 774, forms: [Bahn, Bahnen] }
+  - { id: band, lemma: Band, pos: noun, freq_rank: 744, forms: [Band, Bands, Bänder] }
+  - { id: bedeutung, lemma: Bedeutung, pos: noun, freq_rank: 900, forms: [Bedeutung, Bedeutungen] }
+  - { id: beginn, lemma: Beginn, pos: noun, freq_rank: 874, forms: [Beginn, Beginns] }
+  - { id: bereich, lemma: Bereich, pos: noun, freq_rank: 528, forms: [Bereich, Bereiche, Bereichen] }
+  - { id: bevoelkerung, lemma: Bevölkerung, pos: noun, freq_rank: 851, forms: [Bevölkerung] }
+  - { id: buerger, lemma: Bürger, pos: noun, freq_rank: 922, forms: [Bürger, Bürgern, Bürgers] }
+  - { id: chance, lemma: Chance, pos: noun, freq_rank: 745, forms: [Chance, Chancen] }
+  - { id: daten, lemma: Daten, pos: noun, freq_rank: 808, forms: [Daten] }
+  - { id: druck, lemma: Druck, pos: noun, freq_rank: 947, forms: [Druck, Drucks] }
+  - { id: einsatz, lemma: Einsatz, pos: noun, freq_rank: 696, forms: [Einsatz, Einsätze] }
+  - { id: entscheidung, lemma: Entscheidung, pos: noun, freq_rank: 789, forms: [Entscheidung, Entscheidungen] }
+  - { id: entwicklung, lemma: Entwicklung, pos: noun, freq_rank: 565, forms: [Entwicklung, Entwicklungen] }
+  - { id: erfahrung, lemma: Erfahrung, pos: noun, freq_rank: 924, forms: [Erfahrung, Erfahrungen] }
+  - { id: erfolg, lemma: Erfolg, pos: noun, freq_rank: 581, forms: [Erfolg, Erfolge, Erfolgen] }
+  - { id: ergebnis, lemma: Ergebnis, pos: noun, freq_rank: 877, forms: [Ergebnis, Ergebnisse, Ergebnissen] }
+  - { id: film, lemma: Film, pos: noun, freq_rank: 503, forms: [Film, Filme, Filmen, Films] }
+  - { id: firma, lemma: Firma, pos: noun, freq_rank: 854, forms: [Firma, Firmen] }
+  - { id: foto, lemma: Foto, pos: noun, freq_rank: 812, forms: [Foto, Fotos] }
+  - { id: fussball, lemma: Fußball, pos: noun, freq_rank: 829, forms: [Fußball, Fussball, Fußballs] }
+  - { id: gefahr, lemma: Gefahr, pos: noun, freq_rank: 990, forms: [Gefahr, Gefahren] }
+  - { id: gemeinde, lemma: Gemeinde, pos: noun, freq_rank: 792, forms: [Gemeinde, Gemeinden] }
+  - { id: grad, lemma: Grad, pos: noun, freq_rank: 928, forms: [Grad, Grade] }
+  - { id: haelfte, lemma: Hälfte, pos: noun, freq_rank: 905, forms: [Hälfte, Hälften] }
+  - { id: herr, lemma: Herr, pos: noun, freq_rank: 954, forms: [Herr, Herrn, Herren] }
+  - { id: hoehe, lemma: Höhe, pos: noun, freq_rank: 717, forms: [Höhe, Höhen] }
+  - { id: information, lemma: Information, pos: noun, freq_rank: 831, forms: [Information, Informationen] }
+  - { id: interesse, lemma: Interesse, pos: noun, freq_rank: 814, forms: [Interesse, Interessen] }
+  - { id: internet, lemma: Internet, pos: noun, freq_rank: 504, forms: [Internet, Internets] }
+  - { id: job, lemma: Job, pos: noun, freq_rank: 718, forms: [Job, Jobs] }
+  - { id: kampf, lemma: Kampf, pos: noun, freq_rank: 932, forms: [Kampf, Kämpfe] }
+  - { id: kirche, lemma: Kirche, pos: noun, freq_rank: 619, forms: [Kirche, Kirchen] }
+  - { id: klasse, lemma: Klasse, pos: noun, freq_rank: 600, forms: [Klasse, Klassen] }
+  - { id: koenig, lemma: König, pos: noun, freq_rank: 816, forms: [König, Könige, Königs] }
+  - { id: krieg, lemma: Krieg, pos: noun, freq_rank: 583, forms: [Krieg, Kriege, Kriegen, Kriegs] }
+  - { id: kritik, lemma: Kritik, pos: noun, freq_rank: 833, forms: [Kritik, Kritiken] }
+  - { id: kultur, lemma: Kultur, pos: noun, freq_rank: 815, forms: [Kultur, Kulturen] }
+  - { id: kunde, lemma: Kunde, pos: noun, freq_rank: 972, forms: [Kunde, Kunden] }
+  - { id: kunst, lemma: Kunst, pos: noun, freq_rank: 734, forms: [Kunst, Künste] }
+  - { id: lage, lemma: Lage, pos: noun, freq_rank: 584, forms: [Lage, Lagen] }
+  - { id: linie, lemma: Linie, pos: noun, freq_rank: 996, forms: [Linie, Linien] }
+  - { id: liste, lemma: Liste, pos: noun, freq_rank: 957, forms: [Liste, Listen] }
+  - { id: loesung, lemma: Lösung, pos: noun, freq_rank: 819, forms: [Lösung, Lösungen] }
+  - { id: markt, lemma: Markt, pos: noun, freq_rank: 885, forms: [Markt, Märkte] }
+  - { id: medien, lemma: Medien, pos: noun, freq_rank: 766, forms: [Medien] }
+  - { id: menge, lemma: Menge, pos: noun, freq_rank: 752, forms: [Menge, Mengen] }
+  - { id: meter, lemma: Meter, pos: noun, freq_rank: 753, forms: [Meter, Metern, Meters] }
+  - { id: mitarbeiter, lemma: Mitarbeiter, pos: noun, freq_rank: 735, forms: [Mitarbeiter, Mitarbeitern, Mitarbeiters] }
+  - { id: mitglied, lemma: Mitglied, pos: noun, freq_rank: 865, forms: [Mitglied, Mitglieder, Mitgliedern] }
+  - { id: moeglichkeit, lemma: Möglichkeit, pos: noun, freq_rank: 705, forms: [Möglichkeit, Möglichkeiten] }
+  - { id: monat, lemma: Monat, pos: noun, freq_rank: 781, forms: [Monat, Monate, Monaten, Monats] }
+  - { id: nachricht, lemma: Nachricht, pos: noun, freq_rank: 866, forms: [Nachricht, Nachrichten] }
+  - { id: natur, lemma: Natur, pos: noun, freq_rank: 998, forms: [Natur] }
+  - { id: opfer, lemma: Opfer, pos: noun, freq_rank: 837, forms: [Opfer, Opfern, Opfers] }
+  - { id: partei, lemma: Partei, pos: noun, freq_rank: 639, forms: [Partei, Parteien] }
+  - { id: politiker, lemma: Politiker, pos: noun, freq_rank: 889, forms: [Politiker, Politikern, Politikers] }
+  - { id: praesident, lemma: Präsident, pos: noun, freq_rank: 940, forms: [Präsident, Präsidenten] }
+  - { id: programm, lemma: Programm, pos: noun, freq_rank: 908, forms: [Programm, Programme, Programms] }
+  - { id: projekt, lemma: Projekt, pos: noun, freq_rank: 939, forms: [Projekt, Projekte, Projekten] }
+  - { id: prozent, lemma: Prozent, pos: noun, freq_rank: 522, forms: [Prozent, Prozente] }
+  - { id: rahmen, lemma: Rahmen, pos: noun, freq_rank: 707, forms: [Rahmen, Rahmens] }
+  - { id: regierung, lemma: Regierung, pos: noun, freq_rank: 509, forms: [Regierung, Regierungen] }
+  - { id: region, lemma: Region, pos: noun, freq_rank: 840, forms: [Region, Regionen] }
+  - { id: reihe, lemma: Reihe, pos: noun, freq_rank: 821, forms: [Reihe, Reihen] }
+  - { id: rolle, lemma: Rolle, pos: noun, freq_rank: 606, forms: [Rolle, Rollen] }
+  - { id: saison, lemma: Saison, pos: noun, freq_rank: 767, forms: [Saison, Saisons] }
+  - { id: schritt, lemma: Schritt, pos: noun, freq_rank: 977, forms: [Schritt, Schritte, Schritten] }
+  - { id: schuld, lemma: Schuld, pos: noun, freq_rank: 999, forms: [Schuld, Schulden] }
+  - { id: schueler, lemma: Schüler, pos: noun, freq_rank: 910, forms: [Schüler, Schülern, Schülers] }
+  - { id: sicherheit, lemma: Sicherheit, pos: noun, freq_rank: 757, forms: [Sicherheit] }
+  - { id: situation, lemma: Situation, pos: noun, freq_rank: 845, forms: [Situation, Situationen] }
+  - { id: sommer, lemma: Sommer, pos: noun, freq_rank: 723, forms: [Sommer, Sommers] }
+  - { id: spieler, lemma: Spieler, pos: noun, freq_rank: 758, forms: [Spieler, Spielern, Spielers] }
+  - { id: sport, lemma: Sport, pos: noun, freq_rank: 942, forms: [Sport, Sports] }
+  - { id: staat, lemma: Staat, pos: noun, freq_rank: 895, forms: [Staat, Staaten, Staats] }
+  - { id: system, lemma: System, pos: noun, freq_rank: 677, forms: [System, Systeme, Systems] }
+  - { id: team, lemma: Team, pos: noun, freq_rank: 513, forms: [Team, Teams] }
+  - { id: text, lemma: Text, pos: noun, freq_rank: 914, forms: [Text, Texte, Texten, Texts] }
+  - { id: titel, lemma: Titel, pos: noun, freq_rank: 725, forms: [Titel, Titeln, Titels] }
+  - { id: typ, lemma: Typ, pos: noun, freq_rank: 869, forms: [Typ, Typen] }
+  - { id: unterstuetzung, lemma: Unterstützung, pos: noun, freq_rank: 979, forms: [Unterstützung] }
+  - { id: verbindung, lemma: Verbindung, pos: noun, freq_rank: 917, forms: [Verbindung, Verbindungen] }
+  - { id: verein, lemma: Verein, pos: noun, freq_rank: 870, forms: [Verein, Vereine, Vereinen, Vereins] }
+  - { id: verfuegung, lemma: Verfügung, pos: noun, freq_rank: 980, forms: [Verfügung] }
+  - { id: vergleich, lemma: Vergleich, pos: noun, freq_rank: 787, forms: [Vergleich, Vergleiche] }
+  - { id: video, lemma: Video, pos: noun, freq_rank: 654, forms: [Video, Videos] }
+  - { id: wahl, lemma: Wahl, pos: noun, freq_rank: 561, forms: [Wahl, Wahlen] }
+  - { id: weise, lemma: Weise, pos: noun, freq_rank: 740, forms: [Weise, Weisen] }
+  - { id: wirtschaft, lemma: Wirtschaft, pos: noun, freq_rank: 849, forms: [Wirtschaft] }
+  - { id: wochenende, lemma: Wochenende, pos: noun, freq_rank: 961, forms: [Wochenende, Wochenenden] }
+  - { id: zeitung, lemma: Zeitung, pos: noun, freq_rank: 919, forms: [Zeitung, Zeitungen] }
+  - { id: bestehen, lemma: bestehen, pos: verb, freq_rank: 529, forms: [bestehen, bestehe, bestehst, besteht, bestand, bestanden] }
+  - { id: bieten, lemma: bieten, pos: verb, freq_rank: 963, forms: [bieten, biete, bietest, bietet, bot, geboten] }
+  - { id: entfernen, lemma: entfernen, pos: verb, freq_rank: 948, forms: [entfernen, entferne, entfernst, entfernt, entfernte] }
+  - { id: erreichen, lemma: erreichen, pos: verb, freq_rank: 682, forms: [erreichen, erreiche, erreichst, erreicht, erreichte] }
+  - { id: erwarten, lemma: erwarten, pos: verb, freq_rank: 967, forms: [erwarten, erwarte, erwartest, erwartet, erwartete] }
+  - { id: fuehren, lemma: führen, pos: verb, freq_rank: 568, forms: [führen, führe, führst, führt, führte, geführt] }
+  - { id: funktionieren, lemma: funktionieren, pos: verb, freq_rank: 927, forms: [funktionieren, funktioniere, funktioniert, funktionierte] }
+  - { id: gefallen, lemma: gefallen, pos: verb, freq_rank: 991, forms: [gefallen, gefalle, gefällst, gefällt, gefiel] }
+  - { id: handeln, lemma: handeln, pos: verb, freq_rank: 732, forms: [handeln, handle, handelst, handelt, handelte, gehandelt] }
+  - { id: nennen, lemma: nennen, pos: verb, freq_rank: 992, forms: [nennen, nenne, nennst, nennt, nannte, genannt] }
+  - { id: passen, lemma: passen, pos: verb, freq_rank: 838, forms: [passen, passe, passt, passte, gepasst] }
+  - { id: reichen, lemma: reichen, pos: verb, freq_rank: 909, forms: [reichen, reiche, reichst, reicht, reichte, gereicht] }
+  - { id: schaffen, lemma: schaffen, pos: verb, freq_rank: 691, forms: [schaffen, schaffe, schaffst, schafft, schaffte, geschafft] }
+  - { id: schauen, lemma: schauen, pos: verb, freq_rank: 958, forms: [schauen, schaue, schaust, schaut, schau, schaute, geschaut] }
+  - { id: stimmen, lemma: stimmen, pos: verb, freq_rank: 607, forms: [stimmen, stimme, stimmst, stimmt, stimmte, gestimmt] }
+  - { id: vergessen, lemma: vergessen, pos: verb, freq_rank: 625, forms: [vergessen, vergesse, vergisst, vergaß] }
+  - { id: verlassen, lemma: verlassen, pos: verb, freq_rank: 981, forms: [verlassen, verlasse, verlässt, verließ] }
+  - { id: verwenden, lemma: verwenden, pos: verb, freq_rank: 871, forms: [verwenden, verwende, verwendest, verwendet, verwandte] }
+  - { id: waehlen, lemma: wählen, pos: verb, freq_rank: 984, forms: [wählen, wähle, wählst, wählt, wählte, gewählt] }
+  - { id: bereit, lemma: bereit, pos: adj, freq_rank: 807, forms: [bereit, bereite, bereiten] }
+  - { id: eigen, lemma: eigen, pos: adj, freq_rank: 540, forms: [eigen, eigene, eigenen, eigener, eigenes, eigenem] }
+  - { id: einzeln, lemma: einzeln, pos: adj, freq_rank: 988, forms: [einzeln, einzelne, einzelnen, einzelner, einzelnes] }
+  - { id: einzig, lemma: einzig, pos: adj, freq_rank: 564, forms: [einzig, einzige, einzigen, einziger, einziges] }
+  - { id: ernst, lemma: ernst, pos: adj, freq_rank: 531, forms: [ernst, ernste, ernsten, ernster, ernstes] }
+  - { id: euer, lemma: euer, pos: det, freq_rank: 878, forms: [euer, eure, euren, eurem, eurer, eures] }
+  - { id: europaeisch, lemma: europäisch, pos: adj, freq_rank: 901, forms: [europäisch, europäische, europäischen, europäischer, europäisches] }
+  - { id: gemeinsam, lemma: gemeinsam, pos: adj, freq_rank: 683, forms: [gemeinsam, gemeinsame, gemeinsamen, gemeinsamer] }
+  - { id: komplett, lemma: komplett, pos: adj, freq_rank: 971, forms: [komplett, komplette, kompletten] }
+  - { id: politisch, lemma: politisch, pos: adj, freq_rank: 890, forms: [politisch, politische, politischen, politischer, politisches] }
+  - { id: super, lemma: super, pos: adj, freq_rank: 558, forms: [super] }
+  - { id: toll, lemma: toll, pos: adj, freq_rank: 785, forms: [toll, tolle, tollen, toller, tolles] }
+  - { id: acht, lemma: acht, pos: num, freq_rank: 899, forms: [acht] }
+  - { id: aufgrund, lemma: aufgrund, pos: prep, freq_rank: 596, forms: [aufgrund] }
+  - { id: ausser, lemma: außer, pos: prep, freq_rank: 613, forms: [außer, ausser] }
+  - { id: beispielsweise, lemma: beispielsweise, pos: adv, freq_rank: 875, forms: [beispielsweise] }
+  - { id: dadurch, lemma: dadurch, pos: adv, freq_rank: 580, forms: [dadurch] }
+  - { id: dagegen, lemma: dagegen, pos: adv, freq_rank: 631, forms: [dagegen] }
+  - { id: darin, lemma: darin, pos: adv, freq_rank: 852, forms: [darin] }
+  - { id: darum, lemma: darum, pos: adv, freq_rank: 539, forms: [darum] }
+  - { id: dennoch, lemma: dennoch, pos: adv, freq_rank: 776, forms: [dennoch] }
+  - { id: deswegen, lemma: deswegen, pos: adv, freq_rank: 876, forms: [deswegen] }
+  - { id: dran, lemma: dran, pos: adv, freq_rank: 964, forms: [dran] }
+  - { id: drauf, lemma: drauf, pos: adv, freq_rank: 759, forms: [drauf] }
+  - { id: durchaus, lemma: durchaus, pos: adv, freq_rank: 966, forms: [durchaus] }
+  - { id: ebenso, lemma: ebenso, pos: adv, freq_rank: 633, forms: [ebenso] }
+  - { id: erneut, lemma: erneut, pos: adv, freq_rank: 989, forms: [erneut] }
+  - { id: genauso, lemma: genauso, pos: adv, freq_rank: 951, forms: [genauso] }
+  - { id: gleichzeitig, lemma: gleichzeitig, pos: adv, freq_rank: 699, forms: [gleichzeitig] }
+  - { id: hallo, lemma: hallo, pos: part, freq_rank: 749, forms: [hallo] }
+  - { id: haeufig, lemma: häufig, pos: adj, freq_rank: 813, forms: [häufig, häufige, häufigen] }
+  - { id: heraus, lemma: heraus, pos: adv, freq_rank: 830, forms: [heraus] }
+  - { id: hinaus, lemma: hinaus, pos: adv, freq_rank: 750, forms: [hinaus] }
+  - { id: indem, lemma: indem, pos: conj, freq_rank: 931, forms: [indem] }
+  - { id: innerhalb, lemma: innerhalb, pos: prep, freq_rank: 598, forms: [innerhalb] }
+  - { id: insbesondere, lemma: insbesondere, pos: adv, freq_rank: 671, forms: [insbesondere] }
+  - { id: insgesamt, lemma: insgesamt, pos: adv, freq_rank: 599, forms: [insgesamt] }
+  - { id: inzwischen, lemma: inzwischen, pos: adv, freq_rank: 970, forms: [inzwischen] }
+  - { id: irgendwie, lemma: irgendwie, pos: adv, freq_rank: 618, forms: [irgendwie] }
+  - { id: jeweils, lemma: jeweils, pos: adv, freq_rank: 797, forms: [jeweils] }
+  - { id: lediglich, lemma: lediglich, pos: adv, freq_rank: 956, forms: [lediglich] }
+  - { id: mindestens, lemma: mindestens, pos: adv, freq_rank: 754, forms: [mindestens] }
+  - { id: mittlerweile, lemma: mittlerweile, pos: adv, freq_rank: 886, forms: [mittlerweile] }
+  - { id: naemlich, lemma: nämlich, pos: adv, freq_rank: 689, forms: [nämlich] }
+  - { id: niemals, lemma: niemals, pos: adv, freq_rank: 974, forms: [niemals] }
+  - { id: nochmal, lemma: nochmal, pos: adv, freq_rank: 836, forms: [nochmal] }
+  - { id: per, lemma: per, pos: prep, freq_rank: 673, forms: [per] }
+  - { id: ploetzlich, lemma: plötzlich, pos: adv, freq_rank: 839, forms: [plötzlich] }
+  - { id: raus, lemma: raus, pos: adv, freq_rank: 557, forms: [raus] }
+  - { id: rein, lemma: rein, pos: adv, freq_rank: 605, forms: [rein] }
+  - { id: schliesslich, lemma: schließlich, pos: adv, freq_rank: 511, forms: [schließlich, schliesslich] }
+  - { id: sechs, lemma: sechs, pos: num, freq_rank: 650, forms: [sechs] }
+  - { id: sieben, lemma: sieben, pos: num, freq_rank: 912, forms: [sieben] }
+  - { id: somit, lemma: somit, pos: adv, freq_rank: 783, forms: [somit] }
+  - { id: soweit, lemma: soweit, pos: adv, freq_rank: 959, forms: [soweit] }
+  - { id: sowohl, lemma: sowohl, pos: conj, freq_rank: 663, forms: [sowohl] }
+  - { id: tatsaechlich, lemma: tatsächlich, pos: adv, freq_rank: 678, forms: [tatsächlich] }
+  - { id: teilweise, lemma: teilweise, pos: adv, freq_rank: 896, forms: [teilweise] }
+  - { id: trotz, lemma: trotz, pos: prep, freq_rank: 624, forms: [trotz] }
+  - { id: uebrigens, lemma: übrigens, pos: adv, freq_rank: 742, forms: [übrigens] }
+  - { id: unbedingt, lemma: unbedingt, pos: adv, freq_rank: 915, forms: [unbedingt] }
+  - { id: unterwegs, lemma: unterwegs, pos: adv, freq_rank: 916, forms: [unterwegs] }
+  - { id: voellig, lemma: völlig, pos: adv, freq_rank: 610, forms: [völlig] }
+  - { id: vorbei, lemma: vorbei, pos: adv, freq_rank: 627, forms: [vorbei] }
+  - { id: vorher, lemma: vorher, pos: adv, freq_rank: 804, forms: [vorher] }
+  - { id: wahrscheinlich, lemma: wahrscheinlich, pos: adv, freq_rank: 665, forms: [wahrscheinlich] }
+  - { id: wann, lemma: wann, pos: adv, freq_rank: 592, forms: [wann] }
+  - { id: weder, lemma: weder, pos: conj, freq_rank: 898, forms: [weder] }
+  - { id: weiterhin, lemma: weiterhin, pos: adv, freq_rank: 770, forms: [weiterhin] }
+  - { id: wenigstens, lemma: wenigstens, pos: adv, freq_rank: 918, forms: [wenigstens] }
+  - { id: wieso, lemma: wieso, pos: adv, freq_rank: 593, forms: [wieso] }
+  - { id: wobei, lemma: wobei, pos: conj, freq_rank: 644, forms: [wobei] }
+  - { id: ziemlich, lemma: ziemlich, pos: adv, freq_rank: 577, forms: [ziemlich] }
+  - { id: zudem, lemma: zudem, pos: adv, freq_rank: 611, forms: [zudem] }
+  - { id: zuerst, lemma: zuerst, pos: adv, freq_rank: 945, forms: [zuerst] }
+  - { id: zumindest, lemma: zumindest, pos: adv, freq_rank: 741, forms: [zumindest] }
+  - { id: zuvor, lemma: zuvor, pos: adv, freq_rank: 920, forms: [zuvor] }
